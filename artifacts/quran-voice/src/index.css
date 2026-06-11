@@ -84,12 +84,11 @@
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 
-  --opaque-button-border-intensity: -8;
-  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(153 76% 14%);
+  --secondary-border: hsl(44 63% 45%);
+  --muted-border: hsl(153 15% 86%);
+  --accent-border: hsl(44 63% 45%);
+  --destructive-border: hsl(0 84% 52%);
 }
 
 .dark {
@@ -123,7 +122,11 @@
   --destructive: 0 62% 30%;
   --destructive-foreground: 44 35% 92%;
 
-  --opaque-button-border-intensity: 9;
+  --primary-border: hsl(44 63% 61%);
+  --secondary-border: hsl(153 40% 23%);
+  --muted-border: hsl(153 40% 23%);
+  --accent-border: hsl(44 63% 61%);
+  --destructive-border: hsl(0 62% 39%);
 }
 
 @layer base {
