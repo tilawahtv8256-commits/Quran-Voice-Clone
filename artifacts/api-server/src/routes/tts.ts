@@ -32,93 +32,75 @@ async function readHistory(): Promise<HistoryRecord[]> {
 }
 
 async function writeHistory(records: HistoryRecord[]): Promise<void> {
-  const latest = records.slice(0, 20);
-  await fs.writeFile(historyFile, JSON.stringify(latest, null, 2), "utf-8");
+  await fs.writeFile(historyFile, JSON.stringify(records.slice(0, 20), null, 2), "utf-8");
 }
 
-function stripHtml(html: string): string {
-  return html.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 200);
+function chunkText(text: string, maxLen = 150): string[] {
+  const words = text.split(/\s+/);
+  const chunks: string[] = [];
+  let current = "";
+  for (const word of words) {
+    if ((current + " " + word).trim().length > maxLen) {
+      if (current) chunks.push(current.trim());
+      current = word;
+    } else {
+      current = (current + " " + word).trim();
+    }
+  }
+  if (current) chunks.push(current.trim());
+  return chunks;
 }
 
-async function callHuggingFace(text: string, hfToken?: string | null): Promise<Buffer> {
-  if (!hfToken) {
-    throw new Error(
-      "A Hugging Face token is required. Get your free token at huggingface.co/settings/tokens (Read access is enough)."
-    );
+async function fetchChunkAudio(text: string): Promise<Buffer> {
+  const url =
+    "https://translate.googleapis.com/translate_tts?" +
+    new URLSearchParams({
+      ie: "UTF-8",
+      client: "gtx",
+      tl: "ar",
+      q: text,
+      ttsspeed: "0.85",
+    }).toString();
+
+  const res = await fetch(url, {
+    headers: {
+      "User-Agent": "Mozilla/5.0",
+      "Referer": "https://translate.google.com",
+    },
+  });
+
+  if (!res.ok) {
+    throw new Error(`TTS request failed: ${res.status}`);
   }
 
-  const headers: Record<string, string> = {
-    "Content-Type": "application/json",
-    "Accept": "audio/wav,audio/flac,audio/*",
-    "Authorization": `Bearer ${hfToken}`,
-  };
+  return Buffer.from(await res.arrayBuffer());
+}
 
-  let attempt = 0;
-  const maxAttempts = 3;
+async function generateAudio(text: string): Promise<Buffer> {
+  const chunks = chunkText(text);
+  if (chunks.length === 0) throw new Error("No text provided");
 
-  while (attempt < maxAttempts) {
-    const response = await fetch(
-      "https://router.huggingface.co/hf-inference/models/facebook/mms-tts-ara",
-      {
-        method: "POST",
-        headers,
-        body: JSON.stringify({ inputs: text }),
-      }
-    );
-
-    if (response.status === 503) {
-      const body = await response.json() as { estimated_time?: number };
-      const waitMs = ((body.estimated_time ?? 20) + 5) * 1000;
-      await new Promise((r) => setTimeout(r, Math.min(waitMs, 30000)));
-      attempt++;
-      continue;
-    }
-
-    if (response.status === 401) {
-      throw new Error(
-        "Invalid Hugging Face token. Please check your token at huggingface.co/settings/tokens."
-      );
-    }
-
-    if (response.status === 403) {
-      throw new Error(
-        'Token is missing "Inference Providers" permission. Create a new Fine-grained token at huggingface.co/settings/tokens and enable "Make calls to serverless Inference Providers".'
-      );
-    }
-
-    if (!response.ok) {
-      const errText = await response.text();
-      const clean = errText.trim().startsWith("<")
-        ? `Hugging Face API error ${response.status}`
-        : `Hugging Face API error ${response.status}: ${stripHtml(errText)}`;
-      throw new Error(clean);
-    }
-
-    const arrayBuffer = await response.arrayBuffer();
-    return Buffer.from(arrayBuffer);
-  }
-
-  throw new Error("Hugging Face model is still loading. Please try again in a moment.");
+  const buffers = await Promise.all(chunks.map(fetchChunkAudio));
+  return Buffer.concat(buffers);
 }
 
 router.post("/tts/generate", async (req, res): Promise<void> => {
   const parsed = GenerateTtsBody.safeParse(req.body);
   if (!parsed.success) {
-    res.status(400).json({ error: parsed.error.message });
+    res.status(400).json({ error: "Invalid request" });
     return;
   }
 
-  const { text, hfToken, surahNumber, ayahRange } = parsed.data;
+  const { text, surahNumber, ayahRange } = parsed.data;
 
   try {
     await fs.mkdir(uploadsDir, { recursive: true });
 
-    const audioBuffer = await callHuggingFace(text, hfToken);
+    const audioBuffer = await generateAudio(text);
 
     const id = uuidv4();
-    const filename = `${id}.wav`;
+    const filename = `${id}.mp3`;
     const filePath = path.resolve(uploadsDir, filename);
-
     await fs.writeFile(filePath, audioBuffer);
 
     const audioUrl = `/api/audio/${filename}`;
@@ -137,12 +119,7 @@ router.post("/tts/generate", async (req, res): Promise<void> => {
     history.unshift(record);
     await writeHistory(history);
 
-    res.json({
-      id,
-      audioUrl,
-      text: record.text,
-      createdAt,
-    });
+    res.json({ id, audioUrl, text: record.text, createdAt });
   } catch (err) {
     req.log.error({ err }, "TTS generation failed");
     const message = err instanceof Error ? err.message : "Unknown error";
