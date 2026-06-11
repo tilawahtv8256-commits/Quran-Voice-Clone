@@ -1,12 +1,5 @@
 import { useState, useMemo, useEffect } from "react";
-import { useQueryClient } from "@tanstack/react-query";
-import { 
-  useListSurahs, 
-  useGetSurah, 
-  useGenerateTts,
-  getGetSurahQueryKey,
-  getGetTtsHistoryQueryKey
-} from "@workspace/api-client-react";
+import { useListSurahs, useGetSurah, getGetSurahQueryKey } from "@workspace/api-client-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Label } from "@/components/ui/label";
@@ -15,29 +8,28 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Loader2, Wand2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import { generateArabicTts, addToHistory, type HistoryRecord } from "@/lib/hf-tts";
 
-export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: string, text: string) => void }) {
+export function GeneratorForm({ onGenerated }: { onGenerated: (record: HistoryRecord) => void }) {
   const { toast } = useToast();
-  const queryClient = useQueryClient();
   const [mode, setMode] = useState<"surah" | "custom">("surah");
   const [selectedSurah, setSelectedSurah] = useState<string>("");
   const [startAyah, setStartAyah] = useState<string>("");
   const [endAyah, setEndAyah] = useState<string>("");
   const [customText, setCustomText] = useState("");
-  const [hfToken, setHfToken] = useState("");
-
+  const [hfToken, setHfToken] = useState(() => localStorage.getItem("hf-token") ?? "");
+  const [isPending, setIsPending] = useState(false);
 
   const { data: surahs, isLoading: isLoadingSurahs } = useListSurahs();
   const surahNumber = selectedSurah ? parseInt(selectedSurah, 10) : 0;
-  
-  const { data: surahDetail, isLoading: isLoadingAyahs } = useGetSurah(surahNumber, {
+
+  const { data: surahDetail } = useGetSurah(surahNumber, {
     query: {
       enabled: !!surahNumber,
-      queryKey: getGetSurahQueryKey(surahNumber)
-    }
+      queryKey: getGetSurahQueryKey(surahNumber),
+    },
   });
 
-  // Auto-select entire surah range when it loads
   useEffect(() => {
     if (surahDetail) {
       setStartAyah("1");
@@ -45,29 +37,39 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
     }
   }, [surahDetail]);
 
-  const generateTts = useGenerateTts();
+  const handleTokenChange = (val: string) => {
+    setHfToken(val);
+    if (val.trim()) {
+      localStorage.setItem("hf-token", val.trim());
+    } else {
+      localStorage.removeItem("hf-token");
+    }
+  };
 
-  const handleGenerate = () => {
+  const handleGenerate = async () => {
     let textToGenerate = "";
-    let finalAyahRange: string | undefined = undefined;
+    let title = "Custom Text";
+    let surahNum: number | undefined;
+    let ayahRange: string | undefined;
 
     if (mode === "surah") {
       if (!surahDetail) {
         toast({ title: "Error", description: "Please select a Surah first", variant: "destructive" });
         return;
       }
-      
       const start = parseInt(startAyah, 10) || 1;
       const end = parseInt(endAyah, 10) || surahDetail.ayahCount;
-      
       if (start > end || start < 1 || end > surahDetail.ayahCount) {
         toast({ title: "Error", description: "Invalid Ayah range", variant: "destructive" });
         return;
       }
-
-      finalAyahRange = `${start}-${end}`;
-      const selectedAyahs = surahDetail.ayahs.filter(a => a.numberInSurah! >= start && a.numberInSurah! <= end);
-      textToGenerate = selectedAyahs.map(a => a.text).join(" ");
+      ayahRange = `${start}-${end}`;
+      surahNum = surahNumber;
+      title = `Surah ${surahDetail.englishName}, Ayah ${ayahRange}`;
+      const selectedAyahs = surahDetail.ayahs.filter(
+        (a) => a.numberInSurah! >= start && a.numberInSurah! <= end
+      );
+      textToGenerate = selectedAyahs.map((a) => a.text).join(" ");
     } else {
       if (!customText.trim()) {
         toast({ title: "Error", description: "Please enter some text", variant: "destructive" });
@@ -76,24 +78,29 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
       textToGenerate = customText.trim();
     }
 
-    generateTts.mutate({
-      data: {
-        text: textToGenerate,
-        hfToken: hfToken.trim() || null,
-        surahNumber: mode === "surah" ? surahNumber : null,
-        ayahRange: finalAyahRange || null
-      }
-    }, {
-      onSuccess: (result) => {
-        toast({ title: "Success", description: "Audio generated successfully" });
-        queryClient.invalidateQueries({ queryKey: getGetTtsHistoryQueryKey() });
-        onGenerated(result.id, result.audioUrl, result.text || textToGenerate);
-      },
-      onError: (err) => {
-        const message = (err?.data as { error?: string })?.error ?? "Unknown error";
-        toast({ title: "Generation failed", description: message, variant: "destructive" });
-      }
-    });
+    setIsPending(true);
+    try {
+      const { blobUrl } = await generateArabicTts({ text: textToGenerate, hfToken });
+
+      const record: HistoryRecord = {
+        id: crypto.randomUUID(),
+        blobUrl,
+        text: textToGenerate.length > 200 ? textToGenerate.slice(0, 200) + "…" : textToGenerate,
+        surahNumber: surahNum,
+        ayahRange,
+        createdAt: new Date().toISOString(),
+        title,
+      };
+
+      addToHistory(record);
+      toast({ title: "Done!", description: "Audio generated successfully" });
+      onGenerated(record);
+    } catch (err) {
+      const message = err instanceof Error ? err.message : "Unknown error";
+      toast({ title: "Generation failed", description: message, variant: "destructive" });
+    } finally {
+      setIsPending(false);
+    }
   };
 
   const selectedTextPreview = useMemo(() => {
@@ -101,13 +108,15 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
     if (!surahDetail) return "";
     const start = parseInt(startAyah, 10) || 1;
     const end = parseInt(endAyah, 10) || surahDetail.ayahCount;
-    const selectedAyahs = surahDetail.ayahs.filter(a => a.numberInSurah! >= start && a.numberInSurah! <= end);
-    return selectedAyahs.map(a => a.text).join(" ");
+    return surahDetail.ayahs
+      .filter((a) => a.numberInSurah! >= start && a.numberInSurah! <= end)
+      .map((a) => a.text)
+      .join(" ");
   }, [mode, customText, surahDetail, startAyah, endAyah]);
 
   return (
     <div className="bg-card border rounded-2xl p-6 shadow-sm flex flex-col gap-6">
-      <Tabs value={mode} onValueChange={(v) => setMode(v as any)} className="w-full">
+      <Tabs value={mode} onValueChange={(v) => setMode(v as "surah" | "custom")} className="w-full">
         <TabsList className="grid w-full grid-cols-2">
           <TabsTrigger value="surah">Select Surah</TabsTrigger>
           <TabsTrigger value="custom">Custom Text</TabsTrigger>
@@ -122,7 +131,7 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
                   <SelectValue placeholder="Select a Surah" />
                 </SelectTrigger>
                 <SelectContent>
-                  {surahs?.map(surah => (
+                  {surahs?.map((surah) => (
                     <SelectItem key={surah.number} value={surah.number.toString()}>
                       {surah.number}. {surah.englishName} ({surah.name})
                     </SelectItem>
@@ -134,23 +143,23 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
             {selectedSurah && surahDetail && (
               <div className="grid grid-cols-2 gap-4">
                 <div className="flex flex-col gap-2">
-                  <Label>Start Ayah (1 - {surahDetail.ayahCount})</Label>
-                  <Input 
-                    type="number" 
-                    min={1} 
-                    max={surahDetail.ayahCount} 
-                    value={startAyah} 
-                    onChange={e => setStartAyah(e.target.value)} 
+                  <Label>Start Ayah (1–{surahDetail.ayahCount})</Label>
+                  <Input
+                    type="number"
+                    min={1}
+                    max={surahDetail.ayahCount}
+                    value={startAyah}
+                    onChange={(e) => setStartAyah(e.target.value)}
                   />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <Label>End Ayah (1 - {surahDetail.ayahCount})</Label>
-                  <Input 
-                    type="number" 
-                    min={1} 
-                    max={surahDetail.ayahCount} 
-                    value={endAyah} 
-                    onChange={e => setEndAyah(e.target.value)} 
+                  <Label>End Ayah (1–{surahDetail.ayahCount})</Label>
+                  <Input
+                    type="number"
+                    min={1}
+                    max={surahDetail.ayahCount}
+                    value={endAyah}
+                    onChange={(e) => setEndAyah(e.target.value)}
                   />
                 </div>
               </div>
@@ -159,12 +168,12 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
 
           <TabsContent value="custom" className="m-0 flex flex-col gap-2">
             <Label>Arabic Text</Label>
-            <Textarea 
+            <Textarea
               dir="rtl"
               className="font-arabic text-xl leading-loose min-h-[150px] resize-y"
               placeholder="اكتب النص العربي هنا..."
               value={customText}
-              onChange={e => setCustomText(e.target.value)}
+              onChange={(e) => setCustomText(e.target.value)}
             />
           </TabsContent>
         </div>
@@ -187,27 +196,42 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
           type="text"
           placeholder="hf_xxxxxxxxxxxxxxxxxxxx"
           value={hfToken}
-          onChange={e => setHfToken(e.target.value)}
+          onChange={(e) => handleTokenChange(e.target.value)}
           className="font-mono text-sm"
         />
         <ol className="text-xs text-muted-foreground space-y-1 list-decimal list-inside">
-          <li>Create a free account at <a href="https://huggingface.co/join" target="_blank" rel="noreferrer" className="underline text-primary">huggingface.co/join</a></li>
-          <li>Open <a href="https://huggingface.co/settings/tokens/new?tokenType=fineGrained" target="_blank" rel="noreferrer" className="underline text-primary">Settings → Access Tokens → New Token</a> → pick <strong>Fine-grained</strong></li>
-          <li>Under <strong>Permissions</strong>, enable <strong>"Make calls to serverless Inference Providers"</strong></li>
-          <li>Create the token, copy it, and paste above</li>
+          <li>
+            Create a free account at{" "}
+            <a href="https://huggingface.co/join" target="_blank" rel="noreferrer" className="underline text-primary">
+              huggingface.co/join
+            </a>
+          </li>
+          <li>
+            Open{" "}
+            <a
+              href="https://huggingface.co/settings/tokens/new?tokenType=read"
+              target="_blank"
+              rel="noreferrer"
+              className="underline text-primary"
+            >
+              Settings → Access Tokens → New Token
+            </a>{" "}
+            → choose <strong>Read</strong>
+          </li>
+          <li>Copy the token and paste it above — it will be saved in your browser</li>
         </ol>
       </div>
 
-      <Button 
-        size="lg" 
+      <Button
+        size="lg"
         className="w-full gap-2 text-base"
         onClick={handleGenerate}
-        disabled={generateTts.isPending || !hfToken.trim() || (mode === "surah" && !selectedSurah) || (mode === "custom" && !customText)}
+        disabled={isPending || !hfToken.trim() || (mode === "surah" && !selectedSurah) || (mode === "custom" && !customText)}
       >
-        {generateTts.isPending ? (
+        {isPending ? (
           <>
             <Loader2 className="h-5 w-5 animate-spin" />
-            Generating Audio...
+            Generating Audio…
           </>
         ) : (
           <>
