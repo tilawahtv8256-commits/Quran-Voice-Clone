@@ -13,8 +13,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
-import { ChevronDown, Loader2, Wand2 } from "lucide-react";
+import { Loader2, Wand2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: string, text: string) => void }) {
@@ -26,7 +25,7 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
   const [endAyah, setEndAyah] = useState<string>("");
   const [customText, setCustomText] = useState("");
   const [hfToken, setHfToken] = useState("");
-  const [isHfOpen, setIsHfOpen] = useState(true);
+
 
   const { data: surahs, isLoading: isLoadingSurahs } = useListSurahs();
   const surahNumber = selectedSurah ? parseInt(selectedSurah, 10) : 0;
@@ -179,34 +178,30 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
         </div>
       )}
 
-      <Collapsible open={isHfOpen} onOpenChange={setIsHfOpen}>
-        <CollapsibleTrigger asChild>
-          <Button variant="ghost" className="w-full flex justify-between items-center text-muted-foreground">
-            <span>Advanced Settings</span>
-            <ChevronDown className={`h-4 w-4 transition-transform ${isHfOpen ? "rotate-180" : ""}`} />
-          </Button>
-        </CollapsibleTrigger>
-        <CollapsibleContent className="pt-4 pb-2">
-          <div className="flex flex-col gap-2">
-            <Label>Hugging Face Token (Optional)</Label>
-            <Input 
-              type="password" 
-              placeholder="hf_..." 
-              value={hfToken}
-              onChange={e => setHfToken(e.target.value)}
-            />
-            <p className="text-xs text-muted-foreground">
-              Provide your own token for faster generation and to avoid shared rate limits.
-            </p>
-          </div>
-        </CollapsibleContent>
-      </Collapsible>
+      <div className="flex flex-col gap-2 border border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/30 rounded-xl p-4">
+        <Label className="font-semibold flex items-center gap-1.5">
+          Hugging Face Token <span className="text-destructive">*</span>
+          <span className="text-xs font-normal text-muted-foreground">(required · free)</span>
+        </Label>
+        <Input
+          type="text"
+          placeholder="hf_xxxxxxxxxxxxxxxxxxxx"
+          value={hfToken}
+          onChange={e => setHfToken(e.target.value)}
+          className="font-mono text-sm"
+        />
+        <ol className="text-xs text-muted-foreground space-y-0.5 list-decimal list-inside">
+          <li>Go to <a href="https://huggingface.co/join" target="_blank" rel="noreferrer" className="underline text-primary">huggingface.co/join</a> and create a free account</li>
+          <li>Visit <a href="https://huggingface.co/settings/tokens/new?tokenType=fineGrained" target="_blank" rel="noreferrer" className="underline text-primary">Settings → Access Tokens → New Token</a></li>
+          <li>Choose <strong>Read</strong> access, copy the token, and paste it above</li>
+        </ol>
+      </div>
 
       <Button 
         size="lg" 
         className="w-full gap-2 text-base"
         onClick={handleGenerate}
-        disabled={generateTts.isPending || (mode === "surah" && !selectedSurah) || (mode === "custom" && !customText)}
+        disabled={generateTts.isPending || !hfToken.trim() || (mode === "surah" && !selectedSurah) || (mode === "custom" && !customText)}
       >
         {generateTts.isPending ? (
           <>

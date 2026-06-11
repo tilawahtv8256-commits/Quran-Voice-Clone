@@ -36,14 +36,22 @@ async function writeHistory(records: HistoryRecord[]): Promise<void> {
   await fs.writeFile(historyFile, JSON.stringify(latest, null, 2), "utf-8");
 }
 
+function stripHtml(html: string): string {
+  return html.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 200);
+}
+
 async function callHuggingFace(text: string, hfToken?: string | null): Promise<Buffer> {
+  if (!hfToken) {
+    throw new Error(
+      "A Hugging Face token is required. Get your free token at huggingface.co/settings/tokens (Read access is enough)."
+    );
+  }
+
   const headers: Record<string, string> = {
     "Content-Type": "application/json",
     "Accept": "audio/wav,audio/flac,audio/*",
+    "Authorization": `Bearer ${hfToken}`,
   };
-  if (hfToken) {
-    headers["Authorization"] = `Bearer ${hfToken}`;
-  }
 
   let attempt = 0;
   const maxAttempts = 3;
@@ -66,9 +74,18 @@ async function callHuggingFace(text: string, hfToken?: string | null): Promise<B
       continue;
     }
 
+    if (response.status === 401) {
+      throw new Error(
+        "Invalid Hugging Face token. Please check your token at huggingface.co/settings/tokens."
+      );
+    }
+
     if (!response.ok) {
       const errText = await response.text();
-      throw new Error(`Hugging Face API error ${response.status}: ${errText}`);
+      const clean = errText.trim().startsWith("<")
+        ? `Hugging Face API error ${response.status}`
+        : `Hugging Face API error ${response.status}: ${stripHtml(errText)}`;
+      throw new Error(clean);
     }
 
     const arrayBuffer = await response.arrayBuffer();
