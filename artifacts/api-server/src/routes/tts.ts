@@ -50,7 +50,7 @@ async function callHuggingFace(text: string, hfToken?: string | null): Promise<B
 
   while (attempt < maxAttempts) {
     const response = await fetch(
-      "https://api-inference.huggingface.co/models/facebook/mms-tts-ara",
+      "https://router.huggingface.co/hf-inference/models/facebook/mms-tts-ara",
       {
         method: "POST",
         headers,

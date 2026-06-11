@@ -26,7 +26,7 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
   const [endAyah, setEndAyah] = useState<string>("");
   const [customText, setCustomText] = useState("");
   const [hfToken, setHfToken] = useState("");
-  const [isHfOpen, setIsHfOpen] = useState(false);
+  const [isHfOpen, setIsHfOpen] = useState(true);
 
   const { data: surahs, isLoading: isLoadingSurahs } = useListSurahs();
   const surahNumber = selectedSurah ? parseInt(selectedSurah, 10) : 0;
@@ -91,7 +91,8 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
         onGenerated(result.id, result.audioUrl, result.text || textToGenerate);
       },
       onError: (err) => {
-        toast({ title: "Generation failed", description: err.error || "Unknown error", variant: "destructive" });
+        const message = (err?.data as { error?: string })?.error ?? "Unknown error";
+        toast({ title: "Generation failed", description: message, variant: "destructive" });
       }
     });
   };
