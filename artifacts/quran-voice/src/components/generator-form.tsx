@@ -190,10 +190,11 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
           onChange={e => setHfToken(e.target.value)}
           className="font-mono text-sm"
         />
-        <ol className="text-xs text-muted-foreground space-y-0.5 list-decimal list-inside">
-          <li>Go to <a href="https://huggingface.co/join" target="_blank" rel="noreferrer" className="underline text-primary">huggingface.co/join</a> and create a free account</li>
-          <li>Visit <a href="https://huggingface.co/settings/tokens/new?tokenType=fineGrained" target="_blank" rel="noreferrer" className="underline text-primary">Settings → Access Tokens → New Token</a></li>
-          <li>Choose <strong>Read</strong> access, copy the token, and paste it above</li>
+        <ol className="text-xs text-muted-foreground space-y-1 list-decimal list-inside">
+          <li>Create a free account at <a href="https://huggingface.co/join" target="_blank" rel="noreferrer" className="underline text-primary">huggingface.co/join</a></li>
+          <li>Open <a href="https://huggingface.co/settings/tokens/new?tokenType=fineGrained" target="_blank" rel="noreferrer" className="underline text-primary">Settings → Access Tokens → New Token</a> → pick <strong>Fine-grained</strong></li>
+          <li>Under <strong>Permissions</strong>, enable <strong>"Make calls to serverless Inference Providers"</strong></li>
+          <li>Create the token, copy it, and paste above</li>
         </ol>
       </div>
 

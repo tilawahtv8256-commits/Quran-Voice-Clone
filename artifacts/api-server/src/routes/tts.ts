@@ -80,6 +80,12 @@ async function callHuggingFace(text: string, hfToken?: string | null): Promise<B
       );
     }
 
+    if (response.status === 403) {
+      throw new Error(
+        'Token is missing "Inference Providers" permission. Create a new Fine-grained token at huggingface.co/settings/tokens and enable "Make calls to serverless Inference Providers".'
+      );
+    }
+
     if (!response.ok) {
       const errText = await response.text();
       const clean = errText.trim().startsWith("<")
