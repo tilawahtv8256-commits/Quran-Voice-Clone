@@ -3,13 +3,17 @@ info:
   # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: Quran Voice Generator API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: tts
+    description: Text-to-speech operations
+  - name: quran
+    description: Quran text operations
 paths:
   /healthz:
     get:
@@ -24,6 +28,99 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /tts/generate:
+    post:
+      operationId: generateTts
+      tags: [tts]
+      summary: Generate Arabic TTS audio
+      description: Generate MP3 audio from Arabic text using AI voice synthesis
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/TtsInput"
+      responses:
+        "200":
+          description: Audio generated successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/TtsResult"
+        "400":
+          description: Invalid input
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Generation failed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /tts/history:
+    get:
+      operationId: getTtsHistory
+      tags: [tts]
+      summary: Get recent generations
+      description: Returns list of recently generated audio files
+      responses:
+        "200":
+          description: List of generations
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/TtsRecord"
+
+  /quran/surahs:
+    get:
+      operationId: listSurahs
+      tags: [quran]
+      summary: List all surahs
+      description: Returns list of all 114 surahs of the Quran
+      responses:
+        "200":
+          description: List of surahs
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Surah"
+
+  /quran/surah/{number}:
+    get:
+      operationId: getSurah
+      tags: [quran]
+      summary: Get surah with ayahs
+      description: Returns a surah with all its Arabic ayahs
+      parameters:
+        - name: number
+          in: path
+          required: true
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 114
+      responses:
+        "200":
+          description: Surah with ayahs
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SurahDetail"
+        "404":
+          description: Surah not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
 components:
   schemas:
     HealthStatus:
@@ -34,3 +131,102 @@ components:
       required:
         - status
 
+    TtsInput:
+      type: object
+      required: [text]
+      properties:
+        text:
+          type: string
+          minLength: 1
+          description: Arabic text to convert to speech
+        hfToken:
+          type: ["string", "null"]
+          description: Optional Hugging Face API token for better rate limits
+        surahNumber:
+          type: ["integer", "null"]
+          description: Optional surah number for labeling
+        ayahRange:
+          type: ["string", "null"]
+          description: Optional ayah range e.g. "1-7"
+
+    TtsResult:
+      type: object
+      required: [audioUrl, id]
+      properties:
+        id:
+          type: string
+        audioUrl:
+          type: string
+        text:
+          type: string
+        createdAt:
+          type: string
+
+    TtsRecord:
+      type: object
+      required: [id, audioUrl, text, createdAt]
+      properties:
+        id:
+          type: string
+        audioUrl:
+          type: string
+        text:
+          type: string
+        surahNumber:
+          type: ["integer", "null"]
+        ayahRange:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+
+    Surah:
+      type: object
+      required: [number, name, englishName, ayahCount]
+      properties:
+        number:
+          type: integer
+        name:
+          type: string
+        englishName:
+          type: string
+        arabicName:
+          type: string
+        ayahCount:
+          type: integer
+
+    Ayah:
+      type: object
+      required: [number, text]
+      properties:
+        number:
+          type: integer
+        text:
+          type: string
+        numberInSurah:
+          type: integer
+
+    SurahDetail:
+      type: object
+      required: [number, name, englishName, ayahCount, ayahs]
+      properties:
+        number:
+          type: integer
+        name:
+          type: string
+        englishName:
+          type: string
+        arabicName:
+          type: string
+        ayahCount:
+          type: integer
+        ayahs:
+          type: array
+          items:
+            $ref: "#/components/schemas/Ayah"
+
+    ErrorResponse:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
