@@ -8,23 +8,23 @@
 
 export interface TtsInput {
   /**
-     * Arabic text to convert to speech
-     * @minLength 1
-     */
-  text: string;
-  /**
-     * Optional Hugging Face API token for better rate limits
-     * @nullable
-     */
-  hfToken?: string | null;
-  /**
-     * Optional surah number for labeling
+     * Surah number (1-114) for recitation mode
      * @nullable
      */
   surahNumber?: number | null;
   /**
-     * Optional ayah range e.g. "1-7"
+     * Ayah range e.g. "1-7" for recitation mode
      * @nullable
      */
   ayahRange?: string | null;
+  /**
+     * Reciter edition identifier e.g. "ar.alafasy"
+     * @nullable
+     */
+  reciter?: string | null;
+  /**
+     * Custom Arabic text (uses TTS, not a human reciter)
+     * @nullable
+     */
+  customText?: string | null;
 }

@@ -13,14 +13,28 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Loader2, Wand2 } from "lucide-react";
+import { Loader2, Mic, FileText } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
-export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: string, text: string) => void }) {
+const RECITERS = [
+  { id: "ar.alafasy", name: "Mishary Rashid Alafasy", arabicName: "مشاري العفاسي" },
+  { id: "ar.abdulbasitmurattal", name: "Abdul Basit (Murattal)", arabicName: "عبد الباسط عبد الصمد" },
+  { id: "ar.abdurrahmaansudais", name: "Abdurrahmaan As-Sudais", arabicName: "عبد الرحمن السديس" },
+  { id: "ar.husary", name: "Mahmoud Khalil Al-Husary", arabicName: "محمود خليل الحصري" },
+  { id: "ar.shaatree", name: "Abu Bakr Ash-Shaatree", arabicName: "أبو بكر الشاطري" },
+  { id: "ar.minshawi", name: "Mohamed Seddiq El-Minshawi", arabicName: "محمد صديق المنشاوي" },
+] as const;
+
+export function GeneratorForm({
+  onGenerated,
+}: {
+  onGenerated: (id: string, url: string, text: string, label: string) => void;
+}) {
   const { toast } = useToast();
   const queryClient = useQueryClient();
   const [mode, setMode] = useState<"surah" | "custom">("surah");
   const [selectedSurah, setSelectedSurah] = useState<string>("");
+  const [selectedReciter, setSelectedReciter] = useState<string>(RECITERS[0].id);
   const [startAyah, setStartAyah] = useState<string>("");
   const [endAyah, setEndAyah] = useState<string>("");
   const [customText, setCustomText] = useState("");
@@ -42,9 +56,6 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
   const generateTts = useGenerateTts();
 
   const handleGenerate = () => {
-    let textToGenerate = "";
-    let finalAyahRange: string | undefined;
-
     if (mode === "surah") {
       if (!surahDetail) {
         toast({ title: "Error", description: "Please select a Surah first", variant: "destructive" });
@@ -56,83 +67,129 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
         toast({ title: "Error", description: "Invalid Ayah range", variant: "destructive" });
         return;
       }
-      finalAyahRange = `${start}-${end}`;
-      textToGenerate = surahDetail.ayahs
-        .filter((a) => a.numberInSurah! >= start && a.numberInSurah! <= end)
-        .map((a) => a.text)
-        .join(" ");
+
+      const reciterName = RECITERS.find((r) => r.id === selectedReciter)?.name ?? selectedReciter;
+      const label = `Surah ${surahDetail.number} • ${surahDetail.englishName} • Ayah ${start}–${end} • ${reciterName}`;
+
+      generateTts.mutate(
+        {
+          data: {
+            surahNumber,
+            ayahRange: `${start}-${end}`,
+            reciter: selectedReciter,
+            customText: null,
+          },
+        },
+        {
+          onSuccess: (result) => {
+            toast({ title: "Done!", description: "Audio generated successfully" });
+            queryClient.invalidateQueries({ queryKey: getGetTtsHistoryQueryKey() });
+            onGenerated(result.id, result.audioUrl, result.text ?? "", label);
+          },
+          onError: (err) => {
+            const message = (err?.data as { error?: string })?.error ?? "Generation failed. Please try again.";
+            toast({ title: "Generation failed", description: message, variant: "destructive" });
+          },
+        }
+      );
     } else {
       if (!customText.trim()) {
-        toast({ title: "Error", description: "Please enter some text", variant: "destructive" });
+        toast({ title: "Error", description: "Please enter some Arabic text", variant: "destructive" });
         return;
       }
-      textToGenerate = customText.trim();
+      generateTts.mutate(
+        {
+          data: {
+            surahNumber: null,
+            ayahRange: null,
+            reciter: null,
+            customText: customText.trim(),
+          },
+        },
+        {
+          onSuccess: (result) => {
+            toast({ title: "Done!", description: "Audio generated successfully" });
+            queryClient.invalidateQueries({ queryKey: getGetTtsHistoryQueryKey() });
+            onGenerated(result.id, result.audioUrl, result.text ?? customText.trim(), "Custom Arabic Text");
+          },
+          onError: (err) => {
+            const message = (err?.data as { error?: string })?.error ?? "Generation failed. Please try again.";
+            toast({ title: "Generation failed", description: message, variant: "destructive" });
+          },
+        }
+      );
     }
-
-    generateTts.mutate(
-      {
-        data: {
-          text: textToGenerate,
-          hfToken: null,
-          surahNumber: mode === "surah" ? surahNumber : null,
-          ayahRange: finalAyahRange ?? null,
-        },
-      },
-      {
-        onSuccess: (result) => {
-          toast({ title: "Done!", description: "Audio generated successfully" });
-          queryClient.invalidateQueries({ queryKey: getGetTtsHistoryQueryKey() });
-          onGenerated(result.id, result.audioUrl, result.text ?? textToGenerate);
-        },
-        onError: (err) => {
-          const message = (err?.data as { error?: string })?.error ?? "Generation failed. Please try again.";
-          toast({ title: "Generation failed", description: message, variant: "destructive" });
-        },
-      }
-    );
   };
 
-  const selectedTextPreview = useMemo(() => {
-    if (mode === "custom") return customText;
-    if (!surahDetail) return "";
+  const ayahPreview = useMemo(() => {
+    if (mode !== "surah" || !surahDetail) return null;
     const start = parseInt(startAyah, 10) || 1;
     const end = parseInt(endAyah, 10) || surahDetail.ayahCount;
     return surahDetail.ayahs
       .filter((a) => a.numberInSurah! >= start && a.numberInSurah! <= end)
       .map((a) => a.text)
       .join(" ");
-  }, [mode, customText, surahDetail, startAyah, endAyah]);
+  }, [mode, surahDetail, startAyah, endAyah]);
+
+  const canGenerate =
+    !generateTts.isPending &&
+    (mode === "surah" ? !!selectedSurah : !!customText.trim());
 
   return (
     <div className="bg-card border rounded-2xl p-6 shadow-sm flex flex-col gap-6">
       <Tabs value={mode} onValueChange={(v) => setMode(v as "surah" | "custom")} className="w-full">
         <TabsList className="grid w-full grid-cols-2">
-          <TabsTrigger value="surah">Select Surah</TabsTrigger>
-          <TabsTrigger value="custom">Custom Text</TabsTrigger>
+          <TabsTrigger value="surah" className="gap-2">
+            <Mic className="h-4 w-4" />
+            Quran Recitation
+          </TabsTrigger>
+          <TabsTrigger value="custom" className="gap-2">
+            <FileText className="h-4 w-4" />
+            Custom Arabic Text
+          </TabsTrigger>
         </TabsList>
 
         <div className="mt-6">
-          <TabsContent value="surah" className="m-0 flex flex-col gap-4">
+          <TabsContent value="surah" className="m-0 flex flex-col gap-5">
             <div className="flex flex-col gap-2">
-              <Label>Surah</Label>
-              <Select value={selectedSurah} onValueChange={setSelectedSurah} disabled={isLoadingSurahs}>
+              <Label>Reciter</Label>
+              <Select value={selectedReciter} onValueChange={setSelectedReciter}>
                 <SelectTrigger>
-                  <SelectValue placeholder="Select a Surah" />
+                  <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  {surahs?.map((surah) => (
-                    <SelectItem key={surah.number} value={surah.number.toString()}>
-                      {surah.number}. {surah.englishName} ({surah.name})
+                  {RECITERS.map((r) => (
+                    <SelectItem key={r.id} value={r.id}>
+                      <span className="font-medium">{r.name}</span>
+                      <span className="text-muted-foreground ml-2 font-arabic">{r.arabicName}</span>
                     </SelectItem>
                   ))}
                 </SelectContent>
               </Select>
             </div>
 
-            {selectedSurah && surahDetail && (
+            <div className="flex flex-col gap-2">
+              <Label>Surah</Label>
+              <Select value={selectedSurah} onValueChange={setSelectedSurah} disabled={isLoadingSurahs}>
+                <SelectTrigger>
+                  <SelectValue placeholder="Select a Surah…" />
+                </SelectTrigger>
+                <SelectContent>
+                  {surahs?.map((surah) => (
+                    <SelectItem key={surah.number} value={surah.number.toString()}>
+                      <span className="font-mono text-muted-foreground text-xs mr-2">{String(surah.number).padStart(3, "0")}</span>
+                      {surah.englishName}
+                      <span className="font-arabic ml-2">{surah.name}</span>
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+
+            {surahDetail && (
               <div className="grid grid-cols-2 gap-4">
                 <div className="flex flex-col gap-2">
-                  <Label>Start Ayah (1–{surahDetail.ayahCount})</Label>
+                  <Label>From Ayah</Label>
                   <Input
                     type="number"
                     min={1}
@@ -142,7 +199,7 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
                   />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <Label>End Ayah (1–{surahDetail.ayahCount})</Label>
+                  <Label>To Ayah (of {surahDetail.ayahCount})</Label>
                   <Input
                     type="number"
                     min={1}
@@ -151,6 +208,14 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
                     onChange={(e) => setEndAyah(e.target.value)}
                   />
                 </div>
+              </div>
+            )}
+
+            {ayahPreview && (
+              <div className="bg-muted/30 border border-muted p-4 rounded-xl max-h-[180px] overflow-y-auto">
+                <p className="font-arabic text-xl leading-loose text-right text-foreground/90" dir="rtl">
+                  {ayahPreview}
+                </p>
               </div>
             )}
           </TabsContent>
@@ -164,42 +229,29 @@ export function GeneratorForm({ onGenerated }: { onGenerated: (id: string, url: 
               value={customText}
               onChange={(e) => setCustomText(e.target.value)}
             />
+            <p className="text-xs text-muted-foreground">
+              Custom text uses AI voice synthesis, not a real reciter.
+            </p>
           </TabsContent>
         </div>
       </Tabs>
 
-      {selectedTextPreview && (
-        <div className="bg-muted/30 border border-muted p-4 rounded-xl max-h-[200px] overflow-y-auto">
-          <p className="font-arabic text-xl leading-loose text-right text-foreground/90" dir="rtl">
-            {selectedTextPreview}
-          </p>
-        </div>
-      )}
-
-      <Button
-        size="lg"
-        className="w-full gap-2 text-base"
-        onClick={handleGenerate}
-        disabled={
-          generateTts.isPending ||
-          (mode === "surah" && !selectedSurah) ||
-          (mode === "custom" && !customText.trim())
-        }
-      >
+      <Button size="lg" className="w-full gap-2 text-base" onClick={handleGenerate} disabled={!canGenerate}>
         {generateTts.isPending ? (
           <>
             <Loader2 className="h-5 w-5 animate-spin" />
-            Generating Audio…
+            {mode === "surah" ? "Fetching recitation…" : "Generating audio…"}
           </>
         ) : (
           <>
-            <Wand2 className="h-5 w-5" />
-            Generate Audio
+            <Mic className="h-5 w-5" />
+            {mode === "surah" ? "Generate Recitation" : "Generate Audio"}
           </>
         )}
       </Button>
-      <p className="text-center text-xs text-muted-foreground">
-        Generated audio is AI-synthesized and copyright-free for YouTube
+
+      <p className="text-center text-xs text-muted-foreground -mt-2">
+        Recitations are sourced from free, copyright-safe audio archives
       </p>
     </div>
   );

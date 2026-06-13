@@ -10,5 +10,7 @@ export interface TtsResult {
   id: string;
   audioUrl: string;
   text?: string;
+  /** @nullable */
+  reciter?: string | null;
   createdAt?: string;
 }

@@ -9,10 +9,15 @@
 export interface TtsRecord {
   id: string;
   audioUrl: string;
-  text: string;
+  /** @nullable */
+  text?: string | null;
   /** @nullable */
   surahNumber?: number | null;
   /** @nullable */
   ayahRange?: string | null;
+  /** @nullable */
+  reciter?: string | null;
+  /** @nullable */
+  label?: string | null;
   createdAt: string;
 }

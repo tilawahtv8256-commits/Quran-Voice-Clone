@@ -33,8 +33,8 @@ paths:
     post:
       operationId: generateTts
       tags: [tts]
-      summary: Generate Arabic TTS audio
-      description: Generate MP3 audio from Arabic text using AI voice synthesis
+      summary: Generate Quran recitation audio
+      description: Generate MP3 audio from a surah/ayah range using a real human reciter, or from custom Arabic text using TTS
       requestBody:
         required: true
         content:
@@ -133,21 +133,19 @@ components:
 
     TtsInput:
       type: object
-      required: [text]
       properties:
-        text:
-          type: string
-          minLength: 1
-          description: Arabic text to convert to speech
-        hfToken:
-          type: ["string", "null"]
-          description: Optional Hugging Face API token for better rate limits
         surahNumber:
           type: ["integer", "null"]
-          description: Optional surah number for labeling
+          description: Surah number (1-114) for recitation mode
         ayahRange:
           type: ["string", "null"]
-          description: Optional ayah range e.g. "1-7"
+          description: Ayah range e.g. "1-7" for recitation mode
+        reciter:
+          type: ["string", "null"]
+          description: Reciter edition identifier e.g. "ar.alafasy"
+        customText:
+          type: ["string", "null"]
+          description: Custom Arabic text (uses TTS, not a human reciter)
 
     TtsResult:
       type: object
@@ -159,22 +157,28 @@ components:
           type: string
         text:
           type: string
+        reciter:
+          type: ["string", "null"]
         createdAt:
           type: string
 
     TtsRecord:
       type: object
-      required: [id, audioUrl, text, createdAt]
+      required: [id, audioUrl, createdAt]
       properties:
         id:
           type: string
         audioUrl:
           type: string
         text:
-          type: string
+          type: ["string", "null"]
         surahNumber:
           type: ["integer", "null"]
         ayahRange:
+          type: ["string", "null"]
+        reciter:
+          type: ["string", "null"]
+        label:
           type: ["string", "null"]
         createdAt:
           type: string

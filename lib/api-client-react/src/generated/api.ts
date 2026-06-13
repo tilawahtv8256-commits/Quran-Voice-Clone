@@ -128,8 +128,8 @@ export const getGenerateTtsUrl = () => {
 }
 
 /**
- * Generate MP3 audio from Arabic text using AI voice synthesis
- * @summary Generate Arabic TTS audio
+ * Generate MP3 audio from a surah/ayah range using a real human reciter, or from custom Arabic text using TTS
+ * @summary Generate Quran recitation audio
  */
 export const generateTts = async (ttsInput: TtsInput, options?: RequestInit): Promise<TtsResult> => {
 
@@ -178,7 +178,7 @@ const {mutation: mutationOptions, request: requestOptions} = options ?
     export type GenerateTtsMutationError = ErrorType<ErrorResponse>
 
     /**
- * @summary Generate Arabic TTS audio
+ * @summary Generate Quran recitation audio
  */
 export const useGenerateTts = <TError = ErrorType<ErrorResponse>,
     TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof generateTts>>, TError,{data: BodyType<TtsInput>}, TContext>, request?: SecondParameter<typeof customFetch>}

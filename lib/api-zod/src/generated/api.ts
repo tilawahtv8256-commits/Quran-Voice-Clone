@@ -18,23 +18,21 @@ export const HealthCheckResponse = zod.object({
 
 
 /**
- * Generate MP3 audio from Arabic text using AI voice synthesis
- * @summary Generate Arabic TTS audio
+ * Generate MP3 audio from a surah/ayah range using a real human reciter, or from custom Arabic text using TTS
+ * @summary Generate Quran recitation audio
  */
-
-
-
 export const GenerateTtsBody = zod.object({
-  "text": zod.string().min(1).describe('Arabic text to convert to speech'),
-  "hfToken": zod.string().nullish().describe('Optional Hugging Face API token for better rate limits'),
-  "surahNumber": zod.number().nullish().describe('Optional surah number for labeling'),
-  "ayahRange": zod.string().nullish().describe('Optional ayah range e.g. \"1-7\"')
+  "surahNumber": zod.number().nullish().describe('Surah number (1-114) for recitation mode'),
+  "ayahRange": zod.string().nullish().describe('Ayah range e.g. \"1-7\" for recitation mode'),
+  "reciter": zod.string().nullish().describe('Reciter edition identifier e.g. \"ar.alafasy\"'),
+  "customText": zod.string().nullish().describe('Custom Arabic text (uses TTS, not a human reciter)')
 })
 
 export const GenerateTtsResponse = zod.object({
   "id": zod.string(),
   "audioUrl": zod.string(),
   "text": zod.string().optional(),
+  "reciter": zod.string().nullish(),
   "createdAt": zod.string().optional()
 })
 
@@ -46,9 +44,11 @@ export const GenerateTtsResponse = zod.object({
 export const GetTtsHistoryResponseItem = zod.object({
   "id": zod.string(),
   "audioUrl": zod.string(),
-  "text": zod.string(),
+  "text": zod.string().nullish(),
   "surahNumber": zod.number().nullish(),
   "ayahRange": zod.string().nullish(),
+  "reciter": zod.string().nullish(),
+  "label": zod.string().nullish(),
   "createdAt": zod.string()
 })
 export const GetTtsHistoryResponse = zod.array(GetTtsHistoryResponseItem)
