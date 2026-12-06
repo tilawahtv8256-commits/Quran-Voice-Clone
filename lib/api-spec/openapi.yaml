@@ -1,19 +1,27 @@
 openapi: 3.1.0
 info:
-  # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: Quran Voice Generator API
+  description: Islamic Video Studio & Quran Voice Production API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: voices
+    description: Voice Profile Management
+  - name: jobs
+    description: Audio & Video Production Jobs
+  - name: ledger
+    description: Rights Ledger & Compliance
+  - name: system
+    description: System and Hardware Diagnostics
   - name: tts
-    description: Text-to-speech operations
+    description: Reference Text-to-speech operations
   - name: quran
     description: Quran text operations
+
 paths:
   /healthz:
     get:
@@ -29,12 +37,254 @@ paths:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
 
+  /system/hardware:
+    get:
+      operationId: getHardwareInfo
+      tags: [system]
+      summary: Hardware and Engine Diagnostics
+      description: Returns GPU, CPU, PyTorch and FFmpeg hardware capability
+      responses:
+        "200":
+          description: Hardware diagnostic information
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HardwareInfo"
+
+  /voices:
+    get:
+      operationId: listVoiceProfiles
+      tags: [voices]
+      summary: List all voice profiles
+      responses:
+        "200":
+          description: List of voice profiles
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/VoiceProfile"
+    post:
+      operationId: createVoiceProfile
+      tags: [voices]
+      summary: Create a personal voice profile
+      description: Upload reference audio with transcript and legal consent
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateVoiceProfileInput"
+      responses:
+        "201":
+          description: Profile created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VoiceProfile"
+        "400":
+          description: Validation error or missing consent
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /voices/{id}:
+    get:
+      operationId: getVoiceProfile
+      tags: [voices]
+      summary: Get voice profile by ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Voice profile details
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VoiceProfile"
+        "404":
+          description: Profile not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+    delete:
+      operationId: deleteVoiceProfile
+      tags: [voices]
+      summary: Delete a voice profile
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Profile deleted
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+        "404":
+          description: Profile not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /voices/{id}/test:
+    post:
+      operationId: testVoiceProfile
+      tags: [voices]
+      summary: Generate a test audio sample
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/TestVoiceInput"
+      responses:
+        "200":
+          description: Test sample generated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VoiceTestResult"
+        "400":
+          description: Generation error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /jobs:
+    get:
+      operationId: listJobs
+      tags: [jobs]
+      summary: List all audio and video production jobs
+      responses:
+        "200":
+          description: List of jobs
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/JobRecord"
+    post:
+      operationId: createJob
+      tags: [jobs]
+      summary: Submit a new generation or video assembly job
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateJobInput"
+      responses:
+        "201":
+          description: Job created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/JobRecord"
+        "400":
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /jobs/{id}:
+    get:
+      operationId: getJob
+      tags: [jobs]
+      summary: Get job status and output
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Job details
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/JobRecord"
+        "404":
+          description: Job not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /jobs/{id}/review:
+    post:
+      operationId: reviewJob
+      tags: [jobs]
+      summary: Submit human Tajweed & pronunciation review
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ReviewJobInput"
+      responses:
+        "200":
+          description: Review recorded
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/JobRecord"
+        "400":
+          description: Invalid review action
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /ledger:
+    get:
+      operationId: getLedger
+      tags: [ledger]
+      summary: Get Rights Ledger
+      description: Returns rights compliance records for all assets and exports
+      responses:
+        "200":
+          description: Rights ledger entries
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/LedgerEntry"
+
   /tts/generate:
     post:
       operationId: generateTts
       tags: [tts]
-      summary: Generate Quran recitation audio
-      description: Generate MP3 audio from a surah/ayah range using a real human reciter, or from custom Arabic text using TTS
+      summary: Generate reference Quran recitation audio
+      description: Reference listening feature using real reciter CDN or Google TTS (not for YouTube monetization)
       requestBody:
         required: true
         content:
@@ -65,8 +315,7 @@ paths:
     get:
       operationId: getTtsHistory
       tags: [tts]
-      summary: Get recent generations
-      description: Returns list of recently generated audio files
+      summary: Get reference generations history
       responses:
         "200":
           description: List of generations
@@ -82,7 +331,6 @@ paths:
       operationId: listSurahs
       tags: [quran]
       summary: List all surahs
-      description: Returns list of all 114 surahs of the Quran
       responses:
         "200":
           description: List of surahs
@@ -98,7 +346,6 @@ paths:
       operationId: getSurah
       tags: [quran]
       summary: Get surah with ayahs
-      description: Returns a surah with all its Arabic ayahs
       parameters:
         - name: number
           in: path
@@ -125,27 +372,270 @@ components:
   schemas:
     HealthStatus:
       type: object
+      required: [status]
       properties:
         status:
           type: string
-      required:
-        - status
+
+    HardwareInfo:
+      type: object
+      required: [platform, device_type, torch_installed, ffmpeg_installed]
+      properties:
+        platform:
+          type: string
+        device_type:
+          type: string
+        gpu_name:
+          type: ["string", "null"]
+        torch_installed:
+          type: boolean
+        torch_version:
+          type: ["string", "null"]
+        ffmpeg_installed:
+          type: boolean
+        ffmpeg_path:
+          type: ["string", "null"]
+        cpu_count:
+          type: integer
+        warnings:
+          type: array
+          items:
+            type: string
+
+    VoiceProfile:
+      type: object
+      required: [id, name, engine, status, createdAt, referenceAudioUrl, referenceTranscript, consent]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        engine:
+          type: string
+        status:
+          type: string
+          enum: [draft, validated, ready, rejected]
+        createdAt:
+          type: string
+        referenceAudioUrl:
+          type: string
+        referenceTranscript:
+          type: string
+        durationSeconds:
+          type: ["number", "null"]
+        licenseNotes:
+          type: string
+        consent:
+          $ref: "#/components/schemas/VoiceConsent"
+
+    VoiceConsent:
+      type: object
+      required: [isOwnVoice, allowCloning, signedAt]
+      properties:
+        isOwnVoice:
+          type: boolean
+        allowCloning:
+          type: boolean
+        signedAt:
+          type: string
+
+    CreateVoiceProfileInput:
+      type: object
+      required: [name, engine, referenceTranscript, isOwnVoice, allowCloning, audioBase64]
+      properties:
+        name:
+          type: string
+        engine:
+          type: string
+          default: f5tts_arabic
+        referenceTranscript:
+          type: string
+        isOwnVoice:
+          type: boolean
+        allowCloning:
+          type: boolean
+        audioBase64:
+          type: string
+          description: Data URL or Base64 string of the uploaded audio (WAV or MP3)
+
+    TestVoiceInput:
+      type: object
+      required: [text]
+      properties:
+        text:
+          type: string
+
+    VoiceTestResult:
+      type: object
+      required: [id, audioUrl, text, status, createdAt]
+      properties:
+        id:
+          type: string
+        audioUrl:
+          type: string
+        text:
+          type: string
+        status:
+          type: string
+        notes:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+
+    JobRecord:
+      type: object
+      required: [id, profileId, contentType, title, text, status, reviewState, createdAt]
+      properties:
+        id:
+          type: string
+        profileId:
+          type: string
+        profileName:
+          type: ["string", "null"]
+        contentType:
+          type: string
+          enum: [zikr, dua, quran]
+        title:
+          type: string
+        text:
+          type: string
+        surahNumber:
+          type: ["integer", "null"]
+        ayahStart:
+          type: ["integer", "null"]
+        ayahEnd:
+          type: ["integer", "null"]
+        edition:
+          type: ["string", "null"]
+        rightsBasis:
+          type: string
+          enum: [OWNED, LICENSED, PERMISSION_GRANTED]
+        visualTemplate:
+          type: string
+        status:
+          type: string
+          enum: [queued, processing, completed, needs_review, failed]
+        reviewState:
+          type: string
+          enum: [not_required, pending, approved, rejected]
+        reviewerName:
+          type: ["string", "null"]
+        reviewNotes:
+          type: ["string", "null"]
+        audioUrl:
+          type: ["string", "null"]
+        videoUrl:
+          type: ["string", "null"]
+        rightsLedgerId:
+          type: ["string", "null"]
+        errorMessage:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+
+    CreateJobInput:
+      type: object
+      required: [profileId, contentType, title, text, rightsBasis]
+      properties:
+        profileId:
+          type: string
+        contentType:
+          type: string
+          enum: [zikr, dua, quran]
+        title:
+          type: string
+        text:
+          type: string
+        surahNumber:
+          type: ["integer", "null"]
+        ayahStart:
+          type: ["integer", "null"]
+        ayahEnd:
+          type: ["integer", "null"]
+        edition:
+          type: ["string", "null"]
+        rightsBasis:
+          type: string
+          enum: [OWNED, LICENSED, PERMISSION_GRANTED]
+          default: OWNED
+        visualTemplate:
+          type: string
+          default: nature_particles
+        renderVideo:
+          type: boolean
+          default: false
+
+    ReviewJobInput:
+      type: object
+      required: [action, reviewerName]
+      properties:
+        action:
+          type: string
+          enum: [approve, reject]
+        reviewerName:
+          type: string
+        tajweedChecklist:
+          type: array
+          items:
+            type: string
+        notes:
+          type: ["string", "null"]
+
+    LedgerEntry:
+      type: object
+      required: [id, timestamp, exportType, voiceProfileId, rightsBasis, complianceAssertion]
+      properties:
+        id:
+          type: string
+        timestamp:
+          type: string
+        jobId:
+          type: ["string", "null"]
+        exportType:
+          type: string
+        voiceProfileId:
+          type: string
+        voiceProfileName:
+          type: ["string", "null"]
+        textSource:
+          type: string
+        rightsBasis:
+          type: string
+        visualLicense:
+          type: ["string", "null"]
+        audioLicense:
+          type: ["string", "null"]
+        engineName:
+          type: string
+        engineLicense:
+          type: string
+        tajweedApproved:
+          type: boolean
+        reviewerName:
+          type: ["string", "null"]
+        complianceAssertion:
+          type: string
+
+    SuccessResponse:
+      type: object
+      required: [success]
+      properties:
+        success:
+          type: boolean
+        message:
+          type: ["string", "null"]
 
     TtsInput:
       type: object
       properties:
         surahNumber:
           type: ["integer", "null"]
-          description: Surah number (1-114) for recitation mode
         ayahRange:
           type: ["string", "null"]
-          description: Ayah range e.g. "1-7" for recitation mode
         reciter:
           type: ["string", "null"]
-          description: Reciter edition identifier e.g. "ar.alafasy"
         customText:
           type: ["string", "null"]
-          description: Custom Arabic text (uses TTS, not a human reciter)
 
     TtsResult:
       type: object

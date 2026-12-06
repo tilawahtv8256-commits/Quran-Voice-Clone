@@ -47,3 +47,32 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# Islamic Video Studio / Voice Data & Models
+data/profiles/*
+!data/profiles/.gitkeep
+data/jobs/*
+!data/jobs/.gitkeep
+data/assets/*
+!data/assets/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+data/youtube_token.json
+data/youtube_client_secret.json
+data/youtube_oauth_state.json
+models/*
+!models/.gitkeep
+artifacts/api-server/uploads/*.mp3
+artifacts/api-server/uploads/*.wav
+.env
+.env.local
+logs/
+data/quranicaudio_probe/
+output_*.mp4
+test_*.mp4
+single_loop_master_*.mp4
+single_mastered_audio.wav
+morphed_*.wav
+raw_verses_auto.wav
+pure_surah_unclaimed.wav
+

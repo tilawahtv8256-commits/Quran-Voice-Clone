@@ -1,0 +1,122 @@
+{
+  "publishedKeys": [
+    "full:1:1-7:ar.abdullahjuhany:ar_en",
+    "full:1:1-7:archive.ayman_swaid:ar_en",
+    "page:1:archive.asad_attari:ar_en",
+    "full:55:1-78:archive.ayman_swaid:ar_en",
+    "full:55:archive.ayman_swaid:ar_en",
+    "short:114:archive.ayman_swaid:ar_en",
+    "short:113:archive.abdullah_khalaf:ar_en",
+    "short:112:archive.hassan_wagdy:ar_en",
+    "short:111:archive.abdurrahman_benmoussa:ar_en",
+    "short:110:qari_asad_attari:ar_en",
+    "full:18:archive.abdurrahman_benmoussa:ar_en",
+    "short:114:qari_asad_attari:ar_en",
+    "short:113:archive.ayman_swaid:ar_en",
+    "short:112:archive.qa_168:ar_en",
+    "short:111:archive.qa_53:ar_en",
+    "full:78:archive.ayman_swaid:ar_en",
+    "short:110:archive.qa_130:ar_en",
+    "short:109:archive.qa_85:ar_en",
+    "short:108:archive.qa_81:ar_en",
+    "short:106:archive.qa_18:ar_en",
+    "short:105:archive.qa_23:ar_en",
+    "short:103:archive.qa_103:ar_en",
+    "full:78:archive.qa_81:ar_en"
+  ],
+  "updatedAt": "2026-12-06T17:03:14.871146Z",
+  "records": {
+    "full:1:1-7:ar.abdullahjuhany:ar_en": {
+      "videoId": "ndiG6E3ZRhU",
+      "publishedAt": "2026-11-29T16:52:42.606823Z"
+    },
+    "full:1:1-7:archive.ayman_swaid:ar_en": {
+      "videoId": "5_7vtoRcLtk",
+      "publishedAt": "2026-11-29T17:46:26.612116Z"
+    },
+    "page:1:archive.asad_attari:ar_en": {
+      "videoId": "gpxH7VutC4g",
+      "publishedAt": "2026-11-29T18:12:01.965907Z"
+    },
+    "full:55:1-78:archive.ayman_swaid:ar_en": {
+      "videoId": "iC-oRoMcjis",
+      "publishedAt": "2026-11-30T13:13:49.682537Z"
+    },
+    "full:55:archive.ayman_swaid:ar_en": {
+      "videoId": "E7TiMcS4568",
+      "publishedAt": "2026-12-05T08:26:16.657629Z"
+    },
+    "short:114:archive.ayman_swaid:ar_en": {
+      "videoId": "y58ms4DLVxo",
+      "publishedAt": "2026-12-05T08:39:37.906985Z"
+    },
+    "short:113:archive.abdullah_khalaf:ar_en": {
+      "videoId": "B9G3n9z373o",
+      "publishedAt": "2026-12-05T08:41:56.591835Z"
+    },
+    "short:112:archive.hassan_wagdy:ar_en": {
+      "videoId": "qOTBBwK1P08",
+      "publishedAt": "2026-12-05T08:43:27.189443Z"
+    },
+    "short:111:archive.abdurrahman_benmoussa:ar_en": {
+      "videoId": "363wFD-AXlY",
+      "publishedAt": "2026-12-05T08:47:02.800717Z"
+    },
+    "short:110:qari_asad_attari:ar_en": {
+      "videoId": "sL0LnJITh8g",
+      "publishedAt": "2026-12-05T08:49:40.478375Z"
+    },
+    "full:18:archive.abdurrahman_benmoussa:ar_en": {
+      "videoId": "rWNLe98jm3k",
+      "publishedAt": "2026-12-06T07:11:37.157600Z"
+    },
+    "short:114:qari_asad_attari:ar_en": {
+      "videoId": "ZqqyyfHne4c",
+      "publishedAt": "2026-12-06T07:26:24.216262Z"
+    },
+    "short:113:archive.ayman_swaid:ar_en": {
+      "videoId": "dQBjirHSl1I",
+      "publishedAt": "2026-12-06T07:28:53.506232Z"
+    },
+    "short:112:archive.qa_168:ar_en": {
+      "videoId": "pvh4dbHYevU",
+      "publishedAt": "2026-12-06T07:31:52.147382Z"
+    },
+    "short:111:archive.qa_53:ar_en": {
+      "videoId": "ydWq0-zpOjY",
+      "publishedAt": "2026-12-06T07:33:19.616832Z"
+    },
+    "full:78:archive.ayman_swaid:ar_en": {
+      "videoId": "A44ghUf76kU",
+      "publishedAt": "2026-12-06T07:33:35.718410Z"
+    },
+    "short:110:archive.qa_130:ar_en": {
+      "videoId": "-jtOaXkFIH4",
+      "publishedAt": "2026-12-06T07:35:00.676700Z"
+    },
+    "short:109:archive.qa_85:ar_en": {
+      "videoId": "A44ghUf76kU",
+      "publishedAt": "2026-12-06T07:50:20.128269Z"
+    },
+    "short:108:archive.qa_81:ar_en": {
+      "videoId": "ZdjRe3gUkt4",
+      "publishedAt": "2026-12-06T07:54:01.577195Z"
+    },
+    "short:106:archive.qa_18:ar_en": {
+      "videoId": "cmYGQr1Vh3w",
+      "publishedAt": "2026-12-06T07:59:41.081572Z"
+    },
+    "short:105:archive.qa_23:ar_en": {
+      "videoId": "4AA_XpuyaLE",
+      "publishedAt": "2026-12-06T08:03:36.127752Z"
+    },
+    "short:103:archive.qa_103:ar_en": {
+      "videoId": "JJseN2eRebw",
+      "publishedAt": "2026-12-06T08:14:01.450825Z"
+    },
+    "full:78:archive.qa_81:ar_en": {
+      "videoId": "QTp3hv57qjA",
+      "publishedAt": "2026-12-06T17:03:14.871067Z"
+    }
+  }
+}

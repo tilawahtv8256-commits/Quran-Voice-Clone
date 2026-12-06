@@ -1,0 +1,214 @@
+import os
+import json
+import argparse
+import urllib.request
+from datetime import datetime
+
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(ROOT_DIR, "data")
+QUEUE_PATH = os.path.join(DATA_DIR, "autopilot_queue.json")
+LEDGER_PATH = os.path.join(DATA_DIR, "published_ledger.json")
+SURAH_NAMES_PATH = os.path.join(DATA_DIR, "surah_names_all.json")
+
+ZERO_CLAIM_QARIS = [
+    ("qari_asad_attari", "Qari Asad Raza Attari (Dawat-e-Islami)"),
+    ("archive.ayman_swaid", "Sheikh Ayman Rushdi Swaid"),
+    ("archive.qa_168", "Raad Mohammad al-Kurdi"),
+    ("archive.qa_53", "Muhammad al-Luhaidan"),
+    ("archive.qa_130", "Wadee Hammadi Al Yamani"),
+    ("archive.qa_85", "Hatem Farid"),
+    ("archive.qa_81", "Adel Kalbani"),
+    ("archive.qa_11", "AbdulMuhsin al-Qasim"),
+    ("archive.qa_18", "Salah Bukhatir"),
+    ("archive.qa_23", "Tawfeeq ibn Sa'id as-Sawa'igh"),
+    ("archive.qa_35", "Saleh al Taleb"),
+    ("archive.qa_103", "Ibrahim Al Akhdar"),
+    ("archive.qa_163", "Abdulaziz bin Saleh al-Zahrani"),
+    ("archive.abdullah_khalaf", "Sheikh Abdullah Al-Khalaf"),
+]
+
+PRESETS = ["nature_particles", "morning_barakah", "night_moon", "rain_sleep"]
+
+LONG_TIMES = [
+    ("05:00 AM", "05:00 AM IST"),
+    ("08:00 AM", "08:00 AM IST"),
+    ("12:00 PM", "12:00 PM IST"),
+    ("04:00 PM", "04:00 PM IST"),
+    ("07:30 PM", "07:30 PM IST"),
+    ("10:30 PM", "10:30 PM IST"),
+]
+
+
+def load_json(path, default):
+    if not os.path.exists(path):
+        return default
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+VERIFIED_QARIS_PATH = os.path.join(DATA_DIR, "verified_zero_claim_qaris.json")
+
+
+def _url_exists(url: str) -> bool:
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=6) as r:
+            return r.status == 200
+    except Exception:
+        return False
+
+
+def build_daily_20_queue(active_date: str, dry_run: bool = False, force: bool = False):
+    if not force and os.path.exists(QUEUE_PATH):
+        existing = load_json(QUEUE_PATH, {})
+        if existing.get("activeDate") == active_date and existing.get("slots"):
+            print(f"ℹ️ Queue for {active_date} already exists ({len(existing['slots'])} slots). Skipping rebuild (use --force to overwrite).")
+            return existing
+    surahs = load_json(SURAH_NAMES_PATH, {})
+    ledger = load_json(LEDGER_PATH, {"publishedKeys": []})
+    verified_map = load_json(VERIFIED_QARIS_PATH, {})
+    published_keys = set(ledger.get("publishedKeys", []))
+
+    # Long candidates: Surahs 1..114 ordered for high engagement (famous Surahs first, then sequential)
+    priority_long = [36, 55, 56, 67, 18, 78, 32, 48, 73, 71, 72, 76, 87, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
+    all_nums = [int(k) for k in surahs.keys()]
+    long_order = priority_long + [n for n in sorted(all_nums) if n not in priority_long]
+
+    # Short candidates: Surahs 87..114 (concise Surahs ideal for <60s Shorts)
+    short_order = list(range(114, 86, -1)) + list(range(86, 77, -1))
+
+    slots = []
+    used_keys = set(published_keys)
+    slot_idx = 1
+    q_idx = 0
+
+    # 1. Slots 1-14: 14 Shorts / Short Surahs FIRST (fast render + first 6 auto-upload via YouTube API)
+    for s_num in short_order * 2:
+        if slot_idx > 14:
+            break
+        s_info = surahs.get(str(s_num))
+        if not s_info:
+            continue
+        s_ar, s_en = s_info[0], s_info[1].replace("SURAH ", "").title()
+        # Pick first Qari in rotation whose track URL is verified alive (no 404s)
+        chosen_q = None
+        for offset in range(len(ZERO_CLAIM_QARIS)):
+            cand_id, cand_name = ZERO_CLAIM_QARIS[(q_idx + offset) % len(ZERO_CLAIM_QARIS)]
+            ck_cand = f"short:{s_num}:{cand_id}:ar_en"
+            if ck_cand in used_keys:
+                continue
+            lookup = "archive.asad_attari" if cand_id == "qari_asad_attari" else cand_id
+            test_url = verified_map.get(lookup, {}).get(str(s_num))
+            if not test_url or _url_exists(test_url):
+                chosen_q = (cand_id, cand_name, ck_cand)
+                break
+        if not chosen_q:
+            q_idx += 1
+            continue
+        qari_id, qari_name, ck = chosen_q
+        used_keys.add(ck)
+        slots.append({
+            "slotIndex": slot_idx,
+            "jobId": f"job_{active_date}_s{s_num:03d}_{qari_id.replace('.', '_')}_short",
+            "time": f"Short #{slot_idx:02d}",
+            "targetPublishTime": f"Batch Short #{slot_idx:02d}",
+            "contentKey": ck,
+            "tier": "power_short",
+            "format": "short",
+            "category": "Zero-Claim Quran Short (9:16)",
+            "surahNumber": s_num,
+            "surahEnglish": s_en,
+            "surahArabic": s_ar,
+            "ayahStart": 1,
+            "ayahEnd": None,
+            "pageNumber": None,
+            "language": "ar_en",
+            "preset": PRESETS[(slot_idx - 1) % len(PRESETS)],
+            "qari": qari_id,
+            "qariName": qari_name,
+            "status": "pending",
+            "progress": 0,
+            "stage": "Queued (API Auto-Upload Slot)" if slot_idx <= 6 else "Queued (Local 9:16 MP4 + ZIP)"
+        })
+        slot_idx += 1
+        q_idx += 1
+
+    # 2. Slots 15-20: 6 Long 25+ min Full Surahs AFTER Shorts
+    long_idx = 0
+    for s_num in long_order:
+        if slot_idx > 20:
+            break
+        s_info = surahs.get(str(s_num))
+        if not s_info:
+            continue
+        s_ar, s_en = s_info[0], s_info[1].replace("SURAH ", "").title()
+        chosen_q = None
+        for offset in range(len(ZERO_CLAIM_QARIS)):
+            cand_id, cand_name = ZERO_CLAIM_QARIS[(q_idx + offset) % len(ZERO_CLAIM_QARIS)]
+            ck_cand = f"full:{s_num}:{cand_id}:ar_en"
+            if ck_cand in used_keys:
+                continue
+            lookup = "archive.asad_attari" if cand_id == "qari_asad_attari" else cand_id
+            test_url = verified_map.get(lookup, {}).get(str(s_num))
+            if not test_url or _url_exists(test_url):
+                chosen_q = (cand_id, cand_name, ck_cand)
+                break
+        if not chosen_q:
+            q_idx += 1
+            continue
+        qari_id, qari_name, ck = chosen_q
+        used_keys.add(ck)
+        t_disp, t_ist = LONG_TIMES[long_idx % len(LONG_TIMES)]
+        long_idx += 1
+        slots.append({
+            "slotIndex": slot_idx,
+            "jobId": f"job_{active_date}_s{s_num:03d}_{qari_id.replace('.', '_')}_long",
+            "time": t_disp,
+            "targetPublishTime": t_ist,
+            "contentKey": ck,
+            "tier": "full_surah",
+            "format": "long_form",
+            "category": "Zero-Claim Full Surah (25+ Min)",
+            "surahNumber": s_num,
+            "surahEnglish": s_en,
+            "surahArabic": s_ar,
+            "ayahStart": 1,
+            "ayahEnd": None,
+            "pageNumber": None,
+            "language": "ar_en",
+            "preset": PRESETS[(slot_idx - 1) % len(PRESETS)],
+            "qari": qari_id,
+            "qariName": qari_name,
+            "status": "pending",
+            "progress": 0,
+            "stage": "Queued (Local 25-Min MP4 + ZIP)"
+        })
+        slot_idx += 1
+        q_idx += 1
+
+    queue_data = {
+        "activeDate": active_date,
+        "autoScheduleYouTube": True,
+        "maxDailyUploads": 6,
+        "totalDailySlots": len(slots),
+        "updatedAt": datetime.utcnow().isoformat() + "Z",
+        "slots": slots,
+    }
+
+    if not dry_run:
+        with open(QUEUE_PATH, "w", encoding="utf-8") as f:
+            json.dump(queue_data, f, indent=2, ensure_ascii=False)
+        print(f"✅ Built {len(slots)}-slot queue ({sum(1 for s in slots if s['format']=='long_form')} Long + {sum(1 for s in slots if s['format']=='short')} Shorts) -> {QUEUE_PATH}")
+    else:
+        print(f"[DRY RUN] Would build {len(slots)} slots")
+
+    return queue_data
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--date", default=datetime.now().strftime("%Y-%m-%d"))
+    parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--force", action="store_true", help="Overwrite existing queue for the same date")
+    args = parser.parse_args()
+    build_daily_20_queue(args.date, dry_run=args.dry_run, force=args.force)

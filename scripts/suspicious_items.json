@@ -1,0 +1,5254 @@
+[
+  {
+    "upc": "000000034110",
+    "name": "Butane Ultra Pure Plus 420ml Bx/12 test123",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "GOURMET INNOVATIONS",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000000109",
+    "name": "10mm Glass Nectar Collector with 10mm Tipp",
+    "dept": "PIPES RELATED",
+    "cat": "PIPE RELATED",
+    "mfr": "test01",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000000415",
+    "name": "Pipe Screens Silver test- 1",
+    "dept": "PIPES RELATED",
+    "cat": "PIPES-HAND PIPES",
+    "mfr": "JACOBS",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TestProd123$**/.",
+    "name": "Test Lottery 4552121",
+    "dept": "ELECTRIC CIG EJUICE",
+    "cat": "Soda",
+    "mfr": "CHOICE WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "998977997988",
+    "name": "Test Product POS 12345678",
+    "dept": "New Dept POS 4545",
+    "cat": "Test Category POS",
+    "mfr": "Manufacturer POS",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "546666464666",
+    "name": "Test Product POS 33",
+    "dept": "Department POS 23",
+    "cat": "Test Category POS",
+    "mfr": "Test Manufacturer POS 33",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "NAE333556558",
+    "name": "Test Product POS 34",
+    "dept": "New Dept POS 4545",
+    "cat": "ELECTRIC CIG ACCESSORY",
+    "mfr": "GENERIC",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "050200006203",
+    "name": "TestProdNewDec23",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TestProdNewDec231",
+    "name": "TestProdNewDec231",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TestProdNewDec232",
+    "name": "TestProdNewDec232",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TestProdNewDec233",
+    "name": "TestProdNewDec233",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TestProdNewDec234",
+    "name": "TestProdNewDec234",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TestProdNewDec235",
+    "name": "TestProdNewDec235",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TestProdNewDec236",
+    "name": "TestProdNewDec236 12345",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TestProdNewDec237",
+    "name": "TestProdNewDec237",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "444445757575",
+    "name": "Test Product POS 5655",
+    "dept": "INCENSE WILDBERRY",
+    "cat": "vAPORIZER aCCESSORIES u",
+    "mfr": "RAMADON",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500639",
+    "name": "Prod 1",
+    "dept": "Dep 11",
+    "cat": "Beer A",
+    "mfr": "Man 1",
+    "reasons": [
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657500644",
+    "name": "Wp",
+    "dept": "PIPES",
+    "cat": "PIPES-WATER PIPES",
+    "mfr": "UNITED BRANDS INC",
+    "reasons": [
+      "SHORT"
+    ]
+  },
+  {
+    "upc": "021200001208",
+    "name": "2112023",
+    "dept": "HOOKAH",
+    "cat": "Beer",
+    "mfr": "CARTISAN",
+    "reasons": [
+      "NUMERIC"
+    ]
+  },
+  {
+    "upc": "011200000028",
+    "name": "112023",
+    "dept": "ELECTRIC CIG",
+    "cat": "Pablo Category",
+    "mfr": "CARTISAN",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "01620000002316",
+    "name": "162023",
+    "dept": "ELECTRIC CIG",
+    "cat": "Beer",
+    "mfr": "CARTISAN",
+    "reasons": [
+      "NUMERIC"
+    ]
+  },
+  {
+    "upc": "082657500646",
+    "name": "AtestProd - Changed4",
+    "dept": "BEVERAGES",
+    "cat": "Beer",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "test product",
+    "name": "test prod",
+    "dept": "Dep 11",
+    "cat": "Soda",
+    "mfr": "Bottle Deposit",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500650",
+    "name": "New test 3101",
+    "dept": "Dep 11",
+    "cat": "PIPES-HAND PIPES",
+    "mfr": "BO VAPING",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500651",
+    "name": "Test 0202",
+    "dept": "Dep 11",
+    "cat": "Beer",
+    "mfr": "BO VAPING",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500652",
+    "name": "Test data 02022024",
+    "dept": "Dep 11",
+    "cat": "Water",
+    "mfr": "BO VAPING",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500653",
+    "name": "Test product test",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "Blue Triton",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500656",
+    "name": "05042024 2nd prod",
+    "dept": "BEVERAGES",
+    "cat": "Pablo Category",
+    "mfr": "Blue Triton",
+    "reasons": [
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "082657500657",
+    "name": "08042024",
+    "dept": "BEVERAGES",
+    "cat": "Pablo Category",
+    "mfr": "Blue Triton",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "082657500658",
+    "name": "TestProdNewDec023",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500659",
+    "name": "TestProdNewDec0024",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500779",
+    "name": "TestProdNewDec0244",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500889",
+    "name": "TestProdNewJuly2025",
+    "dept": "VAPORIZER ACCESSORIES",
+    "cat": "TANTRA",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500890",
+    "name": "TestProdNewDec0026",
+    "dept": "VAPORIZERS",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500891",
+    "name": "Pablo Mini Red - Test Update",
+    "dept": "Dep 11",
+    "cat": "Pablo Sub Child",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "3456700008142",
+    "name": "$0.50 Off 1 Can Skoal (Mc) test  7891",
+    "dept": "19-LIQUOR",
+    "cat": "Pablo Category",
+    "mfr": "Testing manuf 1",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "644018111107",
+    "name": "$1 Mill Peppermint Payout #1110(GP) - TestUpdate1",
+    "dept": "CLOSEOUT",
+    "cat": "Pablo Category",
+    "mfr": "Testing manuf 1",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "644018111596",
+    "name": "$1 Million Fever #1159441",
+    "dept": "CIGARETTES",
+    "cat": "Pablo Category",
+    "mfr": "Testing manuf 1",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "644018112180",
+    "name": "$1,000,000 Fortune #1218",
+    "dept": "LOTTERY SCRATCH",
+    "cat": "Pablo Category",
+    "mfr": "testing manuf 2",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081231",
+    "name": "(3) Honey  Biscuits",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081230",
+    "name": "(6) Honey Biscuits",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081303",
+    "name": "*** No Cheese",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081305",
+    "name": "*** No Dressing",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081304",
+    "name": "*** No Lettuce",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081307",
+    "name": "*** No Mushrooms",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081301",
+    "name": "*** No Onion",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081306",
+    "name": "*** No Peppers",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081302",
+    "name": "*** No Tomato",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081300",
+    "name": "*** No Topping/Sauce",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "120002862304",
+    "name": "12000286230",
+    "dept": "Department Name",
+    "cat": "Beer",
+    "mfr": "4:20 TOBACCO",
+    "reasons": [
+      "NUMERIC"
+    ]
+  },
+  {
+    "upc": "123000007968",
+    "name": "1230000079",
+    "dept": "Department Name",
+    "cat": "Beer",
+    "mfr": "",
+    "reasons": [
+      "NUMERIC"
+    ]
+  },
+  {
+    "upc": "989849493580",
+    "name": "050 cent product",
+    "dept": "CIGARETTES'",
+    "cat": "Pablo Category",
+    "mfr": "51/50 GLASS",
+    "reasons": [
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "731004001006",
+    "name": "050 Off 1 Can Skoal Mc test",
+    "dept": "Department CC 12",
+    "cat": "Pablo Category",
+    "mfr": "Testing manuf 1",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084023",
+    "name": "1 Scoop Hard Ice Cream",
+    "dept": "ICE CREAM",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000004364",
+    "name": "1\" Binder",
+    "dept": "SUPPLIES",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "644018110902",
+    "name": "1,000,000 Golden Ticket #1090",
+    "dept": "LOTTERY SCRATCH",
+    "cat": "Pablo Category",
+    "mfr": "Testing manuf 1",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082013",
+    "name": "1/2 Cheese Classic Buger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080406",
+    "name": "1/2 Cheese Classic Buger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082017",
+    "name": "1/2 Cheese Munchee Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080411",
+    "name": "1/2 Cheese Munchee Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082021",
+    "name": "1/2 Farmhouse Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080407",
+    "name": "1/2 Farmhouse Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081126",
+    "name": "1/2 Lb Marinated Beef Patty",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082015",
+    "name": "1/2 Munchee Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080409",
+    "name": "1/2 Munchee Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082025",
+    "name": "1/2 Mush Swiss Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080414",
+    "name": "1/2 Mush Swiss Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082019",
+    "name": "1/2 Napoli Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080416",
+    "name": "1/2 Napoli Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082023",
+    "name": "1/2 South Of Border Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080418",
+    "name": "1/2 South Of Border Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082011",
+    "name": "1/2lb Burger Classic",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080408",
+    "name": "1/2lb Burger Classic Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082012",
+    "name": "1/4 Cheese Classic Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080404",
+    "name": "1/4 Cheese Classic Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082016",
+    "name": "1/4 Cheese Munchee Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080412",
+    "name": "1/4 Cheese Munchee Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082010",
+    "name": "1/4 Classic Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080403",
+    "name": "1/4 Classic Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082020",
+    "name": "1/4 Farmhouse Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080405",
+    "name": "1/4 Farmhouse Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082014",
+    "name": "1/4 Munchee Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080410",
+    "name": "1/4 Munchee Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082024",
+    "name": "1/4 Mush Swiss Burger",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080413",
+    "name": "1/4 Mush Swiss Burger Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082018",
+    "name": "1/4 Napoli Burger",
+    "dept": "Department CC 12",
+    "cat": "Pablo Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "962420800618",
+    "name": "11",
+    "dept": "xy",
+    "cat": "Pablo Category",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "962420800786",
+    "name": "12",
+    "dept": "xy",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "962420800625",
+    "name": "12",
+    "dept": "AB1",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "962420800854",
+    "name": "13",
+    "dept": "xy",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "962420800632",
+    "name": "13",
+    "dept": "AB1",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "962420800649",
+    "name": "14",
+    "dept": "AB1",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "962420800656",
+    "name": "15",
+    "dept": "AB1",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "962420800663",
+    "name": "16",
+    "dept": "AB1",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "000000084013",
+    "name": "16oz Milkshake Kit",
+    "dept": "ICE CREAM",
+    "cat": "CLASSIC MILKSHAKE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "962420800670",
+    "name": "17",
+    "dept": "AB1",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "962420800687",
+    "name": "18",
+    "dept": "AB1",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "000000084024",
+    "name": "2 Scoop Hard Ice Cream",
+    "dept": "ICE CREAM",
+    "cat": "HARD ICE CREAM",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "3456700008141",
+    "name": "$0.50 Off, 1 Can Skoal (Mc) test1",
+    "dept": "19-LIQUOR",
+    "cat": "Pablo Category",
+    "mfr": "Testing manuf 1",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731004001007",
+    "name": "050 Off 1 Can Skoal Mc testing",
+    "dept": "19-LIQUOR",
+    "cat": "Pablo Category",
+    "mfr": "Testing manuf 1",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081152",
+    "name": "3pc Cajun Fish*",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081161",
+    "name": "3pc Dark Combo",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080446",
+    "name": "3pc Dark Combo Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081160",
+    "name": "3pc Mixed Combo",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080445",
+    "name": "3pc Mixed Combo Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081159",
+    "name": "3pc White Combo",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080444",
+    "name": "3pc White Combo Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000007278",
+    "name": "4 Foot Black Shelf",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000007284",
+    "name": "4\" Slatwall Peg",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081129",
+    "name": "4pc Dark Box",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081162",
+    "name": "4pc Dark Combo",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080447",
+    "name": "4pc Dark Combo Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080421",
+    "name": "4pc Dark Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081130",
+    "name": "4pc Mixed Box",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081163",
+    "name": "4pc Mixed Combo",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080448",
+    "name": "4pc Mixed Combo Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080422",
+    "name": "4pc Mixed Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081144",
+    "name": "4pc Tender W/ Biscuit Combo",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080436",
+    "name": "4pc Tender W/ Biscuit Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081131",
+    "name": "4pc White Box",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081164",
+    "name": "4pc White Combo",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080449",
+    "name": "4pc White Combo Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080423",
+    "name": "4pc White Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084022",
+    "name": "5 Scoop Hard Ice Cream",
+    "dept": "ICE CREAM",
+    "cat": "HARD ICE CREAM",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "714433007382",
+    "name": "50,000 Cash Deposit #738",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081155",
+    "name": "5pc Shrimp Combo",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080438",
+    "name": "5pc ShrimpCombo Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000007285",
+    "name": "6\" Slatwall Peg",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "609249920423",
+    "name": "609249920423",
+    "dept": "Department Name",
+    "cat": "ZNew Products",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "NUMERIC"
+    ]
+  },
+  {
+    "upc": "000000080124",
+    "name": "6oz Side Container",
+    "dept": "SUPPLIES",
+    "cat": "CONTAINERS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000008113",
+    "name": "7\" Sherlock",
+    "dept": "PIPES",
+    "cat": "Beer",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "714433007580",
+    "name": "7-11-21 #758",
+    "dept": "LOTTERY SCRATCH",
+    "cat": "Unknown Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "721202311236",
+    "name": "72120231123",
+    "dept": "xy",
+    "cat": "TEST",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "721202312073",
+    "name": "72120231207",
+    "dept": "SAMPLE DEPT",
+    "cat": "ZNew Products",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC"
+    ]
+  },
+  {
+    "upc": "7895478954789",
+    "name": "7895478954789",
+    "dept": "Department Name",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "789547895478911",
+    "name": "789547895478911",
+    "dept": "Department Name",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "000000081132",
+    "name": "8pc Dark Box",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080424",
+    "name": "8pc Dark Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080454",
+    "name": "8pc Fam. Meal Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "FOOD SERVICE KITS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081165",
+    "name": "8pc Meal Family",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081133",
+    "name": "8pc Mixed Box",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080425",
+    "name": "8pc Mixed Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081167",
+    "name": "8pc Platter Family",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080453",
+    "name": "8pc Platter Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "FOOD SERVICE KITS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081134",
+    "name": "8pc White Box",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080426",
+    "name": "8pc White Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "697156403160",
+    "name": "9 Select Light Bag 16 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "697156403061",
+    "name": "9 Select Light Bag 6 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "697156402163",
+    "name": "9 Select Menthol Bag 16 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "697156402064",
+    "name": "9 Select Menthol Bag 6 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "697156401166",
+    "name": "9 Select Regular Bag 16 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "697156401067",
+    "name": "9 Select Regular Bag 6 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "697156404167",
+    "name": "9 Select Ultra Light Bag 16 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "697156404068",
+    "name": "9 Select Ultra Light Bag 6 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000065000",
+    "name": "911 Surcharge",
+    "dept": "Phone Non-Tax Surcharges",
+    "cat": "PHONE SURCHARGE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000000095",
+    "name": "95",
+    "dept": "CIGARETTES",
+    "cat": "Beer",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "NUMERIC"
+    ]
+  },
+  {
+    "upc": "987456325874",
+    "name": "987456325874",
+    "dept": "FULL PRICE PACK",
+    "cat": "TEST",
+    "mfr": "14 HANDS WINERY",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "000000004366",
+    "name": "9v Battery Single",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "714433006729",
+    "name": "A Gift For You #672",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "629312145126",
+    "name": "Aa Batteries (4 Pack)",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000004365",
+    "name": "Aaa Batteries (4pk)",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "815337013209",
+    "name": "Ab Premium Plus Gordo Sampler",
+    "dept": "PREMIUM CIGARS",
+    "cat": "AB SAMPLERS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337010178",
+    "name": "Ab Tempus Magnus Nat",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337010079",
+    "name": "Ab Tempus Magnus Nat Bx/20",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337011366",
+    "name": "Ab Tempus Medius 6 Nat",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337011373",
+    "name": "Ab Tempus Medius 6 Nat Bx/20",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337013841",
+    "name": "Ab Tempus Nic Magnus",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337013797",
+    "name": "Ab Tempus Nic Magnus Bx/20",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337013810",
+    "name": "Ab Tempus Nic Medius 6",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337013766",
+    "name": "Ab Tempus Nic Medius 6 Bx/20",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337013803",
+    "name": "Ab Tempus Nic Terra Novo",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337013759",
+    "name": "Ab Tempus Nic Terra Novo Bx/20",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337010116",
+    "name": "Ab Tempus Terra Novo Nat",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "815337010017",
+    "name": "Ab Tempus Terra Novo Nat Bx/20",
+    "dept": "PREMIUM CIGARS",
+    "cat": "TEMPUS",
+    "mfr": "ALEC BRADLEY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000044591",
+    "name": "Adhesive Security Slide Lock",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "446000088998",
+    "name": "All Purpose Cleaner",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081200",
+    "name": "American Cheese",
+    "dept": "FOOD SERVICE",
+    "cat": "CHEESE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "844504000469",
+    "name": "American Club Menthol 16oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "479951011906",
+    "name": "American Spirit Ff Perique Pk",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000005730",
+    "name": "Ancient Creations Ceramic Handpipes",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "8052531206118",
+    "name": "Animal Division Fn267",
+    "dept": "FIREWORKS",
+    "cat": "FIREWORKS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "111000000002",
+    "name": "AS Prod 14564",
+    "dept": "AS Test Dept",
+    "cat": "Test 2",
+    "mfr": "testManuf",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "000000009090",
+    "name": "AS Prod Child 1",
+    "dept": "AS Test Dept",
+    "cat": "Test 2",
+    "mfr": "testManuf",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "909090900005",
+    "name": "AS Prod Child 2",
+    "dept": "AS Test Dept",
+    "cat": "Test 2",
+    "mfr": "testManuf",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "909090900100",
+    "name": "AS Prod Grand Parent",
+    "dept": "AS Test Dept",
+    "cat": "ZNew Products",
+    "mfr": "AS Manufacturer",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "909090900001",
+    "name": "AS Prod Parent 1",
+    "dept": "AS Test Dept",
+    "cat": "Test 2",
+    "mfr": "testManuf",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "909090900002",
+    "name": "AS Prod Parent 2",
+    "dept": "AS Test Dept",
+    "cat": "Test 2",
+    "mfr": "testManuf",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "909090900003",
+    "name": "AS Prod Standalone",
+    "dept": "AS Test Dept",
+    "cat": "Test 2",
+    "mfr": "testManuf",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "909090900099",
+    "name": "AS Prod Tax Test",
+    "dept": "AS Test Dept",
+    "cat": "Test 2",
+    "mfr": "testManuf",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "909090900010",
+    "name": "AS Prod Uplift.",
+    "dept": "AS Test Dept",
+    "cat": "Test 2",
+    "mfr": "testManuf",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "909090908001",
+    "name": "AS SaleState Prod1",
+    "dept": "AS Dept1",
+    "cat": "Test 2",
+    "mfr": "testManuf",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "909090908003",
+    "name": "AS SaleStd Prod1",
+    "dept": "AS Dept002",
+    "cat": "Test 2",
+    "mfr": "",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "909090908002",
+    "name": "AS StateStd Prod1",
+    "dept": "AS Dept003",
+    "cat": "Test 1",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "909090901234",
+    "name": "AS Tax Calc Test Prod",
+    "dept": "AS Tax Dept",
+    "cat": "SALES TAX",
+    "mfr": "Tax Calc Manuf",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "888400007139",
+    "name": "Atmos R2 Kit Black",
+    "dept": "VAPORIZERS",
+    "cat": "Unknown Category",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000009895",
+    "name": "Ayc Gren Churchill Mad",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716107619952",
+    "name": "Ayc Gren Corona Honey Single",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716107620392",
+    "name": "Ayc Gren Corona Honey Uprt/25",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716107619884",
+    "name": "Ayc Gren Coronas Hny Bry Single",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716107620156",
+    "name": "Ayc Gren Coronas Hny Bry Uprt/25",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716107574312",
+    "name": "Ayc Gren Dark (Yel)slv/10 *(Diff",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103011088",
+    "name": "Backwoods Banana Pack",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103011156",
+    "name": "Backwoods Banana Slv/6",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103000648",
+    "name": "Backwoods Blk & Swt Pack",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103001706",
+    "name": "Backwoods Blk & Swt Slv/6",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103013518",
+    "name": "Backwoods Grape Pk",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103013686",
+    "name": "Backwoods Grape Slv/3",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103006442",
+    "name": "Backwoods Honey Pack",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103006688",
+    "name": "Backwoods Honey Slv/6",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103006510",
+    "name": "Backwoods Honey/Berry Pack*",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103006756",
+    "name": "Backwoods Honey/Berry Slv/6*",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103001942",
+    "name": "Backwoods Mild & Nat (Org) Slv/6",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103000266",
+    "name": "Backwoods Swt Aromatic Pack",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103001874",
+    "name": "Backwoods Swt Aromatic Slv/6",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103013204",
+    "name": "Backwoods Vanilla Pk",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103013372",
+    "name": "Backwoods Vanilla Pk Slv/6",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103004608",
+    "name": "Backwoods Wild Rum Pk",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716103004776",
+    "name": "Backwoods Wild Rum Slv/6",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082004",
+    "name": "Bacon Bbq Dog",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080004",
+    "name": "Bacon Bbq Dog #4 Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080311",
+    "name": "Bacon Egg & Cheese Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "FOOD SERVICE KITS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080301",
+    "name": "Bacon Egg & Cheese Sand",
+    "dept": "FOOD SERVICE",
+    "cat": "BREAKFAST SANDWICHES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "795941091780",
+    "name": "Bags Brown #2   500 CT",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "601469017464",
+    "name": "Bags Brown #6    500 CT",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080208",
+    "name": "Baja Enchilada Soup",
+    "dept": "FOOD SERVICE",
+    "cat": "SOUP AND CHILI",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "906005308786",
+    "name": "Bali Shag Half Blue Sl/5 1.31 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084086",
+    "name": "Banana",
+    "dept": "ICE CREAM",
+    "cat": "TOPPINGGS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084036",
+    "name": "Banana Split Hard Kit",
+    "dept": "ICE CREAM",
+    "cat": "HARD ICE CREAM",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084035",
+    "name": "Banana Split Soft Kit",
+    "dept": "ICE CREAM",
+    "cat": "SOFT SERVE ICE CREAM",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000018036",
+    "name": "Bandaids",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082000",
+    "name": "Basic Hot Dog",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080102",
+    "name": "Bbq Piggy Muncheese",
+    "dept": "FOOD SERVICE",
+    "cat": "GRILLED CHEESE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080112",
+    "name": "Bbq Piggy Muncheese Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "GRILLED CHEESE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080115",
+    "name": "Bbq Swt/South Sauce Packet",
+    "dept": "FOOD SERVICE",
+    "cat": "SAUCE PACKETS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080210",
+    "name": "Beef & Bean Chili",
+    "dept": "FOOD SERVICE",
+    "cat": "SOUP AND CHILI",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "739470046392",
+    "name": "Bor Riff Chy Liq 1.5oz Pch",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "739470046460",
+    "name": "Bor Riff Chy Liq 1.5oz Pch Slv/6",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000009990",
+    "name": "Bottle Deposit 9 Pack",
+    "dept": "BOTTLE DEPOSIT",
+    "cat": "BOTTLE DEPOSIT",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000005555",
+    "name": "Bottle Deposit Single Test test",
+    "dept": "BOTTLE DEPOSIT",
+    "cat": "BOTTLE DEPOSIT",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000006666",
+    "name": "Bottle Return",
+    "dept": "BOTTLE RETURN",
+    "cat": "BOTTLE RETURN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000003711",
+    "name": "Bowl Rasta",
+    "dept": "PIPES RELATED",
+    "cat": "BOWL",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081210",
+    "name": "Bread White",
+    "dept": "FOOD SERVICE",
+    "cat": "BREAD",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084039",
+    "name": "Brownie Supreme Kit",
+    "dept": "ICE CREAM",
+    "cat": "HARD ICE CREAM",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000008112",
+    "name": "Bubbler 6\" Mushroom Hammer",
+    "dept": "PIPES",
+    "cat": "WATER PIPE 6\"",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272000052840",
+    "name": "Bugler $.20 Pch .75 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272001056564",
+    "name": "Bugler $.20 Pch Bx/12 .75 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272000052604",
+    "name": "Bugler $1 Can 6 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272000032118",
+    "name": "Bugler $1 Cig Tob Sip 6 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272003496160",
+    "name": "Bugler $1 Gold Sip 6 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272000195714",
+    "name": "Bugler .20 Gold Pch (12) .75 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272000095724",
+    "name": "Bugler .20 Gold Pch .75 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272007254896",
+    "name": "Bugler .20 Men Pch (12) .75 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272000199392",
+    "name": "Bugler .20 Men Pch .75 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272000179288",
+    "name": "Bugler .20 Pch (12) .75 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272000079366",
+    "name": "Bugler .20 Pch .75 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272000150928",
+    "name": "Bugler Cigarette Kit",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "272001022736",
+    "name": "Bugler Filter Cigarette Kit",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081049",
+    "name": "Bun Brioche",
+    "dept": "FOOD SERVICE",
+    "cat": "BREAD",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081051",
+    "name": "Bun Chicken",
+    "dept": "FOOD SERVICE",
+    "cat": "BREAD",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081050",
+    "name": "Bun Hamburger",
+    "dept": "FOOD SERVICE",
+    "cat": "BREAD",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081019",
+    "name": "Bun Hot Dog",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081123",
+    "name": "Burger Chopped Salad Topper",
+    "dept": "FOOD SERVICE",
+    "cat": "BURGERS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084096",
+    "name": "Butterfinger Topping",
+    "dept": "ICE CREAM",
+    "cat": "TOPPINGGS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084017",
+    "name": "Byo Smoothie",
+    "dept": "ICE CREAM",
+    "cat": "SMOOTHIE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084018",
+    "name": "Byo Smoothie Kit",
+    "dept": "ICE CREAM",
+    "cat": "SMOOTHIE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080255",
+    "name": "Caesar Dressing",
+    "dept": "FOOD SERVICE",
+    "cat": "CONDIMENTS & SAUCES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080222",
+    "name": "Caesar Salad",
+    "dept": "FOOD SERVICE",
+    "cat": "SALAD",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081153",
+    "name": "Cajun Fish Combo*",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081127",
+    "name": "Cajun Fish*",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123001951024",
+    "name": "Camel $2.25/Off 2pk Filter Bx Ks",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123001951192",
+    "name": "Camel $2.25/Off 2pk Lt Bx Ks",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123001962228",
+    "name": "Camel $2.25/Off 2pk Men Lt Bx",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123001962150",
+    "name": "Camel $2.25/Off 2pk Menthol Bx",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003277498",
+    "name": "Camel B2gf Lighter Ff Ks Bx",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003277566",
+    "name": "Camel B2gf Lighter Lt Ks Bx",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003548376",
+    "name": "Camel B2gf Lighter Wd Ff Men Bx",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003548444",
+    "name": "Camel B2gf Lighter Wd Lt Men Bx",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003548680",
+    "name": "Camel B2gf Lighter Wd Lt Men Bx",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003427350",
+    "name": "Camel B2gf Lighter Wide Ff Bx",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003427428",
+    "name": "Camel B2gf Lighter Wide Lt Bx",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003673184",
+    "name": "Camel Ff 99 .75/Pk",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003673016",
+    "name": "Camel Ff 99 .75/Pk Ctn",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003673702",
+    "name": "Camel Lt 99 .75/Pk",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003673634",
+    "name": "Camel Lt 99 .75/Pk Ctn",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123000004752",
+    "name": "Camel Snus Free Frost Tin .32",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "123003450402",
+    "name": "Camel Snus Free Frst Slv/5 .32",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "689674058366",
+    "name": "Cao Champion Sampler Ii",
+    "dept": "PREMIUM CIGARS",
+    "cat": "CAO",
+    "mfr": "GENERAL",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "652125002775",
+    "name": "Cao Gold Sampler 4pk",
+    "dept": "PREMIUM CIGARS",
+    "cat": "CAO",
+    "mfr": "GENERAL",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "689674052074",
+    "name": "Cao Gold Sampler 4pk Bx/30",
+    "dept": "PREMIUM CIGARS",
+    "cat": "CAO",
+    "mfr": "GENERAL",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000002297",
+    "name": "Cao World Sampler Ii 4pk",
+    "dept": "PREMIUM CIGARS",
+    "cat": "CAO",
+    "mfr": "GENERAL",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000012297",
+    "name": "Cao World Sampler Ii 4pk Bx/30",
+    "dept": "PREMIUM CIGARS",
+    "cat": "CAO",
+    "mfr": "GENERAL",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "789320109234",
+    "name": "Cappuccine Hi Rev Mocha",
+    "dept": "SUPPLIES",
+    "cat": "CAPPUCCINO",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "717374430028",
+    "name": "Captain Black Light 12oz Can",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084093",
+    "name": "Caramel Topping",
+    "dept": "ICE CREAM",
+    "cat": "TOPPINGGS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "923340512166",
+    "name": "Case Cutter Blades",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "399569146046",
+    "name": "Case Cutter Single",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "714433006453",
+    "name": "Cashword #645",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "714433007030",
+    "name": "Cashword #703",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "714433005982",
+    "name": "Cashword Doubler #598",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081027",
+    "name": "Celery Salt",
+    "dept": "FOOD SERVICE",
+    "cat": "CONDIMENTS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "989849494181",
+    "name": "check test",
+    "dept": "05-CIGARS PREM",
+    "cat": "CIGARS",
+    "mfr": "14 HANDS WINERY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000081012",
+    "name": "Cheddar Cheese Sauce",
+    "dept": "FOOD SERVICE",
+    "cat": "UPGRADED TOPPINGS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081201",
+    "name": "Cheddar Sliced Cheese",
+    "dept": "FOOD SERVICE",
+    "cat": "CHEESE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082007",
+    "name": "Chicago Dog",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080007",
+    "name": "Chicago Dog #7 Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081119",
+    "name": "Chicken Breast",
+    "dept": "FOOD SERVICE",
+    "cat": "CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081156",
+    "name": "Chicken Filet",
+    "dept": "FOOD SERVICE",
+    "cat": "CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081116",
+    "name": "Chicken Leg",
+    "dept": "FOOD SERVICE",
+    "cat": "CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080204",
+    "name": "Chicken Noodle Soup",
+    "dept": "FOOD SERVICE",
+    "cat": "SOUP AND CHILI",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081124",
+    "name": "Chicken Salad Salad Topper",
+    "dept": "FOOD SERVICE",
+    "cat": "MEAT",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080439",
+    "name": "Chicken Sandwich Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081157",
+    "name": "Chicken Sandwich Kkc",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081149",
+    "name": "Chicken Tender",
+    "dept": "FOOD SERVICE",
+    "cat": "CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081120",
+    "name": "Chicken Tenders",
+    "dept": "FOOD SERVICE",
+    "cat": "CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081117",
+    "name": "Chicken Thigh",
+    "dept": "FOOD SERVICE",
+    "cat": "CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081118",
+    "name": "Chicken Wing",
+    "dept": "FOOD SERVICE",
+    "cat": "CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081448",
+    "name": "Chicken Wing Multi",
+    "dept": "FOOD SERVICE",
+    "cat": "CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "1231231230002",
+    "name": "Child Prod 85636 (1)",
+    "dept": "Department G1",
+    "cat": "Category 85636",
+    "mfr": "Manuf 85636",
+    "reasons": [
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "000000082003",
+    "name": "Chili Cheese Dog",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080003",
+    "name": "Chili Cheese Dog #3 Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082005",
+    "name": "Chili Dog",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080005",
+    "name": "Chili Dog #5 Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080211",
+    "name": "Chili Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "FOOD SERVICE KITS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081014",
+    "name": "Chili Topping",
+    "dept": "FOOD SERVICE",
+    "cat": "PREMIUM TOPPINGS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080207",
+    "name": "Chnky Tom Basil Soup",
+    "dept": "FOOD SERVICE",
+    "cat": "SOUP AND CHILI",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084087",
+    "name": "Chocolate Syrup Topping",
+    "dept": "ICE CREAM",
+    "cat": "TOPPINGGS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "751667196949",
+    "name": "Cigar Bag Plastic Bundle/100",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "652369010703",
+    "name": "Cigar Cutter Evertech",
+    "dept": "OTHER ACCESSORIES WRHOUSE",
+    "cat": "CIGAR CUTTER",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000000762",
+    "name": "Cigar Cutter Ez Splitz",
+    "dept": "OTHER ACCESSORIES WRHOUSE",
+    "cat": "CIGAR CUTTER",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "874863008899",
+    "name": "Cigar Cutter Ez Splitz Lg Black",
+    "dept": "OTHER ACCESSORIES WRHOUSE",
+    "cat": "CIGAR CUTTER",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000000219",
+    "name": "Cigar Punch W/ Key Ring Box25",
+    "dept": "TOBACCO ACCESSORIES",
+    "cat": "CIGAR PUNCH",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080100",
+    "name": "Classic Muncheese",
+    "dept": "FOOD SERVICE",
+    "cat": "GRILLED CHEESE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080110",
+    "name": "Classic Muncheese  Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "GRILLED CHEESE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080205",
+    "name": "Classic Tomato Soup",
+    "dept": "FOOD SERVICE",
+    "cat": "SOUP AND CHILI",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "639277853561",
+    "name": "Clipboard",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080223",
+    "name": "Cobb Salad",
+    "dept": "FOOD SERVICE",
+    "cat": "SALAD",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "041751000086",
+    "name": "Coffee Brkfst Blend Each",
+    "dept": "SUPPLIES",
+    "cat": "COFFEE PACKS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000001666",
+    "name": "Coffee Decaf Each",
+    "dept": "SUPPLIES",
+    "cat": "COFFEE PACKS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "794297501790",
+    "name": "Coffee Lift Lock Lids",
+    "dept": "SUPPLIES",
+    "cat": "CUPS & LIDS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "747083005088",
+    "name": "Coffee Stirrers",
+    "dept": "SUPPLIES",
+    "cat": "COFFEE STIRRERS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000009105",
+    "name": "Coffee/Roll Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "BREAKFAST",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080440",
+    "name": "Combo Chicken Sandwich  Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081158",
+    "name": "Combo Chicken Sandwich Kkc",
+    "dept": "FOOD SERVICE",
+    "cat": "KRISPY KRUNCHY CHICKEN",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081171",
+    "name": "Combo Fries & Drink",
+    "dept": "FOOD SERVICE",
+    "cat": "MAKE IT A COMBO",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080420",
+    "name": "Combo Sm Fries And Drink Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "FOOD SERVICE KITS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "262294601046",
+    "name": "Composition Notebook (Rep Book)",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000082002",
+    "name": "Coney Island Dog",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080002",
+    "name": "Coney Island Dog #2 Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000127236",
+    "name": "Copen $1off Lc Slv20 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000061738",
+    "name": "Copen $1off Lc Strght 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000195792",
+    "name": "Copen $1off Strght Sl/15 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000259388",
+    "name": "Copen Pch $1 Off Shipper",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000021824",
+    "name": "Copenhagen $1 Blk Brbn 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000042782",
+    "name": "Copenhagen $1 Off Lc Can 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000029394",
+    "name": "Copenhagen $1 Off Pouch .82 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000038754",
+    "name": "Copenhagen $1 Off Pouch .82 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000038990",
+    "name": "Copenhagen $1 Off Pouch .82 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000018718",
+    "name": "Copenhagen Bourbon Can 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000118258",
+    "name": "Copenhagen Bourbon Slv/5 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000162268",
+    "name": "Copenhagen Fc Can Slv/10 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "731000015052",
+    "name": "Copenhagn Originl Fc S/10 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "331198905212",
+    "name": "Copy Paper 500 Sht 8.5x11",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "421000081804",
+    "name": "Cougar Fc Wgreen Can 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "421000084256",
+    "name": "Cougar Fc Wgreen Roll/5 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "421000084010",
+    "name": "Cougar Lc Nat Can 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "421000084492",
+    "name": "Cougar Lc Nat Roll/5 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "421000083884",
+    "name": "Cougar Lc Wgreen Can 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "421000084560",
+    "name": "Cougar Lc Wgreen Roll/5 1.2 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000041055",
+    "name": "Coupon Envelope Single",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "412710082656",
+    "name": "Creamer Half&Half Cups",
+    "dept": "SUPPLIES",
+    "cat": "COFFEE CREAMER",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080251",
+    "name": "Creamy Italian Dressing",
+    "dept": "FOOD SERVICE",
+    "cat": "CONDIMENTS & SAUCES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081028",
+    "name": "Croutons",
+    "dept": "FOOD SERVICE",
+    "cat": "CONDIMENTS & SAUCES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080010",
+    "name": "Cup Of Ice For Cooler Soda",
+    "dept": "FOOD SERVICE",
+    "cat": "FOUNTAIN BEVERAGE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "231000000231",
+    "name": "DB Test 2",
+    "dept": "BEVERAGES - TAXABLE",
+    "cat": "PEPSI-COLA",
+    "mfr": "7TH FLOOR",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000080314",
+    "name": "Dbl Egg & Cheese  Kit",
+    "dept": "FOOD SERVICE",
+    "cat": "FOOD SERVICE KITS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080304",
+    "name": "Dbl Egg & Cheese Sand",
+    "dept": "FOOD SERVICE",
+    "cat": "BREAKFAST SANDWICHES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000079999",
+    "name": "Deal Dog No Topping",
+    "dept": "FOOD SERVICE",
+    "cat": "MUNCHIES DOG",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000084000",
+    "name": "Deluxe Milkshake",
+    "dept": "ICE CREAM",
+    "cat": "HARD ICE CREAM",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716106171246",
+    "name": "Demarks Black Caven 16oz. Bag",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716106171000",
+    "name": "Demarks Cherry 16 Oz. Bag",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716106171178",
+    "name": "Demarks Natural 16oz Bag",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716106170942",
+    "name": "Demarks Whiskey 16oz Bag",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716106171314",
+    "name": "Demarks Xtra Mild Van 16oz Bag",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "211200000220",
+    "name": "demo exceptions",
+    "dept": "11-ACCESSORIES",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "110101010140",
+    "name": "demo exceptions (Copy 1)",
+    "dept": "11-ACCESSORIES",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000078500",
+    "name": "demo exceptions (Copy 2)",
+    "dept": "11-ACCESSORIES",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000078573",
+    "name": "demo exceptions (Copy 3)",
+    "dept": "11-ACCESSORIES",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "078488000072",
+    "name": "demo exceptions (Copy 4)",
+    "dept": "11-ACCESSORIES",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "412000000568",
+    "name": "demo exceptions (Copy 5)",
+    "dept": "11-ACCESSORIES",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "412000000575",
+    "name": "demo exceptions (Copy 6)",
+    "dept": "11-ACCESSORIES",
+    "cat": "TEST",
+    "mfr": "11",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "454545452266",
+    "name": "demo withSuggest item",
+    "dept": "Dep 11",
+    "cat": "Z alcline products",
+    "mfr": "14 HANDS WINERY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "660458001259",
+    "name": "Deposit Bags Case",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "192007418596",
+    "name": "Disinfectant Spray",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081308",
+    "name": "Dispensers",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000025903",
+    "name": "Distilled Water 3 Pack",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "757200056046",
+    "name": "Distilled Water Gallon",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716105039080",
+    "name": "Dm Cigarillo Tube Cognac Bx/25",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716104991648",
+    "name": "Dm Cigarillo Tube Cognac Single",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716104991952",
+    "name": "Dm Cigarillo Tube Grape Single",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716105039394",
+    "name": "Dm Cigarillo Tube Grape Up/25",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716105039158",
+    "name": "Dm Cigarillo Tube Van Spt Bx/25",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716104991716",
+    "name": "Dm Cigarillo Tube Van Spt Single",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716105039226",
+    "name": "Dm Cigarillo Tube Vanilla Bx/25",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716104991884",
+    "name": "Dm Cigarillo Tube Vanilla Single",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000000495",
+    "name": "Dm Corona Sport Single",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "716105001674",
+    "name": "Dm Perfecto Pk",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000000378",
+    "name": "Dmc Palma Reg Bx/25 Single",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "492000455032",
+    "name": "Domino Sugar 10/4lb",
+    "dept": "SUPPLIES",
+    "cat": "COFFEE SUGAR",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "648658068197",
+    "name": "Don Wands Clear Smooth G Spot",
+    "dept": "OTHER ACCESSORIES WRHOUSE",
+    "cat": "HEALTH & WELLNESS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000004361",
+    "name": "Double Stick Tape",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "714433005937",
+    "name": "Double Triple Cashword #593",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000083001",
+    "name": "Draft Bud Light 16oz",
+    "dept": "DRAFT BEER",
+    "cat": "a BEER",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000083002",
+    "name": "Draft Miller Lite 16oz",
+    "dept": "DRAFT BEER",
+    "cat": "a BEER",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "3345345343534540",
+    "name": "Drinking Chocolate",
+    "dept": "Test Department",
+    "cat": "BEVERAGES TAX",
+    "mfr": "DAIRY PURE",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "725800611842",
+    "name": "Drum Lt Pch 1.41 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "771704601632",
+    "name": "Drum Wb Latakia Pch Bx/6 1.41 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "771704601564",
+    "name": "Drum Wb Latakia Pch Pk 1.41 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "771704601250",
+    "name": "Drum Wb Perique Pch Bx/6 1.41 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "771704601182",
+    "name": "Drum Wb Perique Pch Pk 1.41 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "771704601700",
+    "name": "Drum Wb Pil Cub Pch 1.41 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "771704601878",
+    "name": "Drum Wb Pil Cub Pch Bx/6 1.41 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "771704601496",
+    "name": "Drum Wb Turk Pch Bx/6 1.41 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "771704601328",
+    "name": "Drum Wb Turk Pch Pk 1.41 Oz",
+    "dept": "INACTIVE",
+    "cat": "INACTIVE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000006847",
+    "name": "Dugout Multi Color Round W/ Bat",
+    "dept": "PIPES",
+    "cat": "DUGOUT",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000006306",
+    "name": "Dugout Smokestopper Diamondwood",
+    "dept": "PIPES",
+    "cat": "DUGOUT",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000006627",
+    "name": "Dugout Smokestopper Kayos Black",
+    "dept": "PIPES",
+    "cat": "DUGOUT",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000006636",
+    "name": "Dugout Smokestopper Kayos Green",
+    "dept": "PIPES",
+    "cat": "DUGOUT",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000006304",
+    "name": "Dugout Smokestopper Torn.Sm Brass",
+    "dept": "PIPES",
+    "cat": "DUGOUT",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000002336",
+    "name": "Dugout Tornado Large Orange",
+    "dept": "PIPES",
+    "cat": "DUGOUT",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000041059",
+    "name": "Duster Starter Kit 4pk",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "370008306412",
+    "name": "Dusters Kit 4pk",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000005750",
+    "name": "Ecig Station Taster Tips",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "6937281000068",
+    "name": "Ecig Xox Cigar No.2  Single Pac",
+    "dept": "ELECTRIC CIG EJUICE",
+    "cat": "ELECTRIC CIG DISPOSABLE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000023234",
+    "name": "ee",
+    "dept": "SOFT DRINKS",
+    "cat": "T-SHIRT",
+    "mfr": "Anheuser Busch",
+    "reasons": [
+      "SHORT"
+    ]
+  },
+  {
+    "upc": "000000081110",
+    "name": "Egg",
+    "dept": "FOOD SERVICE",
+    "cat": "BREAKFAST SANDWICHES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "SHORT",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000081033",
+    "name": "Egg Hard Boiled/Sliced",
+    "dept": "FOOD SERVICE",
+    "cat": "PREMIUM TOPPINGS",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000006095",
+    "name": "Eliquid Sample Fee",
+    "dept": "ELECTRIC CIG EJUICE",
+    "cat": "ELECTRIC CIG E-LIQUID SAMPLE FEE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000005751",
+    "name": "Employee Badge Holder & Lanyard",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000080064",
+    "name": "Employee Soda",
+    "dept": "FOOD SERVICE",
+    "cat": "FOUNTAIN BEVERAGE",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000007885",
+    "name": "Epson Black Ink",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "000000007890",
+    "name": "Epson Color Ink Asst Box",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "test   with blank space",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "989849493559",
+    "name": "ER2.Test item",
+    "dept": "Er test",
+    "cat": "Beer A",
+    "mfr": "ER.manuf",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "082657500894",
+    "name": "TestProdNewDec2330",
+    "dept": "LOTTERY SCRATCH",
+    "cat": "ELECTRIC CIG 11",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657500895",
+    "name": "082657500894",
+    "dept": "VAPORIZERS",
+    "cat": "Pablo Category",
+    "mfr": "",
+    "reasons": [
+      "NUMERIC",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "888334R3ss4",
+    "name": "TEST-PB",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "PB001001",
+    "name": "PB-Test-TWO",
+    "dept": "VAPORIZERS",
+    "cat": "ZNew Category Prods",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "271124002711245",
+    "name": "1453289",
+    "dept": "Dep 11",
+    "cat": "Beer",
+    "mfr": "11",
+    "reasons": [
+      "NUMERIC"
+    ]
+  },
+  {
+    "upc": "Test271124",
+    "name": "Test_2711",
+    "dept": "newdee",
+    "cat": "ZNew Category Prods",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "090444642813",
+    "name": "TEST-V2",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "090444642898",
+    "name": "TEST-V3-Change",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "090444642888",
+    "name": "TEST-V5",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "090444642877",
+    "name": "TEST-V6",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "090444642866",
+    "name": "TEST-V7",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "090444642855",
+    "name": "TEST-V8",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "14 HANDS WINERY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "090444642844",
+    "name": "TEST-V9",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "21ST AMENDMENT BREWERY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "090444642823",
+    "name": "TEST-PB-TEST",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "090464281818",
+    "name": "TEST-PB-V1",
+    "dept": "VAPORIZERS",
+    "cat": "APPAREL1",
+    "mfr": "21ST AMENDMENT BREWERY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "0904446428131",
+    "name": "PB-GAME-TEST",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "14714701",
+    "name": "TestAbProd1",
+    "dept": "AbDepartment",
+    "cat": "Beer A",
+    "mfr": "51/50 GLASS",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "14714702",
+    "name": "TestAbProd2",
+    "dept": "AbDepartment001",
+    "cat": "Beer A",
+    "mfr": "51/50 GLASS",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "092164000095",
+    "name": "#Test Expand #6 Digit Test1 1606-change1112",
+    "dept": "BEER/WINE",
+    "cat": "Pablo Category",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "000000010010",
+    "name": "Test Product 1703",
+    "dept": "INCENSE",
+    "cat": "Soda",
+    "mfr": "6 HOUR ENERGY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "203000007171",
+    "name": "Dairy Milk Test Product",
+    "dept": "CHOCALATE",
+    "cat": "NESTLE BX/24",
+    "mfr": "COCA-COLA",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "203000007173",
+    "name": "Kit Kat Test Product",
+    "dept": "CHOCALATE",
+    "cat": "NESTLE BX/24",
+    "mfr": "COCA-COLA",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "203000007174",
+    "name": "Cadbury Chocalte Test Product",
+    "dept": "CHOCALATE",
+    "cat": "NESTLE BX/24",
+    "mfr": "6 HOUR ENERGY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "011200000233",
+    "name": "Test Average Cost Product",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000005566",
+    "name": "Test NEw",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "14 HANDS WINERY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000000333",
+    "name": "Test Inventory",
+    "dept": "PIPES",
+    "cat": "ONE HITTER",
+    "mfr": "GLASS & VAPOR WAREHOUSE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "203000007175",
+    "name": "Luvit Dark Chocalate Test Product",
+    "dept": "CHOCALATE",
+    "cat": "ALTERNATIVE TOBACCO NO NICOTINE",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "203000007176",
+    "name": "Fuse Chocalate Test Product",
+    "dept": "CHOCALATE",
+    "cat": "Z alcline products",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "20250429",
+    "name": "Test New Prdocuct",
+    "dept": "ELECTRIC CIG",
+    "cat": "PIPES-HAND PIPES",
+    "mfr": "IGNITE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000097",
+    "name": "Test new 555444",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000000654",
+    "name": "Product Test Sync",
+    "dept": "Dep 11",
+    "cat": "ZNew Category Prods",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000106",
+    "name": "CREATE-JOB-TEST",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000000413",
+    "name": "Test product JS",
+    "dept": "Dep 11",
+    "cat": "ZNew Category Prods",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000107",
+    "name": "TestInv Product",
+    "dept": "SUPPLIES",
+    "cat": "SUPPLIES",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000001122336",
+    "name": "Test - Peppermint Payout - Pablo",
+    "dept": "CLOSEOUT",
+    "cat": "Pablo Category",
+    "mfr": "Testing manuf 1",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD",
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "082657506584",
+    "name": "TestdataImport",
+    "dept": "VAPORIZER ACCESSORIES",
+    "cat": "TANTRA",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "000000000002",
+    "name": "TEST ITEM 2",
+    "dept": "OTHER ACCESSORIES WRHOUSE",
+    "cat": "Beer",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TEST-PRODUCT",
+    "name": "test- product",
+    "dept": "05-CIGARS PREM",
+    "cat": "\"8\"\" LED LIGHT\"",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "082657509111",
+    "name": "TestProd001",
+    "dept": "VAPORIZER ACCESSORIES",
+    "cat": "TANTRA",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657509117",
+    "name": "TestProd002000",
+    "dept": "VAPORIZER ACCESSORIES",
+    "cat": "TANTRA",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657509113",
+    "name": "TestProd003",
+    "dept": "VAPORIZER ACCESSORIES",
+    "cat": "TANTRA",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657509114",
+    "name": "TestProd004",
+    "dept": "VAPORIZER ACCESSORIES",
+    "cat": "TANTRA",
+    "mfr": "VappppppppppppppppppVappppppppppppppppppVppppppppppp",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657509115",
+    "name": "TestProd005",
+    "dept": "VappppppppppppppppppVappppppppppppppppppVppppppppppp",
+    "cat": "TANTRA",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657509116",
+    "name": "TestProd006",
+    "dept": "VAPORIZER ACCESSORIES",
+    "cat": "TANTRA",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657509121",
+    "name": "TestProd007",
+    "dept": "Vapppppppppppppppppp",
+    "cat": "fgfd",
+    "mfr": "man",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657509118",
+    "name": "TestProd008",
+    "dept": "VappppppppppppppppppVappppppppppppppppppVppppppppppp",
+    "cat": "TANTRA",
+    "mfr": "Check Man",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657509119",
+    "name": "TestProd009",
+    "dept": "VappppppppppppppppppVappppppppppppppppppVppppppppppp",
+    "cat": "TANTRA",
+    "mfr": "Check Man",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "082657509120",
+    "name": "TestProd010",
+    "dept": "Check Cat",
+    "cat": "Check",
+    "mfr": "21ST CENTURY SMOKE",
+    "reasons": [
+      "TEST_NAME",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "0826575091201",
+    "name": "TestProd0100",
+    "dept": "Tesy Category",
+    "cat": "C T",
+    "mfr": "Test man",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_MFR_DEPT",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "099999000114",
+    "name": "vimars test product",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000115",
+    "name": "Inventory-movement-test",
+    "dept": "BUTANE",
+    "cat": "CONCENTRATES",
+    "mfr": "#1 WHOLESALE",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000123",
+    "name": "Pk testing product",
+    "dept": "Pk Department",
+    "cat": "pk Category",
+    "mfr": "pk",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000126",
+    "name": "pk Test products",
+    "dept": "00 Department with flower price",
+    "cat": "pk Category",
+    "mfr": "pk Manufacturer",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TESTFORHH",
+    "name": "TEST-FOR-HH",
+    "dept": "ELECTRIC CIG",
+    "cat": "ALTERNATIVE TOBACCO NICOTINE",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "TESTFORHHCHILD",
+    "name": "TEST-FOR-HH-CHILD-AVG-COST",
+    "dept": "ELECTRIC CIG NY ONLY",
+    "cat": "ASHTRAYS",
+    "mfr": "21ST AMENDMENT BREWERY",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000133",
+    "name": "Sub prod1",
+    "dept": "00 Department with flower price",
+    "cat": "Pk sub prod category",
+    "mfr": "",
+    "reasons": [
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "099999000134",
+    "name": "Sub prod2",
+    "dept": "00 Department with flower price",
+    "cat": "Pk sub prod category",
+    "mfr": "",
+    "reasons": [
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "099999000135",
+    "name": "Sub prod3",
+    "dept": "00 Department with flower price",
+    "cat": "Pk sub prod category",
+    "mfr": "pk Manufacturer",
+    "reasons": [
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "099999000136",
+    "name": "Sub prod4",
+    "dept": "00 Department with flower price",
+    "cat": "Pk sub prod category",
+    "mfr": "",
+    "reasons": [
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "099999000137",
+    "name": "Sub prod5",
+    "dept": "00 Department with flower price",
+    "cat": "Pk sub prod category",
+    "mfr": "",
+    "reasons": [
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "099999000138",
+    "name": "Sub prod6",
+    "dept": "00 Department with flower price",
+    "cat": "Pk sub prod category",
+    "mfr": "",
+    "reasons": [
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "099999000147",
+    "name": "Test Product 00",
+    "dept": "Pk Department",
+    "cat": "Product Category 00",
+    "mfr": "CHAMPION",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000149",
+    "name": "Test Product 00 parent",
+    "dept": "Pk Department",
+    "cat": "pk Category",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "065400000128",
+    "name": "Test Block P1",
+    "dept": "Block P1",
+    "cat": "Test Block",
+    "mfr": "Block P1",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "CCTEST_1_EA",
+    "name": "CC TEST 1 PACK",
+    "dept": "OTHER ACCESSORIES WRHOUSE",
+    "cat": "Beer",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "drd",
+    "name": "drd",
+    "dept": "05-CIGARS PREM",
+    "cat": "#VAPELIFE",
+    "mfr": "00 Manufacturer Name",
+    "reasons": [
+      "SHORT"
+    ]
+  },
+  {
+    "upc": "testest",
+    "name": "testest",
+    "dept": "11-ACCESSORIES",
+    "cat": "1/4LB BURGER",
+    "mfr": "1000 Stories",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "testest2",
+    "name": "testest2",
+    "dept": "05-CIGARS PREM",
+    "cat": "$1 SCRATCH",
+    "mfr": "00 Manufacturer Name",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "12AB125ABC38",
+    "name": "Liquor90 FF16",
+    "dept": "Test 1",
+    "cat": "Coca cola",
+    "mfr": "FTX Info",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "12AB125ABC39",
+    "name": "Liquor90 FF17",
+    "dept": "Test 2",
+    "cat": "Coca cola",
+    "mfr": "FTX Info",
+    "reasons": [
+      "TEST_MFR_DEPT"
+    ]
+  },
+  {
+    "upc": "099999000212",
+    "name": "EBT OPEN  TEST",
+    "dept": "GROCERY TAXABLE",
+    "cat": "6PK",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000214",
+    "name": "Test Standalone Product",
+    "dept": "Dep 11",
+    "cat": "Accessories",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME"
+    ]
+  },
+  {
+    "upc": "099999000215",
+    "name": "ABCD li product",
+    "dept": "AB",
+    "cat": "pk Test00",
+    "mfr": "pk Manufacturer",
+    "reasons": [
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "099999000217",
+    "name": "Test product 001",
+    "dept": "AB",
+    "cat": "pk Test00",
+    "mfr": "",
+    "reasons": [
+      "TEST_NAME",
+      "TEST_CAT_PROD"
+    ]
+  },
+  {
+    "upc": "099999000218",
+    "name": "FTx Comm Cat Prod 1",
+    "dept": "Dep 11",
+    "cat": "Huzeif Test..........-----999",
+    "mfr": "",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "PROD_UPDATE_NUM"
+    ]
+  },
+  {
+    "upc": "099999000219",
+    "name": "FTx Comm Cat Prod 2",
+    "dept": "Dep 11",
+    "cat": "Huzeif Test..........-----999",
+    "mfr": "",
+    "reasons": [
+      "TEST_CAT_PROD",
+      "PROD_UPDATE_NUM"
+    ]
+  }
+]

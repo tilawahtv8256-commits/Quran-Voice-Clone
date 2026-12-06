@@ -174,7 +174,7 @@ export function GeneratorForm({
                 <SelectTrigger>
                   <SelectValue placeholder="Select a Surah…" />
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent className="max-h-80 overflow-y-auto">
                   {surahs?.map((surah) => (
                     <SelectItem key={surah.number} value={surah.number.toString()}>
                       <span className="font-mono text-muted-foreground text-xs mr-2">{String(surah.number).padStart(3, "0")}</span>

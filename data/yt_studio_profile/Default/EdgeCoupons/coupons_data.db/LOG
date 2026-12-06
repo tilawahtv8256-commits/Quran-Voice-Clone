@@ -1,0 +1,14 @@
+2026/11/29-22:58:12.846 6bc Reusing MANIFEST C:\Huzeif Data\Quran-Voice-Clone\Quran-Voice-Clone\data\yt_studio_profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/11/29-22:58:12.847 6bc Recovering log #11
+2026/11/29-22:58:12.852 6bc Reusing old log C:\Huzeif Data\Quran-Voice-Clone\Quran-Voice-Clone\data\yt_studio_profile\Default\EdgeCoupons/coupons_data.db/000011.log 
+2026/11/29-22:58:12.885 a4d0 Level-0 table #15: started
+2026/11/29-22:58:12.891 a4d0 Level-0 table #15: 683444 bytes OK
+2026/11/29-22:58:12.893 a4d0 Delete type=0 #11
+2026/11/29-22:58:12.894 7004 Compacting 4@0 + 0@1 files
+2026/11/29-22:58:12.901 7004 Generated table #16@0: 4 keys, 683352 bytes
+2026/11/29-22:58:12.901 7004 Compacted 4@0 + 0@1 files => 683352 bytes
+2026/11/29-22:58:12.905 7004 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/29-22:58:12.905 7004 Delete type=2 #7
+2026/11/29-22:58:12.905 7004 Delete type=2 #9
+2026/11/29-22:58:12.906 7004 Delete type=2 #12
+2026/11/29-22:58:12.906 7004 Delete type=2 #15

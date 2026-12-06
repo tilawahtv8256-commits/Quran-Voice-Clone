@@ -1,0 +1,7 @@
+file 'data/jobs/job_4936868aa59a/seg_00_bismillah.mp3'
+file 'data/jobs/job_4936868aa59a/seg_01_ayah1.mp3'
+file 'data/jobs/job_4936868aa59a/seg_02_ayah2.mp3'
+file 'data/jobs/job_4936868aa59a/seg_03_ayah3.mp3'
+file 'data/jobs/job_4936868aa59a/seg_04_ayah4.mp3'
+file 'data/jobs/job_4936868aa59a/seg_05_ayah5.mp3'
+file 'data/jobs/job_4936868aa59a/seg_06_ayah6.mp3'

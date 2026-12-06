@@ -27,15 +27,18 @@ app.use(
   }),
 );
 app.use(cors());
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+app.use(express.json({ limit: "50mb" }));
+app.use(express.urlencoded({ limit: "50mb", extended: true }));
 
 const workspaceRoot = process.cwd().endsWith(path.join("artifacts", "api-server"))
   ? path.resolve(process.cwd(), "../..")
   : process.cwd();
 
 const uploadsDir = path.resolve(workspaceRoot, "artifacts/api-server/uploads");
+const dataDir = path.resolve(workspaceRoot, "data");
+
 app.use("/api/audio", express.static(uploadsDir));
+app.use("/api/data", express.static(dataDir));
 
 app.use("/api", router);
 

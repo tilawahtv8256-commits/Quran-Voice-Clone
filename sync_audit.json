@@ -1,0 +1,70 @@
+{
+  "surahNumber": 113,
+  "passed": true,
+  "syncScore": 100.0,
+  "warnings": [],
+  "failures": [],
+  "slides": [
+    {
+      "id": "sl_00_bismillah",
+      "counter": "Bismillah",
+      "startSec": 0.0,
+      "endSec": 6.031,
+      "durationSec": 6.031,
+      "boundaryDipRatio": 0.071,
+      "charsPerSec": null
+    },
+    {
+      "id": "sl_01",
+      "counter": "Ayah 1",
+      "startSec": 6.031,
+      "endSec": 9.875,
+      "durationSec": 3.844,
+      "boundaryDipRatio": 0.085,
+      "charsPerSec": 7.8
+    },
+    {
+      "id": "sl_02",
+      "counter": "Ayah 2",
+      "startSec": 9.875,
+      "endSec": 13.15,
+      "durationSec": 3.275,
+      "boundaryDipRatio": 0.095,
+      "charsPerSec": 6.11
+    },
+    {
+      "id": "sl_03",
+      "counter": "Ayah 3",
+      "startSec": 13.15,
+      "endSec": 17.775,
+      "durationSec": 4.625,
+      "boundaryDipRatio": 0.1,
+      "charsPerSec": 6.92
+    },
+    {
+      "id": "sl_04",
+      "counter": "Ayah 4",
+      "startSec": 17.775,
+      "endSec": 23.55,
+      "durationSec": 5.775,
+      "boundaryDipRatio": 0.102,
+      "charsPerSec": 6.93
+    },
+    {
+      "id": "sl_05",
+      "counter": "Ayah 5",
+      "startSec": 23.55,
+      "endSec": 29.141,
+      "durationSec": 5.591,
+      "boundaryDipRatio": null,
+      "charsPerSec": 5.72
+    }
+  ],
+  "totalAudioDur": 29.141,
+  "totalSlideDur": 29.141,
+  "durationDriftSec": 0.0,
+  "bismillahExpectedSec": 6.031,
+  "bismillahActualSec": 6.031,
+  "bismillahErrorSec": 0.0,
+  "medianCharsPerSec": 6.92
+}

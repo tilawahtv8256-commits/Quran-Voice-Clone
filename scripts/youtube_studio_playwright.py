@@ -1,0 +1,228 @@
+import argparse
+import json
+import os
+import sys
+from datetime import datetime
+
+ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(ROOT_DIR, "data")
+PROFILE_DIR = os.path.join(DATA_DIR, "yt_studio_profile")
+STUDIO_QUEUE_PATH = os.path.join(DATA_DIR, "studio_upload_queue.json")
+
+
+def enqueue_studio_upload(slot_idx, content_key, video_path, thumb_path, title, description, publish_at=None):
+    os.makedirs(DATA_DIR, exist_ok=True)
+    queue = {"items": []}
+    if os.path.exists(STUDIO_QUEUE_PATH):
+        try:
+            with open(STUDIO_QUEUE_PATH, "r", encoding="utf-8") as f:
+                queue = json.load(f)
+        except Exception:
+            pass
+    items = queue.setdefault("items", [])
+    if any(x.get("videoPath") == video_path and x.get("status") != "uploaded" for x in items):
+        return STUDIO_QUEUE_PATH
+    items.append({
+        "slotIndex": slot_idx,
+        "contentKey": content_key,
+        "videoPath": video_path,
+        "thumbPath": thumb_path,
+        "title": title,
+        "description": description,
+        "publishAt": publish_at,
+        "status": "pending",
+        "queuedAt": datetime.utcnow().isoformat() + "Z",
+    })
+    with open(STUDIO_QUEUE_PATH, "w", encoding="utf-8") as f:
+        json.dump(queue, f, indent=2, ensure_ascii=False)
+    return STUDIO_QUEUE_PATH
+
+
+def login_youtube_studio():
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("Playwright not installed. Run: pip install playwright && playwright install chromium")
+        return False
+
+    os.makedirs(PROFILE_DIR, exist_ok=True)
+    print(f"Opening YouTube Studio login window using persistent profile: {PROFILE_DIR}")
+    print("Sign in to your YouTube channel, then close the browser window when done.")
+    with sync_playwright() as p:
+        try:
+            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=False)
+        except Exception:
+            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, headless=False)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page.goto("https://studio.youtube.com", wait_until="domcontentloaded")
+        import time
+        deadline = time.time() + 300
+        while time.time() < deadline:
+            try:
+                cur_url = page.url or ""
+                if "studio.youtube.com/channel/" in cur_url:
+                    page.wait_for_timeout(3000)
+                    break
+            except Exception:
+                break
+            time.sleep(2)
+        ctx.close()
+    print("YouTube Studio profile saved.")
+    return True
+
+
+def inspect_studio_restrictions(limit=15, headless=False):
+    """Read video titles and Restrictions column ('None' vs 'Copyright') from YouTube Studio Content."""
+    if not os.path.exists(PROFILE_DIR):
+        return {"success": False, "error": "YouTube Studio profile not initialized."}
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return {"success": False, "error": "Playwright not installed."}
+
+    with sync_playwright() as p:
+        try:
+            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=headless)
+        except Exception:
+            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, headless=headless)
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.goto("https://studio.youtube.com", wait_until="domcontentloaded", timeout=45_000)
+            page.wait_for_timeout(4000)
+            if "accounts.google.com" in page.url:
+                return {"success": False, "error": "YouTube Studio session expired."}
+            # Navigate to Content tab
+            content_nav = page.locator("a[href*='/videos'], #menu-item-1").first
+            if content_nav.is_visible():
+                content_nav.click()
+                page.wait_for_timeout(4000)
+            rows = page.locator("ytcp-video-row")
+            count = min(rows.count(), limit)
+            items = []
+            for i in range(count):
+                row = rows.nth(i)
+                title_el = row.locator("#video-title").first
+                rest_el = row.locator(".restrictions-cell, #restrictions-text, [id*='restriction']").first
+                title = title_el.inner_text().strip() if title_el.count() > 0 else ""
+                rest = rest_el.inner_text().strip() if rest_el.count() > 0 else row.inner_text()
+                items.append({"title": title, "restrictions": rest})
+            return {"success": True, "items": items}
+        finally:
+            ctx.close()
+
+
+def upload_via_studio(video_path, title, description="", thumb_path=None, headless=True):
+    """
+    Browser-based YouTube Studio uploader (bypasses 1,600-unit/upload YouTube Data API v3 quota).
+    Requires one-time login via: python scripts/youtube_studio_playwright.py --login
+    """
+    if not os.path.exists(PROFILE_DIR):
+        return {"success": False, "error": "YouTube Studio profile not initialized. Run: python scripts/youtube_studio_playwright.py --login"}
+    if not os.path.exists(video_path):
+        return {"success": False, "error": f"Video file not found: {video_path}"}
+
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return {"success": False, "error": "Playwright package not installed in this Python env."}
+
+    with sync_playwright() as p:
+        try:
+            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=headless)
+        except Exception:
+            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, headless=headless)
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.goto("https://studio.youtube.com", wait_until="domcontentloaded", timeout=45_000)
+            page.wait_for_timeout(3000)
+
+            if "accounts.google.com" in page.url:
+                return {"success": False, "error": "YouTube Studio session expired. Re-run --login."}
+
+            # Click Create -> Upload videos
+            create_btn = page.locator("#create-icon, ytcp-button#create-icon, [aria-label='Create']").first
+            create_btn.click(timeout=15_000)
+            page.locator("tp-yt-paper-item:has-text('Upload videos'), #text-item-0").first.click(timeout=10_000)
+
+            # Set video file
+            file_input = page.locator("input[type='file'][name='Filedata'], input[type='file']").first
+            file_input.set_input_files(video_path)
+            page.wait_for_timeout(4000)
+
+            # Fill Title
+            title_box = page.locator("#textbox[aria-label*='title' i], ytcp-social-suggestions-textbox #textbox").first
+            title_box.wait_for(state="visible", timeout=25_000)
+            title_box.fill(title[:100])
+
+            # Fill Description
+            if description:
+                desc_box = page.locator("#textbox[aria-label*='description' i], ytcp-social-suggestions-textbox #textbox").nth(1)
+                if desc_box.is_visible():
+                    desc_box.fill(description[:4900])
+
+            # Upload thumbnail if present
+            if thumb_path and os.path.exists(thumb_path):
+                thumb_input = page.locator("input#file-loader[accept*='image']").first
+                if thumb_input.count() > 0:
+                    thumb_input.set_input_files(thumb_path)
+
+            # Audience: Not made for kids
+            not_kids = page.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']").first
+            if not_kids.is_visible():
+                not_kids.click()
+
+            # Step through Next -> Next -> Next (Checks -> Visibility)
+            for _ in range(3):
+                next_btn = page.locator("#next-button").first
+                if next_btn.is_visible():
+                    next_btn.click()
+                    page.wait_for_timeout(1200)
+
+            # Save as Unlisted/Private/Public (Private is safest for review or Public for auto-live)
+            priv_radio = page.locator("tp-yt-paper-radio-button[name='PRIVATE']").first
+            if priv_radio.is_visible():
+                priv_radio.click()
+
+            done_btn = page.locator("#done-button").first
+            done_btn.click(timeout=15_000)
+            page.wait_for_timeout(3000)
+
+            # Extract video link if displayed
+            link_el = page.locator("a[href*='youtu.be/'], a[href*='youtube.com/watch']").first
+            href = link_el.get_attribute("href") if link_el.count() > 0 else ""
+            vid_id = href.split("/")[-1].split("?")[0] if href else f"studio_{int(datetime.utcnow().timestamp())}"
+            return {"success": True, "videoId": vid_id, "watchUrl": href, "method": "playwright_studio"}
+        finally:
+            ctx.close()
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="YouTube Studio Playwright Uploader (Bypasses API Quota)")
+    parser.add_argument("--login", action="store_true", help="Open browser to sign in once to YouTube Studio")
+    parser.add_argument("--flush", action="store_true", help="Upload pending items from studio_upload_queue.json")
+    args = parser.parse_args()
+
+    if args.login:
+        sys.exit(0 if login_youtube_studio() else 1)
+
+    if args.flush:
+        if not os.path.exists(STUDIO_QUEUE_PATH):
+            print("No studio_upload_queue.json found.")
+            sys.exit(0)
+        with open(STUDIO_QUEUE_PATH, "r", encoding="utf-8") as f:
+            q = json.load(f)
+        for item in q.get("items", []):
+            if item.get("status") == "uploaded":
+                continue
+            res = upload_via_studio(item["videoPath"], item["title"], item.get("description", ""), item.get("thumbPath"))
+            if res.get("success"):
+                item["status"] = "uploaded"
+                item["videoId"] = res.get("videoId")
+                print(f"Uploaded via Studio: {item['title']} -> {res.get('videoId')}")
+            else:
+                print(f"Failed Studio upload for {item['title']}: {res.get('error')}")
+        with open(STUDIO_QUEUE_PATH, "w", encoding="utf-8") as f:
+            json.dump(q, f, indent=2, ensure_ascii=False)
+        sys.exit(0)
+
+    parser.print_help()

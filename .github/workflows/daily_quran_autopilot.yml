@@ -1,0 +1,91 @@
+name: Tilawah TV Daily 20-Autopilot (Docker)
+
+on:
+  schedule:
+    # 20:30 UTC = 02:00 AM IST daily
+    - cron: '30 20 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Slot index (1-20) or "all"'
+        required: false
+        default: 'all'
+        type: string
+      force_render:
+        description: 'Force re-render even if ready'
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: tilawah-tv-autopilot
+  cancel-in-progress: false
+
+jobs:
+  docker_autopilot:
+    name: Dockerized 20-Slot Zero-Claim Autopilot
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout Codebase
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build Cached Docker Image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          load: true
+          tags: tilawah-autopilot:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Inject YouTube Credentials & Tokens
+        env:
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: |
+          mkdir -p data
+          if [ -n "$YOUTUBE_CLIENT_SECRET" ]; then
+            echo "$YOUTUBE_CLIENT_SECRET" > data/youtube_client_secret.json
+          fi
+          if [ -n "$YOUTUBE_TOKEN" ]; then
+            echo "$YOUTUBE_TOKEN" > data/youtube_token.json
+          fi
+
+      - name: Run 20-Slot Autopilot inside Docker
+        env:
+          SLOT_ARG: ${{ github.event.inputs.slot || 'all' }}
+          FORCE_ARG: ${{ github.event.inputs.force_render == 'true' && '--force' || '' }}
+        run: |
+          docker run --rm \
+            -v "${{ github.workspace }}/data:/app/data" \
+            tilawah-autopilot:latest \
+            sh -c "python -u scripts/generate_daily_20_queue.py && python -u scripts/autopilot_orchestrator.py --slot ${SLOT_ARG} ${FORCE_ARG}"
+
+      - name: Upload Ready Local ZIP Packages as Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tilawah-ready-packages-${{ github.run_number }}
+          path: data/jobs/*/*.zip
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Commit Updated Ledger & Background History
+        if: always()
+        run: |
+          rm -f data/youtube_client_secret.json data/youtube_token.json
+          git config user.name "Tilawah TV Autopilot"
+          git config user.email "autopilot@tilawahtv.local"
+          git add data/published_ledger.json data/used_backgrounds.json data/autopilot_queue.json || true
+          git diff --cached --quiet || git commit -m "chore(autopilot): update ledger & queue [skip ci]"
+          git push || true

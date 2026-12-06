@@ -1,0 +1,13 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python_version": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "cpu_count": 8,
+  "has_cuda": false,
+  "gpu_name": null,
+  "torch_installed": true,
+  "torch_version": "2.15.0+cpu",
+  "device_type": "cpu",
+  "warnings": [
+    "Running on CPU. AI voice generation will use CPU or cloud/local stub engine."
+  ]
+}

@@ -1,0 +1,12 @@
+.git
+.env
+node_modules
+logs
+data/jobs
+data/quranicaudio_probe
+*.mp4
+*.wav
+*.mp3
+*.zip
+__pycache__
+*.pyc

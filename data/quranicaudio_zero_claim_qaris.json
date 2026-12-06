@@ -1,0 +1,724 @@
+{
+  "totalScanned": 174,
+  "zeroClaimCount": 102,
+  "soloCount": 48,
+  "taraweehCount": 54,
+  "soloQaris": [
+    {
+      "id": 11,
+      "qariKey": "archive.qa_11",
+      "name": "AbdulMuhsin al-Qasim",
+      "relativePath": "abdul_muhsin_alqasim",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdul_muhsin_alqasim/"
+    },
+    {
+      "id": 18,
+      "qariKey": "archive.qa_18",
+      "name": "Salah Bukhatir",
+      "relativePath": "salaah_bukhaatir",
+      "baseUrl": "https://download.quranicaudio.com/quran/salaah_bukhaatir/"
+    },
+    {
+      "id": 23,
+      "qariKey": "archive.qa_23",
+      "name": "Tawfeeq ibn Sa`id as-Sawa'igh",
+      "relativePath": "tawfeeq_bin_saeed-as-sawaaigh",
+      "baseUrl": "https://download.quranicaudio.com/quran/tawfeeq_bin_saeed-as-sawaaigh/"
+    },
+    {
+      "id": 28,
+      "qariKey": "archive.qa_28",
+      "name": "Ibrahim Al-Jibrin",
+      "relativePath": "jibreen",
+      "baseUrl": "https://download.quranicaudio.com/quran/jibreen/"
+    },
+    {
+      "id": 35,
+      "qariKey": "archive.qa_35",
+      "name": "Saleh al Taleb",
+      "relativePath": "saleh_al_taleb",
+      "baseUrl": "https://download.quranicaudio.com/quran/saleh_al_taleb/"
+    },
+    {
+      "id": 44,
+      "qariKey": "archive.qa_44",
+      "name": "Aziz Alili",
+      "relativePath": "aziz_alili",
+      "baseUrl": "https://download.quranicaudio.com/quran/aziz_alili/"
+    },
+    {
+      "id": 47,
+      "qariKey": "archive.qa_47",
+      "name": "AbdulBaset AbdulSamad with Naeem Sultan [Pickthall Translation]",
+      "relativePath": "abdulbaset_with_naeem_sultan_pickthall",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdulbaset_with_naeem_sultan_pickthall/"
+    },
+    {
+      "id": 50,
+      "qariKey": "archive.qa_50",
+      "name": "AbdulBaset AbdulSamad [Mujawwad]",
+      "relativePath": "abdulbaset_mujawwad",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdulbaset_mujawwad/"
+    },
+    {
+      "id": 53,
+      "qariKey": "archive.qa_53",
+      "name": "Muhammad al-Luhaidan",
+      "relativePath": "muhammad_alhaidan",
+      "baseUrl": "https://download.quranicaudio.com/quran/muhammad_alhaidan/"
+    },
+    {
+      "id": 54,
+      "qariKey": "archive.qa_54",
+      "name": "AbdulBaset AbdulSamad [Warsh]",
+      "relativePath": "abdulbaset_warsh",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdulbaset_warsh/"
+    },
+    {
+      "id": 55,
+      "qariKey": "archive.qa_55",
+      "name": "Al-Hussayni Al-'Azazy (with Children)",
+      "relativePath": "alhusaynee_al3azazee_with_children",
+      "baseUrl": "https://download.quranicaudio.com/quran/alhusaynee_al3azazee_with_children/"
+    },
+    {
+      "id": 56,
+      "qariKey": "archive.qa_56",
+      "name": "Ibrahim Al-Jibreen [1426-1427]",
+      "relativePath": "jibreen/jibreen_1426-1427",
+      "baseUrl": "https://download.quranicaudio.com/quran/jibreen/jibreen_1426-1427/"
+    },
+    {
+      "id": 60,
+      "qariKey": "archive.qa_60",
+      "name": "Abdur-Rashid Sufi [Soosi]",
+      "relativePath": "abdurrashid_sufi_soosi_rec",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdurrashid_sufi_soosi_rec/"
+    },
+    {
+      "id": 62,
+      "qariKey": "archive.qa_62",
+      "name": "Abdur-Rashid Sufi [Khalaf]",
+      "relativePath": "abdurrashid_sufi_-_khalaf_3an_7amza_recitation",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdurrashid_sufi_-_khalaf_3an_7amza_recitation/"
+    },
+    {
+      "id": 64,
+      "qariKey": "archive.qa_64",
+      "name": "Hamad Sinan",
+      "relativePath": "hamad_sinan",
+      "baseUrl": "https://download.quranicaudio.com/quran/hamad_sinan/"
+    },
+    {
+      "id": 68,
+      "qariKey": "archive.qa_68",
+      "name": "Abdur-Razaq bin Abtan al-Dulaimi [Mujawwad]",
+      "relativePath": "abdulrazaq_bin_abtan_al_dulaimi",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdulrazaq_bin_abtan_al_dulaimi/"
+    },
+    {
+      "id": 71,
+      "qariKey": "archive.qa_71",
+      "name": "Mustafa al-`Azawi",
+      "relativePath": "mustafa_al3azzawi",
+      "baseUrl": "https://download.quranicaudio.com/quran/mustafa_al3azzawi/"
+    },
+    {
+      "id": 72,
+      "qariKey": "archive.qa_72",
+      "name": "Abdullah Khayat",
+      "relativePath": "khayat",
+      "baseUrl": "https://download.quranicaudio.com/quran/khayat/"
+    },
+    {
+      "id": 74,
+      "qariKey": "archive.qa_74",
+      "name": "Dr. Shawqy Hamed [Murattal]",
+      "relativePath": "dr.shawqy_7amed/murattal",
+      "baseUrl": "https://download.quranicaudio.com/quran/dr.shawqy_7amed/murattal/"
+    },
+    {
+      "id": 79,
+      "qariKey": "archive.qa_79",
+      "name": "Muhammad Hassan",
+      "relativePath": "mu7ammad_7assan",
+      "baseUrl": "https://download.quranicaudio.com/quran/mu7ammad_7assan/"
+    },
+    {
+      "id": 81,
+      "qariKey": "archive.qa_81",
+      "name": "Adel Kalbani",
+      "relativePath": "adel_kalbani",
+      "baseUrl": "https://download.quranicaudio.com/quran/adel_kalbani/"
+    },
+    {
+      "id": 85,
+      "qariKey": "archive.qa_85",
+      "name": "Hatem Farid",
+      "relativePath": "hatem_farid/collection",
+      "baseUrl": "https://download.quranicaudio.com/quran/hatem_farid/collection/"
+    },
+    {
+      "id": 88,
+      "qariKey": "archive.qa_88",
+      "name": "Mostafa Ismaeel",
+      "relativePath": "mostafa_ismaeel",
+      "baseUrl": "https://download.quranicaudio.com/quran/mostafa_ismaeel/"
+    },
+    {
+      "id": 90,
+      "qariKey": "archive.qa_90",
+      "name": "Muhammad Sulaiman Patel",
+      "relativePath": "muhammad_patel",
+      "baseUrl": "https://download.quranicaudio.com/quran/muhammad_patel/"
+    },
+    {
+      "id": 92,
+      "qariKey": "archive.qa_92",
+      "name": "Mohammad Ismaeel Al-Muqaddim",
+      "relativePath": "mohammad_ismaeel_almuqaddim",
+      "baseUrl": "https://download.quranicaudio.com/quran/mohammad_ismaeel_almuqaddim/"
+    },
+    {
+      "id": 93,
+      "qariKey": "archive.qa_93",
+      "name": "Imad Zuhair Hafez",
+      "relativePath": "imad_zuhair_hafez",
+      "baseUrl": "https://download.quranicaudio.com/quran/imad_zuhair_hafez/"
+    },
+    {
+      "id": 103,
+      "qariKey": "archive.qa_103",
+      "name": "Ibrahim Al Akhdar",
+      "relativePath": "ibrahim_al_akhdar",
+      "baseUrl": "https://download.quranicaudio.com/quran/ibrahim_al_akhdar/"
+    },
+    {
+      "id": 108,
+      "qariKey": "archive.qa_108",
+      "name": "Abdul-Mun'im Abdul-Mubdi'",
+      "relativePath": "abdulmun3im_abdulmubdi2",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdulmun3im_abdulmubdi2/"
+    },
+    {
+      "id": 109,
+      "qariKey": "archive.qa_109",
+      "name": "Abdur-Rashid Sufi",
+      "relativePath": "abdurrashid_sufi",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdurrashid_sufi/"
+    },
+    {
+      "id": 110,
+      "qariKey": "archive.qa_110",
+      "name": "Abdur-Rashid Sufi [Abi al-Haarith an al-Kasaa'ee]",
+      "relativePath": "abdurrashid_sufi_abi_al7arith",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdurrashid_sufi_abi_al7arith/"
+    },
+    {
+      "id": 111,
+      "qariKey": "archive.qa_111",
+      "name": "Abdur-Rashid Sufi [ad-Doori an Abi Amr]",
+      "relativePath": "abdurrashid_sufi_doori",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdurrashid_sufi_doori/"
+    },
+    {
+      "id": 112,
+      "qariKey": "archive.qa_112",
+      "name": "Abdur-Rashid Sufi [Shu'bah an Asim]",
+      "relativePath": "abdurrashid_sufi_shu3ba",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdurrashid_sufi_shu3ba/"
+    },
+    {
+      "id": 119,
+      "qariKey": "archive.qa_119",
+      "name": "Muhammad Khaleel",
+      "relativePath": "muhammad_khaleel",
+      "baseUrl": "https://download.quranicaudio.com/quran/muhammad_khaleel/"
+    },
+    {
+      "id": 126,
+      "qariKey": "archive.qa_126",
+      "name": "Ahmad Nauina",
+      "relativePath": "ahmad_nauina",
+      "baseUrl": "https://download.quranicaudio.com/quran/ahmad_nauina/"
+    },
+    {
+      "id": 130,
+      "qariKey": "archive.qa_130",
+      "name": "Wadee Hammadi Al Yamani",
+      "relativePath": "wadee_hammadi_al-yamani",
+      "baseUrl": "https://download.quranicaudio.com/quran/wadee_hammadi_al-yamani/"
+    },
+    {
+      "id": 135,
+      "qariKey": "archive.qa_135",
+      "name": "Asim Abdul Aleem",
+      "relativePath": "asim_abdulaleem",
+      "baseUrl": "https://download.quranicaudio.com/quran/asim_abdulaleem/"
+    },
+    {
+      "id": 136,
+      "qariKey": "archive.qa_136",
+      "name": "Abdallah Abdal",
+      "relativePath": "abdallah_abdal",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdallah_abdal/"
+    },
+    {
+      "id": 137,
+      "qariKey": "archive.qa_137",
+      "name": "Abdur-Rashid Sufi [Soosi, 2020]",
+      "relativePath": "abdurrashid_sufi_soosi_2020",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdurrashid_sufi_soosi_2020/"
+    },
+    {
+      "id": 138,
+      "qariKey": "archive.qa_138",
+      "name": "Adel Kalbani",
+      "relativePath": "adel_kalbani_1437",
+      "baseUrl": "https://download.quranicaudio.com/quran/adel_kalbani_1437/"
+    },
+    {
+      "id": 161,
+      "qariKey": "archive.qa_161",
+      "name": "Khalifah Taniji",
+      "relativePath": "khalifah_taniji",
+      "baseUrl": "https://download.quranicaudio.com/quran/khalifah_taniji/"
+    },
+    {
+      "id": 162,
+      "qariKey": "archive.qa_162",
+      "name": "Abdulrahman al-Shahat",
+      "relativePath": "abdulrahman_al_shahat",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdulrahman_al_shahat/"
+    },
+    {
+      "id": 163,
+      "qariKey": "archive.qa_163",
+      "name": "Abdulaziz bin Saleh al-Zahrani",
+      "relativePath": "abdulaziz_bin_saleh_alzahrani",
+      "baseUrl": "https://download.quranicaudio.com/quran/abdulaziz_bin_saleh_alzahrani/"
+    },
+    {
+      "id": 165,
+      "qariKey": "archive.qa_165",
+      "name": "Ibrahim Walk",
+      "relativePath": "ibrahim_walk",
+      "baseUrl": "https://download.quranicaudio.com/quran/ibrahim_walk/"
+    },
+    {
+      "id": 166,
+      "qariKey": "archive.qa_166",
+      "name": "Alijon Qari",
+      "relativePath": "alijon_qari/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/alijon_qari/mp3/"
+    },
+    {
+      "id": 168,
+      "qariKey": "archive.qa_168",
+      "name": "Raad Mohammad al-Kurdi",
+      "relativePath": "raad_mohammad_al_kurdi/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/raad_mohammad_al_kurdi/mp3/"
+    },
+    {
+      "id": 169,
+      "qariKey": "archive.qa_169",
+      "name": "Peshawa Qadir al-Kurdi",
+      "relativePath": "peshawa_qadir_al-kurdi/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/peshawa_qadir_al-kurdi/mp3/"
+    },
+    {
+      "id": 170,
+      "qariKey": "archive.qa_170",
+      "name": "Farman Shawani",
+      "relativePath": "farman_shawani/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/farman_shawani/mp3/"
+    },
+    {
+      "id": 181,
+      "qariKey": "archive.qa_181",
+      "name": "Ahmad Tahoun",
+      "relativePath": "ahmad_tahoun/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/ahmad_tahoun/mp3/"
+    }
+  ],
+  "taraweehQaris": [
+    {
+      "id": 25,
+      "qariKey": "archive.qa_25",
+      "name": "Madinah Taraweeh 1419",
+      "relativePath": "madinah_1419",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1419/"
+    },
+    {
+      "id": 29,
+      "qariKey": "archive.qa_29",
+      "name": "Makkah Taraweeh 1426",
+      "relativePath": "makkah_1426",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1426/"
+    },
+    {
+      "id": 30,
+      "qariKey": "archive.qa_30",
+      "name": "Madinah Taraweeh 1426",
+      "relativePath": "madinah_1426",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1426/"
+    },
+    {
+      "id": 33,
+      "qariKey": "archive.qa_33",
+      "name": "Madinah Taraweeh 1427",
+      "relativePath": "madinah_1427",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1427/"
+    },
+    {
+      "id": 34,
+      "qariKey": "archive.qa_34",
+      "name": "Makkah Taraweeh 1427",
+      "relativePath": "makkah_1427",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1427/"
+    },
+    {
+      "id": 45,
+      "qariKey": "archive.qa_45",
+      "name": "Makkah Taraweeh 1425",
+      "relativePath": "makkah_1425",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1425/"
+    },
+    {
+      "id": 46,
+      "qariKey": "archive.qa_46",
+      "name": "Madinah Taraweeh 1423",
+      "relativePath": "madinah_1423",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1423/"
+    },
+    {
+      "id": 59,
+      "qariKey": "archive.qa_59",
+      "name": "Makkah Taraweeh 1428",
+      "relativePath": "makkah_1428",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1428/"
+    },
+    {
+      "id": 63,
+      "qariKey": "archive.qa_63",
+      "name": "Makkah Taraweeh 1424",
+      "relativePath": "makkah_1424",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1424/"
+    },
+    {
+      "id": 73,
+      "qariKey": "archive.qa_73",
+      "name": "Madinah Taraweeh 1428",
+      "relativePath": "madinah_1428",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1428/"
+    },
+    {
+      "id": 77,
+      "qariKey": "archive.qa_77",
+      "name": "Makkah Taraweeh 1429",
+      "relativePath": "makkah_1429",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1429/"
+    },
+    {
+      "id": 82,
+      "qariKey": "archive.qa_82",
+      "name": "Makkah Taraweeh 1430",
+      "relativePath": "makkah_1430",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1430/"
+    },
+    {
+      "id": 83,
+      "qariKey": "archive.qa_83",
+      "name": "Makkah Taraweeh 1431",
+      "relativePath": "makkah_1431",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1431/"
+    },
+    {
+      "id": 84,
+      "qariKey": "archive.qa_84",
+      "name": "Madinah Taraweeh 1431",
+      "relativePath": "madinah_1431",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1431/"
+    },
+    {
+      "id": 86,
+      "qariKey": "archive.qa_86",
+      "name": "Hatem Farid - Taraweeh 1432",
+      "relativePath": "hatem_farid/taraweeh1432",
+      "baseUrl": "https://download.quranicaudio.com/quran/hatem_farid/taraweeh1432/"
+    },
+    {
+      "id": 87,
+      "qariKey": "archive.qa_87",
+      "name": "Hatem Farid - Taraweeh 1431",
+      "relativePath": "hatem_farid/taraweeh1431",
+      "baseUrl": "https://download.quranicaudio.com/quran/hatem_farid/taraweeh1431/"
+    },
+    {
+      "id": 94,
+      "qariKey": "archive.qa_94",
+      "name": "Makkah Taraweeh 1432",
+      "relativePath": "makkah_1432",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1432/"
+    },
+    {
+      "id": 96,
+      "qariKey": "archive.qa_96",
+      "name": "Hatem Farid - Taraweeh 1433",
+      "relativePath": "hatem_farid/taraweeh1433",
+      "baseUrl": "https://download.quranicaudio.com/quran/hatem_farid/taraweeh1433/"
+    },
+    {
+      "id": 98,
+      "qariKey": "archive.qa_98",
+      "name": "Makkah Taraweeh 1433",
+      "relativePath": "makkah_1433",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1433/"
+    },
+    {
+      "id": 99,
+      "qariKey": "archive.qa_99",
+      "name": "Madinah Taraweeh 1429",
+      "relativePath": "madinah_1429",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1429/"
+    },
+    {
+      "id": 100,
+      "qariKey": "archive.qa_100",
+      "name": "Madinah Taraweeh 1430",
+      "relativePath": "madinah_1430",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1430/"
+    },
+    {
+      "id": 101,
+      "qariKey": "archive.qa_101",
+      "name": "Madinah Taraweeh 1432",
+      "relativePath": "madinah_1432",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1432/"
+    },
+    {
+      "id": 102,
+      "qariKey": "archive.qa_102",
+      "name": "Madinah Taraweeh 1433",
+      "relativePath": "madinah_1433",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1433/"
+    },
+    {
+      "id": 115,
+      "qariKey": "archive.qa_115",
+      "name": "Abu Bakr al-Shatri [Taraweeh]",
+      "relativePath": "abu_bakr_ash-shatri_tarawee7",
+      "baseUrl": "https://download.quranicaudio.com/quran/abu_bakr_ash-shatri_tarawee7/"
+    },
+    {
+      "id": 118,
+      "qariKey": "archive.qa_118",
+      "name": "Masjid Quba Taraweeh 1434",
+      "relativePath": "masjid_quba_1434",
+      "baseUrl": "https://download.quranicaudio.com/quran/masjid_quba_1434/"
+    },
+    {
+      "id": 120,
+      "qariKey": "archive.qa_120",
+      "name": "Makkah Taraweeh 1434",
+      "relativePath": "makkah_1434",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1434/"
+    },
+    {
+      "id": 123,
+      "qariKey": "archive.qa_123",
+      "name": "Madinah Taraweeh 1435",
+      "relativePath": "madinah_1435",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1435/"
+    },
+    {
+      "id": 131,
+      "qariKey": "archive.qa_131",
+      "name": "Makkah Taraweeh 1435",
+      "relativePath": "makkah_1435",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1435/"
+    },
+    {
+      "id": 132,
+      "qariKey": "archive.qa_132",
+      "name": "Makkah Taraweeh 1436",
+      "relativePath": "makkah_1436",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1436/"
+    },
+    {
+      "id": 133,
+      "qariKey": "archive.qa_133",
+      "name": "Makkah Taraweeh 1437",
+      "relativePath": "makkah_1437",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1437/"
+    },
+    {
+      "id": 139,
+      "qariKey": "archive.qa_139",
+      "name": "Hatem Farid - Taraweeh 1430",
+      "relativePath": "hatem_farid/taraweeh1430",
+      "baseUrl": "https://download.quranicaudio.com/quran/hatem_farid/taraweeh1430/"
+    },
+    {
+      "id": 140,
+      "qariKey": "archive.qa_140",
+      "name": "Hatem Farid - Taraweeh 1434",
+      "relativePath": "hatem_farid/taraweeh1434",
+      "baseUrl": "https://download.quranicaudio.com/quran/hatem_farid/taraweeh1434/"
+    },
+    {
+      "id": 143,
+      "qariKey": "archive.qa_143",
+      "name": "Madinah Taraweeh 1434",
+      "relativePath": "madinah_1434",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1434/"
+    },
+    {
+      "id": 144,
+      "qariKey": "archive.qa_144",
+      "name": "Madinah Taraweeh 1436",
+      "relativePath": "madinah_1436",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1436/"
+    },
+    {
+      "id": 145,
+      "qariKey": "archive.qa_145",
+      "name": "Madinah Taraweeh 1437",
+      "relativePath": "madinah_1437",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1437/"
+    },
+    {
+      "id": 146,
+      "qariKey": "archive.qa_146",
+      "name": "Madinah Taraweeh 1439",
+      "relativePath": "madinah_1439",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1439/"
+    },
+    {
+      "id": 147,
+      "qariKey": "archive.qa_147",
+      "name": "Madinah Taraweeh 1440",
+      "relativePath": "madinah_1440",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1440/"
+    },
+    {
+      "id": 148,
+      "qariKey": "archive.qa_148",
+      "name": "Madinah Taraweeh 1441",
+      "relativePath": "madinah_1441",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1441/"
+    },
+    {
+      "id": 149,
+      "qariKey": "archive.qa_149",
+      "name": "Madinah Taraweeh 1442",
+      "relativePath": "madinah_1442",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1442/"
+    },
+    {
+      "id": 150,
+      "qariKey": "archive.qa_150",
+      "name": "Makkah Taraweeh 1438",
+      "relativePath": "makkah_1438",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1438/"
+    },
+    {
+      "id": 151,
+      "qariKey": "archive.qa_151",
+      "name": "Makkah Taraweeh 1439",
+      "relativePath": "makkah_1439",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1439/"
+    },
+    {
+      "id": 152,
+      "qariKey": "archive.qa_152",
+      "name": "Makkah Taraweeh 1440",
+      "relativePath": "makkah_1440",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1440/"
+    },
+    {
+      "id": 153,
+      "qariKey": "archive.qa_153",
+      "name": "Makkah Taraweeh 1441",
+      "relativePath": "makkah_1441",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1441/"
+    },
+    {
+      "id": 154,
+      "qariKey": "archive.qa_154",
+      "name": "Makkah Taraweeh 1442",
+      "relativePath": "makkah_1442",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1442/"
+    },
+    {
+      "id": 171,
+      "qariKey": "archive.qa_171",
+      "name": "Madinah Taraweeh 1443",
+      "relativePath": "madinah_1443/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1443/mp3/"
+    },
+    {
+      "id": 172,
+      "qariKey": "archive.qa_172",
+      "name": "Madinah Taraweeh 1444",
+      "relativePath": "madinah_1444/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1444/mp3/"
+    },
+    {
+      "id": 173,
+      "qariKey": "archive.qa_173",
+      "name": "Madinah Taraweeh 1445",
+      "relativePath": "madinah_1445/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1445/mp3/"
+    },
+    {
+      "id": 174,
+      "qariKey": "archive.qa_174",
+      "name": "Madinah Taraweeh 1446",
+      "relativePath": "madinah_1446/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1446/mp3/"
+    },
+    {
+      "id": 175,
+      "qariKey": "archive.qa_175",
+      "name": "Makkah Taraweeh 1443",
+      "relativePath": "makkah_1443/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1443/mp3/"
+    },
+    {
+      "id": 176,
+      "qariKey": "archive.qa_176",
+      "name": "Makkah Taraweeh 1444",
+      "relativePath": "makkah_1444/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1444/mp3/"
+    },
+    {
+      "id": 177,
+      "qariKey": "archive.qa_177",
+      "name": "Makkah Taraweeh 1445",
+      "relativePath": "makkah_1445/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1445/mp3/"
+    },
+    {
+      "id": 178,
+      "qariKey": "archive.qa_178",
+      "name": "Makkah Taraweeh 1446",
+      "relativePath": "makkah_1446/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1446/mp3/"
+    },
+    {
+      "id": 179,
+      "qariKey": "archive.qa_179",
+      "name": "Makkah Taraweeh 1447",
+      "relativePath": "makkah_1447/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/makkah_1447/mp3/"
+    },
+    {
+      "id": 180,
+      "qariKey": "archive.qa_180",
+      "name": "Madinah Taraweeh 1447",
+      "relativePath": "madinah_1447/mp3",
+      "baseUrl": "https://download.quranicaudio.com/quran/madinah_1447/mp3/"
+    }
+  ]
+}
