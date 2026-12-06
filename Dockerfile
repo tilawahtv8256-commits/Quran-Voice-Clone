@@ -16,8 +16,9 @@ WORKDIR /app
 
 COPY requirements.txt /app/requirements.txt
 RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir -r /app/requirements.txt && \
-    playwright install chromium --with-deps
+    pip install --no-cache-dir -r /app/requirements.txt
+
+RUN python -m playwright install --with-deps chromium
 
 # Pre-cache faster-whisper 'base' model inside image for fast offline ASR sync
 RUN python -c "from faster_whisper import WhisperModel; WhisperModel('base', device='cpu', compute_type='int8')"
