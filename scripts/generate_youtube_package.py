@@ -157,7 +157,7 @@ def generate_youtube_package(job_id, reciter_name="Sheikh Yasser Al-Dossari", ho
 
         # 2. Second priority: Use ayah_audio_dir if available
         if not slides_loaded and os.path.exists(ayah_audio_dir):
-            ffprobe_exe = r"C:\Users\Huzeif\Downloads\FTX Comm\ControlCenter\bin\ffprobe.exe"
+            ffprobe_exe = r"C:\Users\Huzeif\Downloads\FTX Comm\ControlCenter\bin\ffprobe.exe" if os.path.exists(r"C:\Users\Huzeif\Downloads\FTX Comm\ControlCenter\bin\ffprobe.exe") else "ffprobe"
             def probe_file_dur(fp):
                 try:
                     p = subprocess.run([
@@ -215,7 +215,7 @@ def generate_youtube_package(job_id, reciter_name="Sheikh Yasser Al-Dossari", ho
                 v_path = os.path.join(job_dir, "video.mp4")
                 total_v_dur = single_dur or 480.0
                 if os.path.exists(v_path):
-                    ffprobe_exe = r"C:\Users\Huzeif\Downloads\FTX Comm\ControlCenter\bin\ffprobe.exe"
+                    ffprobe_exe = r"C:\Users\Huzeif\Downloads\FTX Comm\ControlCenter\bin\ffprobe.exe" if os.path.exists(r"C:\Users\Huzeif\Downloads\FTX Comm\ControlCenter\bin\ffprobe.exe") else "ffprobe"
                     p_v = subprocess.run([
                         ffprobe_exe, "-v", "error", "-show_entries", "format=duration",
                         "-of", "default=noprint_wrappers=1:nokey=1", v_path
