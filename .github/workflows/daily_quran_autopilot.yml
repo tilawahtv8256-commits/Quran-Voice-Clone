@@ -84,6 +84,7 @@ jobs:
         if: always()
         run: |
           rm -f data/youtube_client_secret.json data/youtube_token.json
+          git config --global --add safe.directory "${{ github.workspace }}"
           git config user.name "Tilawah TV Autopilot"
           git config user.email "autopilot@tilawahtv.local"
           git add data/published_ledger.json data/used_backgrounds.json data/autopilot_queue.json || true
