@@ -60,6 +60,7 @@ data/exports/*
 data/youtube_token.json
 data/youtube_client_secret.json
 data/youtube_oauth_state.json
+data/yt_studio_profile/
 models/*
 !models/.gitkeep
 artifacts/api-server/uploads/*.mp3
