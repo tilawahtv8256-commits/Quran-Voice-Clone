@@ -3,7 +3,7 @@
   "autoScheduleYouTube": true,
   "maxDailyUploads": 6,
   "totalDailySlots": 20,
-  "updatedAt": "2026-12-07T04:34:20.580289Z",
+  "updatedAt": "2026-12-07T05:39:19.313722Z",
   "slots": [
     {
       "slotIndex": 1,
@@ -24,9 +24,9 @@
       "preset": "nature_particles",
       "qari": "archive.qa_168",
       "qariName": "Raad Mohammad al-Kurdi",
-      "status": "upload_failed",
-      "progress": 95,
-      "stage": "Upload Error: YouTube OAuth token expired or missing.; queued in /app/data/studio_upload_queue.json",
+      "status": "ready",
+      "progress": 100,
+      "stage": "Scheduled & Live on YouTube",
       "videoUrl": "/api/data/jobs/job_2026-12-07_s114_archive_qa_168_short/video.mp4",
       "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s114_archive_qa_168_short/thumbnail.png",
       "youtubePackage": {
@@ -59,6 +59,14 @@
           "sura an-naas"
         ],
         "tagsString": "surah an-naas, surah an-naas full, surah an-naas sheikh raad mohammad al-kurdi, surah an-naas english translation, surah an-naas for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ النَّاسِ, sheikh raad mohammad al-kurdi, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat an-naas, sura an-naas"
+      },
+      "youtubeUpload": {
+        "videoId": "p2Z7IFIMdBo",
+        "watchUrl": "https://www.youtube.com/watch?v=p2Z7IFIMdBo",
+        "studioUrl": "https://studio.youtube.com/video/p2Z7IFIMdBo/edit",
+        "status": "scheduled",
+        "publishAt": "2026-12-07T08:39:08.000Z",
+        "uploadedAt": "2026-12-07T05:39:19.219498+00:00"
       }
     },
     {
