@@ -10,21 +10,29 @@ QUEUE_PATH = os.path.join(DATA_DIR, "autopilot_queue.json")
 LEDGER_PATH = os.path.join(DATA_DIR, "published_ledger.json")
 SURAH_NAMES_PATH = os.path.join(DATA_DIR, "surah_names_all.json")
 
-ZERO_CLAIM_QARIS = [
-    ("qari_asad_attari", "Qari Asad Raza Attari (Dawat-e-Islami)"),
+CLAIMED_QARIS_BLACKLIST = {
+    "archive.qa_168",   # Raad Mohammad al-Kurdi (4/4 claimed)
+    "archive.qa_130",   # Wadee Hammadi Al Yamani (3/3 claimed)
+    "archive.qa_53",    # Muhammad al-Luhaidan (claimed)
+    "archive.qa_18",    # Salah Bukhatir (claimed)
+    "archive.qa_81",    # Adel Kalbani (2/4 claimed)
+    "archive.mishary",
+    "archive.maher_muaiqly",
+    "archive.shaatree",
+}
+
+PROVEN_ZERO_CLAIM_QARIS = [
     ("archive.ayman_swaid", "Sheikh Ayman Rushdi Swaid"),
-    ("archive.qa_168", "Raad Mohammad al-Kurdi"),
-    ("archive.qa_53", "Muhammad al-Luhaidan"),
-    ("archive.qa_130", "Wadee Hammadi Al Yamani"),
-    ("archive.qa_85", "Hatem Farid"),
-    ("archive.qa_81", "Adel Kalbani"),
-    ("archive.qa_11", "AbdulMuhsin al-Qasim"),
-    ("archive.qa_18", "Salah Bukhatir"),
-    ("archive.qa_23", "Tawfeeq ibn Sa'id as-Sawa'igh"),
-    ("archive.qa_35", "Saleh al Taleb"),
+    ("qari_asad_attari", "Qari Asad Raza Attari (Dawat-e-Islami)"),
     ("archive.qa_103", "Ibrahim Al Akhdar"),
-    ("archive.qa_163", "Abdulaziz bin Saleh al-Zahrani"),
+    ("archive.qa_23", "Tawfeeq ibn Sa'id as-Sawa'igh"),
     ("archive.abdullah_khalaf", "Sheikh Abdullah Al-Khalaf"),
+    ("archive.abdurrahman_benmoussa", "Sheikh Abdurrahman Benmoussa"),
+    ("archive.hassan_wagdy", "Sheikh Hassan Al-Wagdy"),
+    ("archive.qa_85", "Hatem Farid"),
+    ("archive.qa_11", "AbdulMuhsin al-Qasim"),
+    ("archive.qa_35", "Saleh al Taleb"),
+    ("archive.qa_163", "Abdulaziz bin Saleh al-Zahrani"),
 ]
 
 PRESETS = ["nature_particles", "morning_barakah", "night_moon", "rain_sleep"]
@@ -74,21 +82,40 @@ def build_daily_20_queue(active_date: str, dry_run: bool = False, force: bool = 
             print(f"ℹ️ Queue for {active_date} already exists ({len(existing['slots'])} slots). Skipping rebuild (use --force to overwrite).")
             return existing
     surahs = load_json(SURAH_NAMES_PATH, {})
-    ledger = load_json(LEDGER_PATH, {"publishedKeys": []})
+    ledger = load_json(LEDGER_PATH, {"publishedKeys": [], "renderedKeys": []})
     verified_map = load_json(VERIFIED_QARIS_PATH, {})
-    published_keys = set(ledger.get("publishedKeys", []))
+    published_keys = set(ledger.get("publishedKeys", [])) | set(ledger.get("renderedKeys", []))
+    used_keys = set(published_keys)
 
-    # Long candidates: Surahs 1..114 ordered for high engagement (famous Surahs first, then sequential)
+    # Build full clean Qari pool: 7+ proven zero-claim Qaris first, then all non-blacklisted verified Qaris
+    qari_pool = list(PROVEN_ZERO_CLAIM_QARIS)
+    seen_qids = {qid for qid, _ in qari_pool}
+    for qid in sorted(verified_map.keys()):
+        if qid in CLAIMED_QARIS_BLACKLIST or qid in seen_qids or qid == "archive.asad_attari":
+            continue
+        qari_pool.append((qid, f"Sheikh {qid.replace('archive.', '').replace('_', ' ').title()}"))
+        seen_qids.add(qid)
+
+    # Rotate Surahs & Qari offset daily so consecutive days never repeat the same Top 6 Surahs
+    day_seed = datetime.strptime(active_date, "%Y-%m-%d").toordinal()
+
+    # Long candidates: Surahs 1..114 rotated daily
     priority_long = [36, 55, 56, 67, 18, 78, 32, 48, 73, 71, 72, 76, 87, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]
     all_nums = [int(k) for k in surahs.keys()]
-    long_order = priority_long + [n for n in sorted(all_nums) if n not in priority_long]
+    base_long = priority_long + [n for n in sorted(all_nums) if n not in priority_long]
+    long_rot = (day_seed * 3) % len(base_long)
+    long_order = base_long[long_rot:] + base_long[:long_rot]
 
-    # Short candidates: Surahs 87..114 (concise Surahs ideal for <60s Shorts)
-    short_order = list(range(114, 86, -1)) + list(range(86, 77, -1))
+    # Short candidates: Surahs 78..114 rotated daily (never repeats 114/113/112 every day!)
+    base_short = list(range(114, 77, -1))
+    short_rot = (day_seed * 5) % len(base_short)
+    short_order = base_short[short_rot:] + base_short[:short_rot]
 
     def _pick_qari(s_num, key_prefix, start_idx):
-        for offset in range(len(ZERO_CLAIM_QARIS)):
-            cand_id, cand_name = ZERO_CLAIM_QARIS[(start_idx + offset) % len(ZERO_CLAIM_QARIS)]
+        for offset in range(len(qari_pool)):
+            cand_id, cand_name = qari_pool[(start_idx + offset) % len(qari_pool)]
+            if cand_id in CLAIMED_QARIS_BLACKLIST:
+                continue
             ck_cand = f"{key_prefix}:{s_num}:{cand_id}:ar_en"
             if ck_cand in used_keys:
                 continue
@@ -100,7 +127,7 @@ def build_daily_20_queue(active_date: str, dry_run: bool = False, force: bool = 
 
     short_items = []
     long_items = []
-    q_idx = 0
+    q_idx = day_seed % max(1, len(PROVEN_ZERO_CLAIM_QARIS))
 
     # 1. Build 14 Short candidates (Surahs 87..114)
     for s_num in short_order * 2:

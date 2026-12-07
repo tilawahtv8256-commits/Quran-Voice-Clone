@@ -7,7 +7,31 @@ from datetime import datetime
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT_DIR, "data")
 PROFILE_DIR = os.path.join(DATA_DIR, "yt_studio_profile")
+STATE_PATH = os.path.join(DATA_DIR, "yt_studio_state.json")
 STUDIO_QUEUE_PATH = os.path.join(DATA_DIR, "studio_upload_queue.json")
+
+
+def has_studio_session():
+    return os.path.exists(STATE_PATH) or os.path.exists(PROFILE_DIR)
+
+
+def export_studio_state():
+    """Export lightweight storage_state JSON from local YouTube Studio profile for Docker headless upload."""
+    if not os.path.exists(PROFILE_DIR):
+        print("Profile not found. Run --login first.")
+        return False
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        try:
+            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=True)
+        except Exception:
+            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, headless=True)
+        try:
+            ctx.storage_state(path=STATE_PATH)
+        finally:
+            ctx.close()
+    print(f"Exported YouTube Studio storage state -> {STATE_PATH}")
+    return True
 
 
 def enqueue_studio_upload(slot_idx, content_key, video_path, thumb_path, title, description, publish_at=None):
@@ -111,13 +135,14 @@ def inspect_studio_restrictions(limit=15, headless=False):
             ctx.close()
 
 
-def upload_via_studio(video_path, title, description="", thumb_path=None, headless=True):
+def upload_via_studio(video_path, title, description="", thumb_path=None, headless=True, privacy="PUBLIC"):
     """
     Browser-based YouTube Studio uploader (bypasses 1,600-unit/upload YouTube Data API v3 quota).
-    Requires one-time login via: python scripts/youtube_studio_playwright.py --login
+    Supports headless Docker execution via data/yt_studio_state.json (YT_STUDIO_STATE secret)
+    or local persistent profile (data/yt_studio_profile).
     """
-    if not os.path.exists(PROFILE_DIR):
-        return {"success": False, "error": "YouTube Studio profile not initialized. Run: python scripts/youtube_studio_playwright.py --login"}
+    if not has_studio_session():
+        return {"success": False, "error": "YouTube Studio session missing. Run --login && --export-state."}
     if not os.path.exists(video_path):
         return {"success": False, "error": f"Video file not found: {video_path}"}
 
@@ -127,10 +152,18 @@ def upload_via_studio(video_path, title, description="", thumb_path=None, headle
         return {"success": False, "error": "Playwright package not installed in this Python env."}
 
     with sync_playwright() as p:
-        try:
-            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=headless)
-        except Exception:
-            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, headless=headless)
+        browser = None
+        if os.path.exists(STATE_PATH):
+            browser = p.chromium.launch(
+                headless=headless,
+                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+            )
+            ctx = browser.new_context(storage_state=STATE_PATH, viewport={"width": 1280, "height": 800})
+        else:
+            try:
+                ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=headless)
+            except Exception:
+                ctx = p.chromium.launch_persistent_context(PROFILE_DIR, headless=headless)
         try:
             page = ctx.pages[0] if ctx.pages else ctx.new_page()
             page.goto("https://studio.youtube.com", wait_until="domcontentloaded", timeout=45_000)
@@ -178,14 +211,14 @@ def upload_via_studio(video_path, title, description="", thumb_path=None, headle
                     next_btn.click()
                     page.wait_for_timeout(1200)
 
-            # Save as Unlisted/Private/Public (Private is safest for review or Public for auto-live)
-            priv_radio = page.locator("tp-yt-paper-radio-button[name='PRIVATE']").first
-            if priv_radio.is_visible():
-                priv_radio.click()
+            # Save as PUBLIC / PRIVATE / UNLISTED
+            vis_radio = page.locator(f"tp-yt-paper-radio-button[name='{privacy.upper()}']").first
+            if vis_radio.is_visible():
+                vis_radio.click()
 
             done_btn = page.locator("#done-button").first
             done_btn.click(timeout=15_000)
-            page.wait_for_timeout(3000)
+            page.wait_for_timeout(4000)
 
             # Extract video link if displayed
             link_el = page.locator("a[href*='youtu.be/'], a[href*='youtube.com/watch']").first
@@ -194,16 +227,25 @@ def upload_via_studio(video_path, title, description="", thumb_path=None, headle
             return {"success": True, "videoId": vid_id, "watchUrl": href, "method": "playwright_studio"}
         finally:
             ctx.close()
+            if browser:
+                browser.close()
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="YouTube Studio Playwright Uploader (Bypasses API Quota)")
     parser.add_argument("--login", action="store_true", help="Open browser to sign in once to YouTube Studio")
+    parser.add_argument("--export-state", action="store_true", help="Export data/yt_studio_state.json for Docker")
     parser.add_argument("--flush", action="store_true", help="Upload pending items from studio_upload_queue.json")
     args = parser.parse_args()
 
     if args.login:
-        sys.exit(0 if login_youtube_studio() else 1)
+        ok = login_youtube_studio()
+        if ok:
+            export_studio_state()
+        sys.exit(0 if ok else 1)
+
+    if args.export_state:
+        sys.exit(0 if export_studio_state() else 1)
 
     if args.flush:
         if not os.path.exists(STUDIO_QUEUE_PATH):

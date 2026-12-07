@@ -1020,9 +1020,9 @@ def render_video_engine(audio_path, output_path, title, text, template="nature_p
         wet_l = np.concatenate([np.zeros(pd_l), wet_l[:-pd_l]])
         wet_r = np.concatenate([np.zeros(pd_r), wet_r[:-pd_r]])
     mid_w = 0.5 * (wet_l + wet_r)
-    side_w = 0.5 * (wet_l - wet_r) * 0.65
+    side_w = 0.5 * (wet_l - wet_r) * 0.72
     wet_wide = np.stack([mid_w + side_w, mid_w - side_w], axis=1)
-    voice_reverb = voice_data + 0.26 * wet_wide
+    voice_reverb = voice_data + 0.31 * wet_wide
     # Prevent clipping before FFmpeg mastering
     vr_peak = np.max(np.abs(voice_reverb))
     if vr_peak > 0.95:
@@ -1030,7 +1030,18 @@ def render_video_engine(audio_path, output_path, title, text, template="nature_p
     sf.write(reverb_voice_path, voice_reverb, v_sr, subtype="PCM_16")
 
     source_audio_dur = probe_duration(reverb_voice_path)
-    print(f"🕌 Applying Zikrullah-Matched Masjid Mastering & '{bed_key}' Bed (Duration: {source_audio_dur:.1f}s)...")
+    print(f"🕌 Applying Heavyweight Sanctuary Studio Mastering & '{bed_key}' Bed (Duration: {source_audio_dur:.1f}s)...")
+
+    voice_chain = (
+        "[0:a]aresample=44100,aformat=channel_layouts=stereo:sample_rates=44100,"
+        "highpass=f=75:poles=2,"
+        "equalizer=f=125:width_type=q:width=1.0:g=3.4,"
+        "equalizer=f=360:width_type=q:width=1.4:g=-3.8,"
+        "equalizer=f=2600:width_type=q:width=1.5:g=1.4,"
+        "equalizer=f=6400:width_type=q:width=1.3:g=-2.8,"
+        "equalizer=f=11000:width_type=q:width=0.9:g=2.2,"
+        "acompressor=threshold=0.08:ratio=2.6:attack=15:release=280:makeup=1.7"
+    )
 
     if soundbed_path:
         bed_data, _ = sf.read(soundbed_path)
@@ -1041,17 +1052,11 @@ def render_video_engine(audio_path, output_path, title, text, template="nature_p
         sf.write(tiled_bed_path, bed_tiled, v_sr, subtype="PCM_16")
 
         filter_complex = (
-            "[0:a]aresample=44100,aformat=channel_layouts=stereo:sample_rates=44100,"
-            "highpass=f=85:poles=2,"
-            "equalizer=f=135:width_type=q:width=1.1:g=2.8,"
-            "equalizer=f=340:width_type=q:width=1.4:g=-3.8,"
-            "equalizer=f=2800:width_type=q:width=1.6:g=-1.5,"
-            "equalizer=f=6200:width_type=q:width=1.2:g=-3.2,"
-            "equalizer=f=10500:width_type=q:width=0.9:g=1.6,"
-            "acompressor=threshold=0.09:ratio=2.3:attack=20:release=320:makeup=1.5[voice];"
-            "[1:a]highpass=f=180,lowpass=f=1500,volume=0.38[bed];"
+            f"{voice_chain},asplit=2[voice][voice_sc];"
+            "[1:a]highpass=f=160,lowpass=f=1600,volume=0.42[bed_raw];"
+            "[bed_raw][voice_sc]sidechaincompress=threshold=0.04:ratio=3.5:attack=25:release=350[bed];"
             "[voice][bed]amix=inputs=2:duration=first:dropout_transition=2[mix];"
-            "[mix]loudnorm=I=-13.5:TP=-1.5:LRA=8.5,aresample=44100[aout]"
+            "[mix]loudnorm=I=-13.0:TP=-1.0:LRA=8.0,aresample=44100[aout]"
         )
         audio_cmd = [
             FFMPEG_EXE, "-y",
@@ -1064,17 +1069,7 @@ def render_video_engine(audio_path, output_path, title, text, template="nature_p
             single_mastered_audio
         ]
     else:
-        filter_complex = (
-            "[0:a]aresample=44100,aformat=channel_layouts=stereo:sample_rates=44100,"
-            "highpass=f=85:poles=2,"
-            "equalizer=f=135:width_type=q:width=1.1:g=2.8,"
-            "equalizer=f=340:width_type=q:width=1.4:g=-3.8,"
-            "equalizer=f=2800:width_type=q:width=1.6:g=-1.5,"
-            "equalizer=f=6200:width_type=q:width=1.2:g=-3.2,"
-            "equalizer=f=10500:width_type=q:width=0.9:g=1.6,"
-            "acompressor=threshold=0.09:ratio=2.3:attack=20:release=320:makeup=1.5,"
-            "loudnorm=I=-13.5:TP=-1.5:LRA=8.5,aresample=44100[aout]"
-        )
+        filter_complex = f"{voice_chain},loudnorm=I=-13.0:TP=-1.0:LRA=8.0,aresample=44100[aout]"
         audio_cmd = [
             FFMPEG_EXE, "-y",
             "-i", reverb_voice_path,

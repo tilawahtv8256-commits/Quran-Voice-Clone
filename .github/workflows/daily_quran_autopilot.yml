@@ -52,6 +52,7 @@ jobs:
         env:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          YT_STUDIO_STATE: ${{ secrets.YT_STUDIO_STATE }}
         run: |
           mkdir -p data
           if [ -n "$YOUTUBE_CLIENT_SECRET" ]; then
@@ -59,6 +60,9 @@ jobs:
           fi
           if [ -n "$YOUTUBE_TOKEN" ]; then
             echo "$YOUTUBE_TOKEN" > data/youtube_token.json
+          fi
+          if [ -n "$YT_STUDIO_STATE" ]; then
+            echo "$YT_STUDIO_STATE" > data/yt_studio_state.json
           fi
 
       - name: Run 20-Slot Autopilot inside Docker
@@ -83,7 +87,7 @@ jobs:
       - name: Commit Updated Ledger & Background History
         if: always()
         run: |
-          rm -f data/youtube_client_secret.json data/youtube_token.json
+          rm -f data/youtube_client_secret.json data/youtube_token.json data/yt_studio_state.json
           git config --global --add safe.directory "${{ github.workspace }}"
           git config user.name "Tilawah TV Autopilot"
           git config user.email "autopilot@tilawahtv.local"

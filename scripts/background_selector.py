@@ -7,27 +7,18 @@ THUMB_BGS_DIR = os.path.join(ROOT_DIR, "assets", "thumbnail_bgs")
 HISTORY_PATH = os.path.join(ROOT_DIR, "data", "used_backgrounds.json")
 
 PRESET_PREFIX_MAP = {
-    "morning_barakah": ("bg_morning_", "bg_golden_peaks", "bg_nature_"),
-    "night_moon": ("bg_night_", "bg_night_stars"),
-    "two_oceans": ("bg_ocean_", "bg_deep_ocean"),
-    "rain_sleep": ("bg_rain_", "bg_ocean_mountains", "bg_ocean_"),
-    "nature_particles": ("bg_nature_", "bg_morning_", "bg_ocean_"),
+    "morning_barakah": ("islamic_", "zikrullah_fatiha_sanctuary"),
+    "night_moon": ("islamic_", "zikrullah_fatiha_sanctuary"),
+    "two_oceans": ("islamic_", "bg_tulip_broadcast"),
+    "rain_sleep": ("islamic_", "zikrullah_fatiha_sanctuary"),
+    "nature_particles": ("islamic_", "zikrullah_fatiha_sanctuary"),
 }
 
 
-# Strict Islamic & Serene Sanctuary allowlist (no off-theme/random images allowed)
+# Strict Islamic Mosque / Kaaba / Sanctuary allowlist (no generic nature/ocean/sunrise images)
 STRICT_ISLAMIC_ALLOWLIST = {
     "zikrullah_fatiha_sanctuary.png",
     "bg_tulip_broadcast.png",
-    "bg_golden_peaks.jpg",
-    "bg_deep_ocean.jpg",
-    "bg_ocean_mountains.jpg",
-    "bg_night_stars.jpg",
-    "bg_morning_01.jpg", "bg_morning_02.jpg", "bg_morning_03.jpg", "bg_morning_04.jpg", "bg_morning_05.jpg",
-    "bg_nature_01.jpg", "bg_nature_02.jpg", "bg_nature_03.jpg",
-    "bg_night_01.jpg", "bg_night_02.jpg", "bg_night_03.jpg", "bg_night_05.jpg",
-    "bg_ocean_01.jpg", "bg_ocean_02.jpg", "bg_ocean_03.jpg", "bg_ocean_04.jpg",
-    "bg_rain_01.jpg", "bg_rain_02.jpg", "bg_rain_03.jpg",
 }
 
 
@@ -129,15 +120,34 @@ def pick_unique_background(preset_key="nature_particles", job_id=None, surah_num
 
 
 def pick_scene_sequence(preset_key="nature_particles", job_id=None, surah_num=None, slot_idx=None, count=3):
-    """Return a list of distinct background images for multi-scene video transitions."""
-    all_bgs = list_all_backgrounds()
-    if not all_bgs:
-        return []
-    first = pick_unique_background(preset_key=preset_key, job_id=job_id, surah_num=surah_num, slot_idx=slot_idx)
-    scenes = [first] if first else []
-    candidates = [c for c in get_mood_candidates(preset_key) if c not in scenes]
+    """Fetch fresh unique Islamic scenes from Pexels/Unsplash/Commons, falling back to local Islamic pool."""
     seed_str = f"{job_id or ''}:{surah_num or 1}:{slot_idx or 0}"
     offset = int(hashlib.md5(seed_str.encode("utf-8")).hexdigest(), 16)
+    fresh_scenes = []
+    try:
+        from fetch_islamic_visuals import fetch_fresh_islamic_scenes
+        fresh_scenes = fetch_fresh_islamic_scenes(count=count, seed=offset % 100)
+    except Exception:
+        fresh_scenes = []
+
+    if fresh_scenes:
+        hist = _load_history()
+        hist["recent"].extend(fresh_scenes)
+        if job_id:
+            hist["jobMap"][job_id] = fresh_scenes[0]
+        _save_history(hist)
+        if len(fresh_scenes) >= count:
+            return fresh_scenes[:count]
+
+    all_bgs = list_all_backgrounds()
+    if not all_bgs and not fresh_scenes:
+        return []
+    scenes = list(fresh_scenes)
+    if not scenes:
+        first = pick_unique_background(preset_key=preset_key, job_id=job_id, surah_num=surah_num, slot_idx=slot_idx)
+        if first:
+            scenes.append(first)
+    candidates = [c for c in get_mood_candidates(preset_key) if c not in scenes]
     for i in range(max(0, count - len(scenes))):
         if not candidates:
             break

@@ -25,6 +25,25 @@ def is_already_published(content_key):
         return False
 
 
+def mark_rendered(content_key):
+    """Record every rendered slot (including Slots 7-20) so it never repeats tomorrow."""
+    if not content_key:
+        return
+    try:
+        ledger = {"publishedKeys": [], "renderedKeys": [], "records": {}}
+        if os.path.exists(LEDGER_PATH):
+            with open(LEDGER_PATH, "r", encoding="utf-8") as f:
+                ledger = json.load(f)
+        rkeys = ledger.setdefault("renderedKeys", [])
+        if content_key not in rkeys:
+            rkeys.append(content_key)
+        ledger["updatedAt"] = datetime.utcnow().isoformat() + "Z"
+        with open(LEDGER_PATH, "w", encoding="utf-8") as f:
+            json.dump(ledger, f, indent=2, ensure_ascii=False)
+    except Exception as e:
+        print(f"Notice recording rendered key: {e}")
+
+
 def mark_published(content_key, video_id=None):
     if not content_key:
         return
@@ -337,12 +356,13 @@ def process_slot(slot, force=False):
     with open(os.path.join(job_dir, "job.json"), "w", encoding="utf-8") as jf:
         json.dump(job_record, jf, indent=2, ensure_ascii=False)
 
-    # 7. Auto-create Instant Download ZIP Package
+    # 7. Auto-create Instant Download ZIP Package & mark rendered (zero-repeat across 7,000+ plan)
     try:
         from create_youtube_zip import create_youtube_zip
         create_youtube_zip(slot_idx=slot_idx, job_id=job_id)
     except Exception as ze:
         print("Notice pre-creating zip package:", ze)
+    mark_rendered(content_key)
 
     # Clean intermediate uncompressed WAV
     try:
@@ -379,8 +399,34 @@ def process_slot(slot, force=False):
             print("Notice running YouTube auto-upload:", ue)
             update_slot_progress(slot_idx, 95, f"Upload Exception: {ue}", status="upload_failed")
     elif q and q.get("autoScheduleYouTube"):
-        print(f"📦 Slot {slot_idx} rendered & ZIP ready! Daily API cap reached ({uploads_today}/{max_daily_uploads}).")
-        update_slot_progress(slot_idx, 100, f"Rendered & ZIP Ready (API Cap {uploads_today}/{max_daily_uploads})", status="ready_local")
+        print(f"🎭 Daily API cap reached ({uploads_today}/{max_daily_uploads}). Routing Slot {slot_idx} to Headless Playwright Studio...")
+        uploaded_pw = False
+        try:
+            from youtube_studio_playwright import has_studio_session, upload_via_studio, enqueue_studio_upload
+            pkg_meta = {}
+            if os.path.exists(pkg_path):
+                with open(pkg_path, "r", encoding="utf-8") as pf:
+                    pkg_meta = json.load(pf)
+            pw_title = pkg_meta.get("recommendedTitle") or f"Surah {surah_en} | Tilawah TV"
+            pw_desc = pkg_meta.get("description", "")
+            pw_thumb = os.path.join(job_dir, "thumbnail.png")
+            if has_studio_session():
+                pw_res = upload_via_studio(final_video_path, pw_title, pw_desc, pw_thumb, headless=True, privacy="PUBLIC")
+                if pw_res.get("success"):
+                    vid_id = pw_res.get("videoId")
+                    print(f"✅ Slot {slot_idx} uploaded via Headless Playwright! Video ID: {vid_id}")
+                    mark_published(content_key, video_id=vid_id)
+                    update_slot_progress(slot_idx, 100, "Uploaded via Playwright Studio", status="ready")
+                    uploaded_pw = True
+                else:
+                    print(f"Playwright Studio fallback notice: {pw_res.get('error')}")
+            if not uploaded_pw:
+                enqueue_studio_upload(slot_idx, content_key, final_video_path, pw_thumb, pw_title, pw_desc)
+        except Exception as pe:
+            print("Notice Playwright Studio fallback:", pe)
+        if not uploaded_pw:
+            print(f"📦 Slot {slot_idx} rendered & ZIP ready! Daily API cap reached ({uploads_today}/{max_daily_uploads}).")
+            update_slot_progress(slot_idx, 100, f"Rendered & ZIP Ready (API Cap {uploads_today}/{max_daily_uploads})", status="ready_local")
     else:
         update_slot_progress(slot_idx, 100, "Completed & Ready for Broadcast", status="ready")
 
