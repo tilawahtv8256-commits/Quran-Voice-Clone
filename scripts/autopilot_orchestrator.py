@@ -393,7 +393,7 @@ def process_slot(slot, force=False):
         if os.path.exists(ayah_dir):
             shutil.rmtree(ayah_dir, ignore_errors=True)
         for f in os.listdir(job_dir):
-            if f.endswith('.wav') or f.endswith('.zip') or f.startswith('concat_') or f.startswith('single_concat_'):
+            if f.endswith('.wav') or f.startswith('concat_') or f.startswith('single_concat_'):
                 try: os.remove(os.path.join(job_dir, f))
                 except: pass
         print(f"🧹 Post-slot disk purge complete for Slot {slot_idx}.")
