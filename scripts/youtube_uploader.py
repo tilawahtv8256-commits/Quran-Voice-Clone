@@ -153,7 +153,7 @@ def get_channel_profile():
     except Exception as e:
         return {"connected": False, "error": str(e)}
 
-def parse_slot_publish_time(active_date_str, time_slot_str):
+def parse_slot_publish_time(active_date_str, time_slot_str, slot_idx=None):
     """
     Parse activeDate ('2026-11-20') and slot time ('06:00 AM') in IST (UTC+5:30)
     and return an ISO 8601 UTC timestamp string suitable for YouTube publishAt.
@@ -177,7 +177,8 @@ def parse_slot_publish_time(active_date_str, time_slot_str):
         return utc_dt.strftime("%Y-%m-%dT%H:%M:%S.000Z")
     except Exception as e:
         print(f"Notice calculating publish time: {e}")
-        fallback = datetime.now(timezone.utc) + timedelta(hours=3)
+        offset_hours = 2.5 * max(1, int(slot_idx or 1))
+        fallback = datetime.now(timezone.utc) + timedelta(hours=offset_hours)
         return fallback.strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 def upload_video_file(service, video_path, title, description, tags, category_id="22", publish_at=None, privacy="private"):
@@ -356,7 +357,7 @@ def upload_slot_package(slot_idx, privacy="private", force_schedule=True, force=
     # Calculate exact publishAt ISO UTC timestamp
     publish_at = None
     if force_schedule:
-        publish_at = parse_slot_publish_time(active_date, matched_slot.get("time", "06:00 AM"))
+        publish_at = parse_slot_publish_time(active_date, matched_slot.get("time", "06:00 AM"), slot_idx=slot_idx)
 
     # Authenticate (if OAuth token expired/revoked, auto-fallback to Playwright YouTube Studio!)
     service, err = get_authenticated_service()

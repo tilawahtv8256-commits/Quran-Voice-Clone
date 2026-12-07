@@ -38,6 +38,15 @@ LONG_TIMES = [
     ("10:30 PM", "10:30 PM IST"),
 ]
 
+TOP6_IST_TIMES = [
+    ("08:30 AM", "08:30 AM IST"),
+    ("11:30 AM", "11:30 AM IST"),
+    ("02:30 PM", "02:30 PM IST"),
+    ("05:30 PM", "05:30 PM IST"),
+    ("08:00 PM", "08:00 PM IST"),
+    ("10:30 PM", "10:30 PM IST"),
+]
+
 
 def load_json(path, default):
     if not os.path.exists(path):
@@ -77,41 +86,40 @@ def build_daily_20_queue(active_date: str, dry_run: bool = False, force: bool = 
     # Short candidates: Surahs 87..114 (concise Surahs ideal for <60s Shorts)
     short_order = list(range(114, 86, -1)) + list(range(86, 77, -1))
 
-    slots = []
-    used_keys = set(published_keys)
-    slot_idx = 1
-    q_idx = 0
-
-    # 1. Slots 1-14: 14 Shorts / Short Surahs FIRST (fast render + first 6 auto-upload via YouTube API)
-    for s_num in short_order * 2:
-        if slot_idx > 14:
-            break
-        s_info = surahs.get(str(s_num))
-        if not s_info:
-            continue
-        s_ar, s_en = s_info[0], s_info[1].replace("SURAH ", "").title()
-        # Pick first Qari in rotation whose track URL is verified alive (no 404s)
-        chosen_q = None
+    def _pick_qari(s_num, key_prefix, start_idx):
         for offset in range(len(ZERO_CLAIM_QARIS)):
-            cand_id, cand_name = ZERO_CLAIM_QARIS[(q_idx + offset) % len(ZERO_CLAIM_QARIS)]
-            ck_cand = f"short:{s_num}:{cand_id}:ar_en"
+            cand_id, cand_name = ZERO_CLAIM_QARIS[(start_idx + offset) % len(ZERO_CLAIM_QARIS)]
+            ck_cand = f"{key_prefix}:{s_num}:{cand_id}:ar_en"
             if ck_cand in used_keys:
                 continue
             lookup = "archive.asad_attari" if cand_id == "qari_asad_attari" else cand_id
             test_url = verified_map.get(lookup, {}).get(str(s_num))
             if not test_url or _url_exists(test_url):
-                chosen_q = (cand_id, cand_name, ck_cand)
-                break
+                return cand_id, cand_name, ck_cand
+        return None
+
+    short_items = []
+    long_items = []
+    q_idx = 0
+
+    # 1. Build 14 Short candidates (Surahs 87..114)
+    for s_num in short_order * 2:
+        if len(short_items) >= 14:
+            break
+        s_info = surahs.get(str(s_num))
+        if not s_info:
+            continue
+        s_ar, s_en = s_info[0], s_info[1].replace("SURAH ", "").title()
+        chosen_q = _pick_qari(s_num, "short", q_idx)
+        q_idx += 1
         if not chosen_q:
-            q_idx += 1
             continue
         qari_id, qari_name, ck = chosen_q
         used_keys.add(ck)
-        slots.append({
-            "slotIndex": slot_idx,
+        short_items.append({
             "jobId": f"job_{active_date}_s{s_num:03d}_{qari_id.replace('.', '_')}_short",
-            "time": f"Short #{slot_idx:02d}",
-            "targetPublishTime": f"Batch Short #{slot_idx:02d}",
+            "time": f"Short #{len(short_items) + 1:02d}",
+            "targetPublishTime": f"Batch Short #{len(short_items) + 1:02d}",
             "contentKey": ck,
             "tier": "power_short",
             "format": "short",
@@ -123,45 +131,29 @@ def build_daily_20_queue(active_date: str, dry_run: bool = False, force: bool = 
             "ayahEnd": None,
             "pageNumber": None,
             "language": "ar_en",
-            "preset": PRESETS[(slot_idx - 1) % len(PRESETS)],
             "qari": qari_id,
             "qariName": qari_name,
             "status": "pending",
             "progress": 0,
-            "stage": "Queued (API Auto-Upload Slot)" if slot_idx <= 6 else "Queued (Local 9:16 MP4 + ZIP)"
+            "stage": "Queued (Local 9:16 MP4 + ZIP)"
         })
-        slot_idx += 1
-        q_idx += 1
 
-    # 2. Slots 15-20: 6 Long 25+ min Full Surahs AFTER Shorts
-    long_idx = 0
+    # 2. Build 6 Long 25+ min Full Surahs
     for s_num in long_order:
-        if slot_idx > 20:
+        if len(long_items) >= 6:
             break
         s_info = surahs.get(str(s_num))
         if not s_info:
             continue
         s_ar, s_en = s_info[0], s_info[1].replace("SURAH ", "").title()
-        chosen_q = None
-        for offset in range(len(ZERO_CLAIM_QARIS)):
-            cand_id, cand_name = ZERO_CLAIM_QARIS[(q_idx + offset) % len(ZERO_CLAIM_QARIS)]
-            ck_cand = f"full:{s_num}:{cand_id}:ar_en"
-            if ck_cand in used_keys:
-                continue
-            lookup = "archive.asad_attari" if cand_id == "qari_asad_attari" else cand_id
-            test_url = verified_map.get(lookup, {}).get(str(s_num))
-            if not test_url or _url_exists(test_url):
-                chosen_q = (cand_id, cand_name, ck_cand)
-                break
+        chosen_q = _pick_qari(s_num, "full", q_idx)
+        q_idx += 1
         if not chosen_q:
-            q_idx += 1
             continue
         qari_id, qari_name, ck = chosen_q
         used_keys.add(ck)
-        t_disp, t_ist = LONG_TIMES[long_idx % len(LONG_TIMES)]
-        long_idx += 1
-        slots.append({
-            "slotIndex": slot_idx,
+        t_disp, t_ist = LONG_TIMES[len(long_items) % len(LONG_TIMES)]
+        long_items.append({
             "jobId": f"job_{active_date}_s{s_num:03d}_{qari_id.replace('.', '_')}_long",
             "time": t_disp,
             "targetPublishTime": t_ist,
@@ -176,14 +168,30 @@ def build_daily_20_queue(active_date: str, dry_run: bool = False, force: bool = 
             "ayahEnd": None,
             "pageNumber": None,
             "language": "ar_en",
-            "preset": PRESETS[(slot_idx - 1) % len(PRESETS)],
             "qari": qari_id,
             "qariName": qari_name,
             "status": "pending",
             "progress": 0,
             "stage": "Queued (Local 25-Min MP4 + ZIP)"
         })
-        slot_idx += 1
+
+    # 3. Order Top 6 API Auto-Upload Slots as 3 Shorts + 3 Long interleaved, followed by remaining 14 ZIP slots
+    slots = []
+    for i in range(min(3, len(short_items), len(long_items))):
+        slots.append(short_items[i])
+        slots.append(long_items[i])
+    used_top = min(3, len(short_items), len(long_items))
+    slots.extend(short_items[used_top:])
+    slots.extend(long_items[used_top:])
+
+    for idx, item in enumerate(slots, start=1):
+        item["slotIndex"] = idx
+        item["preset"] = PRESETS[(idx - 1) % len(PRESETS)]
+        if idx <= 6:
+            t_disp, t_ist = TOP6_IST_TIMES[idx - 1]
+            item["time"] = t_disp
+            item["targetPublishTime"] = t_ist
+            item["stage"] = "Queued (API Auto-Upload Slot)"
         q_idx += 1
 
     queue_data = {
