@@ -73,10 +73,24 @@ def login_youtube_studio():
     print(f"Opening YouTube Studio login window using persistent profile: {PROFILE_DIR}")
     print("Sign in to your YouTube channel, then close the browser window when done.")
     with sync_playwright() as p:
-        try:
-            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=False)
-        except Exception:
-            ctx = p.chromium.launch_persistent_context(PROFILE_DIR, headless=False)
+        launch_kw = {
+            "headless": False,
+            "ignore_default_args": ["--enable-automation"],
+            "args": ["--disable-blink-features=AutomationControlled"],
+        }
+        ctx = None
+        for ch in ("chrome", "msedge", None):
+            try:
+                kw = dict(launch_kw)
+                if ch:
+                    kw["channel"] = ch
+                ctx = p.chromium.launch_persistent_context(PROFILE_DIR, **kw)
+                break
+            except Exception:
+                continue
+        if not ctx:
+            print("Failed to launch browser.")
+            return False
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         page.goto("https://studio.youtube.com", wait_until="domcontentloaded")
         import time
