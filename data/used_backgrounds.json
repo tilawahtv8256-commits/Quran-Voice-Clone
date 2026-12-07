@@ -26,7 +26,22 @@
     "bg_deep_ocean.jpg",
     "bg_rain_01.jpg",
     "bg_morning_04.jpg",
-    "bg_morning_01.jpg"
+    "bg_morning_01.jpg",
+    "bg_night_01.jpg",
+    "bg_night_stars.jpg",
+    "bg_ocean_04.jpg",
+    "bg_nature_03.jpg",
+    "bg_morning_02.jpg",
+    "bg_nature_01.jpg",
+    "bg_ocean_mountains.jpg",
+    "bg_night_03.jpg",
+    "bg_golden_peaks.jpg",
+    "bg_morning_05.jpg",
+    "bg_ocean_01.jpg",
+    "bg_morning_03.jpg",
+    "bg_night_02.jpg",
+    "bg_nature_02.jpg",
+    "bg_ocean_03.jpg"
   ],
   "jobMap": {
     "job_sample_ar_rahmaan_1": "bg_morning_04.jpg",
@@ -55,6 +70,21 @@
     "job_slot_10_al-fil": "bg_deep_ocean.jpg",
     "job_slot_12_al-asr": "bg_rain_01.jpg",
     "job_slot_16_ar-rahmaan": "bg_morning_04.jpg",
-    "job_2026-12-07_s114_archive_qa_168_short": "bg_morning_01.jpg"
+    "job_2026-12-07_s114_archive_qa_168_short": "bg_morning_01.jpg",
+    "job_2026-12-07_s113_archive_qa_168_short": "bg_night_01.jpg",
+    "job_2026-12-07_s112_archive_qa_130_short": "bg_night_stars.jpg",
+    "job_2026-12-07_s111_archive_qa_130_short": "bg_ocean_04.jpg",
+    "job_2026-12-07_s110_archive_qa_81_short": "bg_nature_03.jpg",
+    "job_2026-12-07_s109_archive_qa_81_short": "bg_morning_02.jpg",
+    "job_2026-12-07_s108_archive_qa_11_short": "bg_nature_01.jpg",
+    "job_2026-12-07_s107_archive_qa_11_short": "bg_ocean_mountains.jpg",
+    "job_2026-12-07_s106_archive_qa_23_short": "bg_night_03.jpg",
+    "job_2026-12-07_s105_archive_qa_103_short": "bg_golden_peaks.jpg",
+    "job_2026-12-07_s104_archive_qa_103_short": "bg_morning_05.jpg",
+    "job_2026-12-07_s103_archive_qa_163_short": "bg_ocean_01.jpg",
+    "job_2026-12-07_s102_archive_qa_163_short": "bg_morning_03.jpg",
+    "job_2026-12-07_s036_qari_asad_attari_long": "bg_night_02.jpg",
+    "job_2026-12-07_s018_archive_qa_130_long": "bg_nature_02.jpg",
+    "job_2026-12-07_s078_archive_qa_11_long": "bg_ocean_03.jpg"
   }
 }

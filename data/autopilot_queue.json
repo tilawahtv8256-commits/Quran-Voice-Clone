@@ -3,7 +3,7 @@
   "autoScheduleYouTube": true,
   "maxDailyUploads": 6,
   "totalDailySlots": 20,
-  "updatedAt": "2026-12-07T05:39:19.313722Z",
+  "updatedAt": "2026-12-07T07:25:02.340555Z",
   "slots": [
     {
       "slotIndex": 1,
@@ -61,12 +61,12 @@
         "tagsString": "surah an-naas, surah an-naas full, surah an-naas sheikh raad mohammad al-kurdi, surah an-naas english translation, surah an-naas for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ النَّاسِ, sheikh raad mohammad al-kurdi, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat an-naas, sura an-naas"
       },
       "youtubeUpload": {
-        "videoId": "p2Z7IFIMdBo",
-        "watchUrl": "https://www.youtube.com/watch?v=p2Z7IFIMdBo",
-        "studioUrl": "https://studio.youtube.com/video/p2Z7IFIMdBo/edit",
+        "videoId": "C-aj7lomYeY",
+        "watchUrl": "https://www.youtube.com/watch?v=C-aj7lomYeY",
+        "studioUrl": "https://studio.youtube.com/video/C-aj7lomYeY/edit",
         "status": "scheduled",
-        "publishAt": "2026-12-07T08:39:08.000Z",
-        "uploadedAt": "2026-12-07T05:39:19.219498+00:00"
+        "publishAt": "2026-12-07T09:13:45.000Z",
+        "uploadedAt": "2026-12-07T06:13:55.688488+00:00"
       }
     },
     {
@@ -88,9 +88,50 @@
       "preset": "morning_barakah",
       "qari": "archive.qa_168",
       "qariName": "Raad Mohammad al-Kurdi",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (API Auto-Upload Slot)"
+      "status": "ready",
+      "progress": 100,
+      "stage": "Scheduled & Live on YouTube",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s113_archive_qa_168_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s113_archive_qa_168_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Falaq (سُورَةُ الفَلَقِ) | Soul Touching Quran Recitation | Protection Against Evil Eye &",
+        "titles": [
+          "Surah Al-Falaq (سُورَةُ الفَلَقِ) | Soul Touching Quran Recitation | Protection Against Evil Eye &",
+          "Listen to Surah Al-Falaq | Shield Against Envy & Harm | Stress Relief & Healing",
+          "Surah Al-Falaq (Full) With English Translation | Sheikh Raad Mohammad al-Kurdi"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Falaq (سُورَةُ الفَلَقِ), recited by world-renowned Sheikh Raad Mohammad al-Kurdi. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-FALAQ (سُورَةُ الفَلَقِ):\n► Chapter: 113\n► Core Message: Refuge from the Dawn, Protection from the Evil of Creation and Envy\n► Virtues & Hadith: One of the two Mu'wwidhatayn revealed for ultimate protection against black magic, the evil eye (Hasad), and whispering shadows (Sahih Muslim 814).\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:00 Ayah 1 (سورة Al-Falaq)\n0:28 Ayah 5 (سورة Al-Falaq)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Raad Mohammad al-Kurdi\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Falaq #lofiquran #quranforsleep #quranforanxiety #TilawahTV #RaadMohammadAlKurdi #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-falaq",
+          "surah al-falaq full",
+          "surah al-falaq sheikh raad mohammad al-kurdi",
+          "surah al-falaq english translation",
+          "surah al-falaq for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ الفَلَقِ",
+          "sheikh raad mohammad al-kurdi",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-falaq",
+          "sura al-falaq"
+        ],
+        "tagsString": "surah al-falaq, surah al-falaq full, surah al-falaq sheikh raad mohammad al-kurdi, surah al-falaq english translation, surah al-falaq for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ الفَلَقِ, sheikh raad mohammad al-kurdi, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-falaq, sura al-falaq"
+      },
+      "youtubeUpload": {
+        "videoId": "ULuzaBRVKzw",
+        "watchUrl": "https://www.youtube.com/watch?v=ULuzaBRVKzw",
+        "studioUrl": "https://studio.youtube.com/video/ULuzaBRVKzw/edit",
+        "status": "scheduled",
+        "publishAt": "2026-12-07T09:14:52.000Z",
+        "uploadedAt": "2026-12-07T06:15:00.246272+00:00"
+      }
     },
     {
       "slotIndex": 3,
@@ -111,9 +152,50 @@
       "preset": "night_moon",
       "qari": "archive.qa_130",
       "qariName": "Wadee Hammadi Al Yamani",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (API Auto-Upload Slot)"
+      "status": "ready",
+      "progress": 100,
+      "stage": "Scheduled & Live on YouTube",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s112_archive_qa_130_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s112_archive_qa_130_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Ikhlaas (سُورَةُ الإِخۡلَاصِ) | Soul Touching Quran Recitation | Power of 1/3 of The Qura",
+        "titles": [
+          "Surah Al-Ikhlaas (سُورَةُ الإِخۡلَاصِ) | Soul Touching Quran Recitation | Power of 1/3 of The Qura",
+          "Listen to Surah Al-Ikhlaas | Equal to One Third of Quran | Stress Relief & Healing",
+          "Surah Al-Ikhlaas (Full) With English Translation | Sheikh Wadee Hammadi Al Yamani"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Ikhlaas (سُورَةُ الإِخۡلَاصِ), recited by world-renowned Sheikh Wadee Hammadi Al Yamani. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-IKHLAAS (سُورَةُ الإِخۡلَاصِ):\n► Chapter: 112\n► Core Message: The Absolute Oneness of Allah (Tawheed), The Eternal Refuge\n► Virtues & Hadith: The Prophet ﷺ said: Surah Al-Ikhlas is equal to one-third of the Quran (Sahih Bukhari 5013). Loving this Surah admits a person into Paradise.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:04 Ayah 1 (سورة Al-Ikhlaas)\n0:13 Ayah 4 (سورة Al-Ikhlaas)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Wadee Hammadi Al Yamani\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Ikhlaas #lofiquran #quranforsleep #quranforanxiety #TilawahTV #WadeeHammadiAlYamani #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-ikhlaas",
+          "surah al-ikhlaas full",
+          "surah al-ikhlaas sheikh wadee hammadi al yamani",
+          "surah al-ikhlaas english translation",
+          "surah al-ikhlaas for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ الإِخۡلَاصِ",
+          "sheikh wadee hammadi al yamani",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-ikhlaas",
+          "sura al-ikhlaas"
+        ],
+        "tagsString": "surah al-ikhlaas, surah al-ikhlaas full, surah al-ikhlaas sheikh wadee hammadi al yamani, surah al-ikhlaas english translation, surah al-ikhlaas for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ الإِخۡلَاصِ, sheikh wadee hammadi al yamani, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-ikhlaas, sura al-ikhlaas"
+      },
+      "youtubeUpload": {
+        "videoId": "IO3ig1DGtJY",
+        "watchUrl": "https://www.youtube.com/watch?v=IO3ig1DGtJY",
+        "studioUrl": "https://studio.youtube.com/video/IO3ig1DGtJY/edit",
+        "status": "scheduled",
+        "publishAt": "2026-12-07T09:15:42.000Z",
+        "uploadedAt": "2026-12-07T06:15:48.131345+00:00"
+      }
     },
     {
       "slotIndex": 4,
@@ -134,9 +216,50 @@
       "preset": "rain_sleep",
       "qari": "archive.qa_130",
       "qariName": "Wadee Hammadi Al Yamani",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (API Auto-Upload Slot)"
+      "status": "ready",
+      "progress": 100,
+      "stage": "Scheduled & Live on YouTube",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s111_archive_qa_130_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s111_archive_qa_130_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Masad (سُورَةُ المَسَدِ) | Soul Touching Quran Recitation | Protection From Hidden Enemie",
+        "titles": [
+          "Surah Al-Masad (سُورَةُ المَسَدِ) | Soul Touching Quran Recitation | Protection From Hidden Enemie",
+          "Listen to Surah Al-Masad | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah Al-Masad (Full) With English Translation | Sheikh Wadee Hammadi Al Yamani"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Masad (سُورَةُ المَسَدِ), recited by world-renowned Sheikh Wadee Hammadi Al Yamani. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-MASAD (سُورَةُ المَسَدِ):\n► Chapter: 111\n► Core Message: Divine Justice, Fall of Tyranny and Arrogance, Protection from Enemies\n► Virtues & Hadith: A powerful testament to divine prophecy and the ultimate failure of those who oppose the truth of Allah. Known as a protective shield against hostile hostility.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:04 Ayah 1 (سورة Al-Masad)\n0:26 Ayah 5 (سورة Al-Masad)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Wadee Hammadi Al Yamani\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Masad #lofiquran #quranforsleep #quranforanxiety #TilawahTV #WadeeHammadiAlYamani #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-masad",
+          "surah al-masad full",
+          "surah al-masad sheikh wadee hammadi al yamani",
+          "surah al-masad english translation",
+          "surah al-masad for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ المَسَدِ",
+          "sheikh wadee hammadi al yamani",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-masad",
+          "sura al-masad"
+        ],
+        "tagsString": "surah al-masad, surah al-masad full, surah al-masad sheikh wadee hammadi al yamani, surah al-masad english translation, surah al-masad for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ المَسَدِ, sheikh wadee hammadi al yamani, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-masad, sura al-masad"
+      },
+      "youtubeUpload": {
+        "videoId": "aAsgD0MRYgI",
+        "watchUrl": "https://www.youtube.com/watch?v=aAsgD0MRYgI",
+        "studioUrl": "https://studio.youtube.com/video/aAsgD0MRYgI/edit",
+        "status": "scheduled",
+        "publishAt": "2026-12-07T09:16:53.000Z",
+        "uploadedAt": "2026-12-07T06:17:01.962036+00:00"
+      }
     },
     {
       "slotIndex": 5,
@@ -157,9 +280,50 @@
       "preset": "nature_particles",
       "qari": "archive.qa_81",
       "qariName": "Adel Kalbani",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (API Auto-Upload Slot)"
+      "status": "ready",
+      "progress": 100,
+      "stage": "Scheduled & Live on YouTube",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s110_archive_qa_81_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s110_archive_qa_81_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah An-Nasr (سُورَةُ النَّصۡرِ) | Soul Touching Quran Recitation | For Victory, Success & Sincer",
+        "titles": [
+          "Surah An-Nasr (سُورَةُ النَّصۡرِ) | Soul Touching Quran Recitation | For Victory, Success & Sincer",
+          "Listen to Surah An-Nasr | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah An-Nasr (Full) With English Translation | Sheikh Adel Kalbani"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah An-Nasr (سُورَةُ النَّصۡرِ), recited by world-renowned Sheikh Adel Kalbani. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AN-NASR (سُورَةُ النَّصۡرِ):\n► Chapter: 110\n► Core Message: The Divine Victory, Conquest of Hearts, and Sincere Repentance\n► Virtues & Hadith: The final complete Surah revealed to the Prophet ﷺ, representing the completion of the divine message and the celebration of Allahs endless mercy.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:03 Ayah 1 (سورة An-Nasr)\n0:14 Ayah 3 (سورة An-Nasr)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Adel Kalbani\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAn-Nasr #lofiquran #quranforsleep #quranforanxiety #TilawahTV #AdelKalbani #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah an-nasr",
+          "surah an-nasr full",
+          "surah an-nasr sheikh adel kalbani",
+          "surah an-nasr english translation",
+          "surah an-nasr for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ النَّصۡرِ",
+          "sheikh adel kalbani",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat an-nasr",
+          "sura an-nasr"
+        ],
+        "tagsString": "surah an-nasr, surah an-nasr full, surah an-nasr sheikh adel kalbani, surah an-nasr english translation, surah an-nasr for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ النَّصۡرِ, sheikh adel kalbani, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat an-nasr, sura an-nasr"
+      },
+      "youtubeUpload": {
+        "videoId": "Hy10zFoY5tI",
+        "watchUrl": "https://www.youtube.com/watch?v=Hy10zFoY5tI",
+        "studioUrl": "https://studio.youtube.com/video/Hy10zFoY5tI/edit",
+        "status": "scheduled",
+        "publishAt": "2026-12-07T09:17:35.000Z",
+        "uploadedAt": "2026-12-07T06:17:43.841195+00:00"
+      }
     },
     {
       "slotIndex": 6,
@@ -180,9 +344,50 @@
       "preset": "morning_barakah",
       "qari": "archive.qa_81",
       "qariName": "Adel Kalbani",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (API Auto-Upload Slot)"
+      "status": "ready",
+      "progress": 100,
+      "stage": "Scheduled & Live on YouTube",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s109_archive_qa_81_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s109_archive_qa_81_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Kaafiroon (سُورَةُ الكَافِرُونَ) | Soul Touching Quran Recitation | Protection Against Sh",
+        "titles": [
+          "Surah Al-Kaafiroon (سُورَةُ الكَافِرُونَ) | Soul Touching Quran Recitation | Protection Against Sh",
+          "Listen to Surah Al-Kaafiroon | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah Al-Kaafiroon (Full) With English Translation | Sheikh Adel Kalbani"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Kaafiroon (سُورَةُ الكَافِرُونَ), recited by world-renowned Sheikh Adel Kalbani. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-KAAFIROON (سُورَةُ الكَافِرُونَ):\n► Chapter: 109\n► Core Message: Uncompromising Pure Tawheed, Disavowal of Shirk, Freedom of Faith\n► Virtues & Hadith: The Prophet ﷺ said: Reciting Surah Al-Kafirun is equivalent to a quarter of the Quran (Tirmidhi 2894) and protects the believer from shirk when recited before sleeping.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:03 Ayah 1 (سورة Al-Kaafiroon)\n0:28 Ayah 6 (سورة Al-Kaafiroon)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Adel Kalbani\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Kaafiroon #lofiquran #quranforsleep #quranforanxiety #TilawahTV #AdelKalbani #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-kaafiroon",
+          "surah al-kaafiroon full",
+          "surah al-kaafiroon sheikh adel kalbani",
+          "surah al-kaafiroon english translation",
+          "surah al-kaafiroon for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ الكَافِرُونَ",
+          "sheikh adel kalbani",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-kaafiroon",
+          "sura al-kaafiroon"
+        ],
+        "tagsString": "surah al-kaafiroon, surah al-kaafiroon full, surah al-kaafiroon sheikh adel kalbani, surah al-kaafiroon english translation, surah al-kaafiroon for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ الكَافِرُونَ, sheikh adel kalbani, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-kaafiroon, sura al-kaafiroon"
+      },
+      "youtubeUpload": {
+        "videoId": "GStCVgnbC7k",
+        "watchUrl": "https://www.youtube.com/watch?v=GStCVgnbC7k",
+        "studioUrl": "https://studio.youtube.com/video/GStCVgnbC7k/edit",
+        "status": "scheduled",
+        "publishAt": "2026-12-07T09:18:38.000Z",
+        "uploadedAt": "2026-12-07T06:18:46.119836+00:00"
+      }
     },
     {
       "slotIndex": 7,
@@ -203,9 +408,42 @@
       "preset": "night_moon",
       "qari": "archive.qa_11",
       "qariName": "AbdulMuhsin al-Qasim",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 9:16 MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s108_archive_qa_11_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s108_archive_qa_11_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Kawthar (سُورَةُ الكَوۡثَرِ) | Soul Touching Quran Recitation | Most Beautiful & Heart To",
+        "titles": [
+          "Surah Al-Kawthar (سُورَةُ الكَوۡثَرِ) | Soul Touching Quran Recitation | Most Beautiful & Heart To",
+          "Listen to Surah Al-Kawthar | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah Al-Kawthar (Full) With English Translation | Sheikh AbdulMuhsin al-Qasim"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Kawthar (سُورَةُ الكَوۡثَرِ), recited by world-renowned Sheikh AbdulMuhsin al-Qasim. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-KAWTHAR (سُورَةُ الكَوۡثَرِ):\n► Chapter: 108\n► Core Message: Divine Wisdom, Spiritual Healing, and Guidance\n► Virtues & Hadith: Recitation of this holy Surah brings serenity to the heart, eliminates distress, and invites divine blessings into your home.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:04 Ayah 1 (سورة Al-Kawthar)\n0:11 Ayah 3 (سورة Al-Kawthar)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh AbdulMuhsin al-Qasim\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Kawthar #lofiquran #quranforsleep #quranforanxiety #TilawahTV #AbdulmuhsinAlQasim #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-kawthar",
+          "surah al-kawthar full",
+          "surah al-kawthar sheikh abdulmuhsin al-qasim",
+          "surah al-kawthar english translation",
+          "surah al-kawthar for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ الكَوۡثَرِ",
+          "sheikh abdulmuhsin al-qasim",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-kawthar",
+          "sura al-kawthar"
+        ],
+        "tagsString": "surah al-kawthar, surah al-kawthar full, surah al-kawthar sheikh abdulmuhsin al-qasim, surah al-kawthar english translation, surah al-kawthar for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ الكَوۡثَرِ, sheikh abdulmuhsin al-qasim, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-kawthar, sura al-kawthar"
+      }
     },
     {
       "slotIndex": 8,
@@ -226,9 +464,42 @@
       "preset": "rain_sleep",
       "qari": "archive.qa_11",
       "qariName": "AbdulMuhsin al-Qasim",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 9:16 MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s107_archive_qa_11_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s107_archive_qa_11_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Maa'Un (سُورَةُ المَاعُونِ) | Soul Touching Quran Recitation | Most Beautiful & Heart Tou",
+        "titles": [
+          "Surah Al-Maa'Un (سُورَةُ المَاعُونِ) | Soul Touching Quran Recitation | Most Beautiful & Heart Tou",
+          "Listen to Surah Al-Maa'Un | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah Al-Maa'Un (Full) With English Translation | Sheikh AbdulMuhsin al-Qasim"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Maa'Un (سُورَةُ المَاعُونِ), recited by world-renowned Sheikh AbdulMuhsin al-Qasim. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-MAA'UN (سُورَةُ المَاعُونِ):\n► Chapter: 107\n► Core Message: Divine Wisdom, Spiritual Healing, and Guidance\n► Virtues & Hadith: Recitation of this holy Surah brings serenity to the heart, eliminates distress, and invites divine blessings into your home.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:04 Ayah 1 (سورة Al-Maa'Un)\n0:25 Ayah 7 (سورة Al-Maa'Un)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh AbdulMuhsin al-Qasim\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Maa'Un #lofiquran #quranforsleep #quranforanxiety #TilawahTV #AbdulmuhsinAlQasim #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-maa'un",
+          "surah al-maa'un full",
+          "surah al-maa'un sheikh abdulmuhsin al-qasim",
+          "surah al-maa'un english translation",
+          "surah al-maa'un for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ المَاعُونِ",
+          "sheikh abdulmuhsin al-qasim",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-maa'un",
+          "sura al-maa'un"
+        ],
+        "tagsString": "surah al-maa'un, surah al-maa'un full, surah al-maa'un sheikh abdulmuhsin al-qasim, surah al-maa'un english translation, surah al-maa'un for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ المَاعُونِ, sheikh abdulmuhsin al-qasim, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-maa'un, sura al-maa'un"
+      }
     },
     {
       "slotIndex": 9,
@@ -249,9 +520,42 @@
       "preset": "nature_particles",
       "qari": "archive.qa_23",
       "qariName": "Tawfeeq ibn Sa'id as-Sawa'igh",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 9:16 MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s106_archive_qa_23_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s106_archive_qa_23_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Quraish (سُورَةُ قُرَيۡشٍ) | Soul Touching Quran Recitation | Most Beautiful & Heart Touchin",
+        "titles": [
+          "Surah Quraish (سُورَةُ قُرَيۡشٍ) | Soul Touching Quran Recitation | Most Beautiful & Heart Touchin",
+          "Listen to Surah Quraish | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah Quraish (Full) With English Translation | Sheikh Tawfeeq ibn Sa`id as-Sawa'igh"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Quraish (سُورَةُ قُرَيۡشٍ), recited by world-renowned Sheikh Tawfeeq ibn Sa`id as-Sawa'igh. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH QURAISH (سُورَةُ قُرَيۡشٍ):\n► Chapter: 106\n► Core Message: Divine Wisdom, Spiritual Healing, and Guidance\n► Virtues & Hadith: Recitation of this holy Surah brings serenity to the heart, eliminates distress, and invites divine blessings into your home.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:03 Ayah 1 (سورة Quraish)\n0:15 Ayah 4 (سورة Quraish)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Tawfeeq ibn Sa`id as-Sawa'igh\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahQuraish #lofiquran #quranforsleep #quranforanxiety #TilawahTV #TawfeeqIbnSaIdAsSawaIgh #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah quraish",
+          "surah quraish full",
+          "surah quraish sheikh tawfeeq ibn sa`id as-sawa'igh",
+          "surah quraish english translation",
+          "surah quraish for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ قُرَيۡشٍ",
+          "sheikh tawfeeq ibn sa`id as-sawa'igh",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat quraish",
+          "sura quraish"
+        ],
+        "tagsString": "surah quraish, surah quraish full, surah quraish sheikh tawfeeq ibn sa`id as-sawa'igh, surah quraish english translation, surah quraish for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ قُرَيۡشٍ, sheikh tawfeeq ibn sa`id as-sawa'igh, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat quraish, sura quraish"
+      }
     },
     {
       "slotIndex": 10,
@@ -272,9 +576,42 @@
       "preset": "morning_barakah",
       "qari": "archive.qa_103",
       "qariName": "Ibrahim Al Akhdar",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 9:16 MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s105_archive_qa_103_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s105_archive_qa_103_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Fil (سُورَةُ الفِيلِ) | Soul Touching Quran Recitation | Most Beautiful & Heart Touching ",
+        "titles": [
+          "Surah Al-Fil (سُورَةُ الفِيلِ) | Soul Touching Quran Recitation | Most Beautiful & Heart Touching ",
+          "Listen to Surah Al-Fil | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah Al-Fil (Full) With English Translation | Sheikh Ibrahim Al Akhdar"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Fil (سُورَةُ الفِيلِ), recited by world-renowned Sheikh Ibrahim Al Akhdar. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-FIL (سُورَةُ الفِيلِ):\n► Chapter: 105\n► Core Message: Divine Wisdom, Spiritual Healing, and Guidance\n► Virtues & Hadith: Recitation of this holy Surah brings serenity to the heart, eliminates distress, and invites divine blessings into your home.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:00 Ayah 1 (سورة Al-Fil)\n0:36 Ayah 5 (سورة Al-Fil)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Ibrahim Al Akhdar\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Fil #lofiquran #quranforsleep #quranforanxiety #TilawahTV #IbrahimAlAkhdar #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-fil",
+          "surah al-fil full",
+          "surah al-fil sheikh ibrahim al akhdar",
+          "surah al-fil english translation",
+          "surah al-fil for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ الفِيلِ",
+          "sheikh ibrahim al akhdar",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-fil",
+          "sura al-fil"
+        ],
+        "tagsString": "surah al-fil, surah al-fil full, surah al-fil sheikh ibrahim al akhdar, surah al-fil english translation, surah al-fil for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ الفِيلِ, sheikh ibrahim al akhdar, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-fil, sura al-fil"
+      }
     },
     {
       "slotIndex": 11,
@@ -295,9 +632,42 @@
       "preset": "night_moon",
       "qari": "archive.qa_103",
       "qariName": "Ibrahim Al Akhdar",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 9:16 MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s104_archive_qa_103_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s104_archive_qa_103_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Humaza (سُورَةُ الهُمَزَةِ) | Soul Touching Quran Recitation | Most Beautiful & Heart Tou",
+        "titles": [
+          "Surah Al-Humaza (سُورَةُ الهُمَزَةِ) | Soul Touching Quran Recitation | Most Beautiful & Heart Tou",
+          "Listen to Surah Al-Humaza | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah Al-Humaza (Full) With English Translation | Sheikh Ibrahim Al Akhdar"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Humaza (سُورَةُ الهُمَزَةِ), recited by world-renowned Sheikh Ibrahim Al Akhdar. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-HUMAZA (سُورَةُ الهُمَزَةِ):\n► Chapter: 104\n► Core Message: Divine Wisdom, Spiritual Healing, and Guidance\n► Virtues & Hadith: Recitation of this holy Surah brings serenity to the heart, eliminates distress, and invites divine blessings into your home.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:05 Ayah 1 (سورة Al-Humaza)\n0:49 Ayah 9 (سورة Al-Humaza)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Ibrahim Al Akhdar\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Humaza #lofiquran #quranforsleep #quranforanxiety #TilawahTV #IbrahimAlAkhdar #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-humaza",
+          "surah al-humaza full",
+          "surah al-humaza sheikh ibrahim al akhdar",
+          "surah al-humaza english translation",
+          "surah al-humaza for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ الهُمَزَةِ",
+          "sheikh ibrahim al akhdar",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-humaza",
+          "sura al-humaza"
+        ],
+        "tagsString": "surah al-humaza, surah al-humaza full, surah al-humaza sheikh ibrahim al akhdar, surah al-humaza english translation, surah al-humaza for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ الهُمَزَةِ, sheikh ibrahim al akhdar, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-humaza, sura al-humaza"
+      }
     },
     {
       "slotIndex": 12,
@@ -318,9 +688,42 @@
       "preset": "rain_sleep",
       "qari": "archive.qa_163",
       "qariName": "Abdulaziz bin Saleh al-Zahrani",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 9:16 MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s103_archive_qa_163_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s103_archive_qa_163_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Asr (سُورَةُ العَصۡرِ) | Soul Touching Quran Recitation | Most Beautiful & Heart Touching",
+        "titles": [
+          "Surah Al-Asr (سُورَةُ العَصۡرِ) | Soul Touching Quran Recitation | Most Beautiful & Heart Touching",
+          "Listen to Surah Al-Asr | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah Al-Asr (Full) With English Translation | Sheikh Abdulaziz bin Saleh al-Zahrani"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Asr (سُورَةُ العَصۡرِ), recited by world-renowned Sheikh Abdulaziz bin Saleh al-Zahrani. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-ASR (سُورَةُ العَصۡرِ):\n► Chapter: 103\n► Core Message: Divine Wisdom, Spiritual Healing, and Guidance\n► Virtues & Hadith: Recitation of this holy Surah brings serenity to the heart, eliminates distress, and invites divine blessings into your home.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:08 Ayah 1 (سورة Al-Asr)\n0:15 Ayah 3 (سورة Al-Asr)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Abdulaziz bin Saleh al-Zahrani\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Asr #lofiquran #quranforsleep #quranforanxiety #TilawahTV #AbdulazizBinSalehAlZahrani #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-asr",
+          "surah al-asr full",
+          "surah al-asr sheikh abdulaziz bin saleh al-zahrani",
+          "surah al-asr english translation",
+          "surah al-asr for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ العَصۡرِ",
+          "sheikh abdulaziz bin saleh al-zahrani",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-asr",
+          "sura al-asr"
+        ],
+        "tagsString": "surah al-asr, surah al-asr full, surah al-asr sheikh abdulaziz bin saleh al-zahrani, surah al-asr english translation, surah al-asr for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ العَصۡرِ, sheikh abdulaziz bin saleh al-zahrani, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-asr, sura al-asr"
+      }
     },
     {
       "slotIndex": 13,
@@ -341,9 +744,42 @@
       "preset": "nature_particles",
       "qari": "archive.qa_163",
       "qariName": "Abdulaziz bin Saleh al-Zahrani",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 9:16 MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s102_archive_qa_163_short/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s102_archive_qa_163_short/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah At-Takaathur (سُورَةُ التَّكَاثُرِ) | Soul Touching Quran Recitation | Most Beautiful & Hear",
+        "titles": [
+          "Surah At-Takaathur (سُورَةُ التَّكَاثُرِ) | Soul Touching Quran Recitation | Most Beautiful & Hear",
+          "Listen to Surah At-Takaathur | Listen For Deep Peace & Stress Relief | Stress Relief & Healing",
+          "Surah At-Takaathur (Full) With English Translation | Sheikh Abdulaziz bin Saleh al-Zahrani"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah At-Takaathur (سُورَةُ التَّكَاثُرِ), recited by world-renowned Sheikh Abdulaziz bin Saleh al-Zahrani. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AT-TAKAATHUR (سُورَةُ التَّكَاثُرِ):\n► Chapter: 102\n► Core Message: Divine Wisdom, Spiritual Healing, and Guidance\n► Virtues & Hadith: Recitation of this holy Surah brings serenity to the heart, eliminates distress, and invites divine blessings into your home.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:08 Ayah 1 (سورة At-Takaathur)\n0:38 Ayah 8 (سورة At-Takaathur)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Abdulaziz bin Saleh al-Zahrani\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAt-Takaathur #lofiquran #quranforsleep #quranforanxiety #TilawahTV #AbdulazizBinSalehAlZahrani #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah at-takaathur",
+          "surah at-takaathur full",
+          "surah at-takaathur sheikh abdulaziz bin saleh al-zahrani",
+          "surah at-takaathur english translation",
+          "surah at-takaathur for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ التَّكَاثُرِ",
+          "sheikh abdulaziz bin saleh al-zahrani",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat at-takaathur",
+          "sura at-takaathur"
+        ],
+        "tagsString": "surah at-takaathur, surah at-takaathur full, surah at-takaathur sheikh abdulaziz bin saleh al-zahrani, surah at-takaathur english translation, surah at-takaathur for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ التَّكَاثُرِ, sheikh abdulaziz bin saleh al-zahrani, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat at-takaathur, sura at-takaathur"
+      }
     },
     {
       "slotIndex": 14,
@@ -364,9 +800,9 @@
       "preset": "morning_barakah",
       "qari": "archive.abdullah_khalaf",
       "qariName": "Sheikh Abdullah Al-Khalaf",
-      "status": "pending",
+      "status": "failed",
       "progress": 0,
-      "stage": "Queued (Local 9:16 MP4 + ZIP)"
+      "stage": "Video rendering failed"
     },
     {
       "slotIndex": 15,
@@ -387,9 +823,42 @@
       "preset": "night_moon",
       "qari": "qari_asad_attari",
       "qariName": "Qari Asad Raza Attari (Dawat-e-Islami)",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 25-Min MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s036_qari_asad_attari_long/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s036_qari_asad_attari_long/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Yaseen (سُورَةُ يسٓ) | Relaxing Quran Recitation | Sleep & Healing (2x)",
+        "titles": [
+          "Surah Yaseen (سُورَةُ يسٓ) | Relaxing Quran Recitation | Sleep & Healing (2x)",
+          "Listen to Surah Yaseen (2x) | Recite For Fulfilment of All Needs | Ease Anxiety",
+          "Surah Yaseen Full (سُورَةُ يسٓ) With English Translation | Sheikh Qari Asad Raza Attari (Dawat-e-I"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Yaseen (سُورَةُ يسٓ), recited by world-renowned Sheikh Qari Asad Raza Attari (Dawat-e-Islami). Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH YASEEN (سُورَةُ يسٓ):\n► Chapter: 36\n► Core Message: The Heart of the Quran, Resurrection, and Divine Sovereignty\n► Virtues & Hadith: The Prophet ﷺ said: Everything has a heart, and the heart of the Quran is Yasin (Tirmidhi 2887). Known for granting forgiveness and ease in times of difficulty.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Recitation 1 (Surah Yaseen)\n16:18 Recitation 2 (Surah Yaseen)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Qari Asad Raza Attari (Dawat-e-Islami)\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahYaseen #lofiquran #quranforsleep #quranforanxiety #TilawahTV #AsadRazaAttariDawatEIslami #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah yaseen",
+          "surah yaseen full",
+          "surah yaseen sheikh qari asad raza attari (dawat-e-islami)",
+          "surah yaseen english translation",
+          "surah yaseen for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ يسٓ",
+          "sheikh qari asad raza attari (dawat-e-islami)",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat yaseen",
+          "sura yaseen"
+        ],
+        "tagsString": "surah yaseen, surah yaseen full, surah yaseen sheikh qari asad raza attari (dawat-e-islami), surah yaseen english translation, surah yaseen for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ يسٓ, sheikh qari asad raza attari (dawat-e-islami), tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat yaseen, sura yaseen"
+      }
     },
     {
       "slotIndex": 16,
@@ -410,9 +879,9 @@
       "preset": "rain_sleep",
       "qari": "archive.qa_168",
       "qariName": "Raad Mohammad al-Kurdi",
-      "status": "pending",
+      "status": "failed",
       "progress": 0,
-      "stage": "Queued (Local 25-Min MP4 + ZIP)"
+      "stage": "Video rendering failed"
     },
     {
       "slotIndex": 17,
@@ -433,9 +902,9 @@
       "preset": "nature_particles",
       "qari": "archive.qa_168",
       "qariName": "Raad Mohammad al-Kurdi",
-      "status": "pending",
+      "status": "failed",
       "progress": 0,
-      "stage": "Queued (Local 25-Min MP4 + ZIP)"
+      "stage": "Video rendering failed"
     },
     {
       "slotIndex": 18,
@@ -456,9 +925,9 @@
       "preset": "morning_barakah",
       "qari": "archive.qa_53",
       "qariName": "Muhammad al-Luhaidan",
-      "status": "pending",
+      "status": "failed",
       "progress": 0,
-      "stage": "Queued (Local 25-Min MP4 + ZIP)"
+      "stage": "Video rendering failed"
     },
     {
       "slotIndex": 19,
@@ -479,9 +948,42 @@
       "preset": "night_moon",
       "qari": "archive.qa_130",
       "qariName": "Wadee Hammadi Al Yamani",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 25-Min MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s018_archive_qa_130_long/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s018_archive_qa_130_long/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Kahf (سُورَةُ الكَهۡفِ) | Soul Touching Quran Recitation | Protection From Dajjal & Life ",
+        "titles": [
+          "Surah Al-Kahf (سُورَةُ الكَهۡفِ) | Soul Touching Quran Recitation | Protection From Dajjal & Life ",
+          "Listen to Surah Al-Kahf | Miraculous Light & Guidance | Stress Relief & Healing",
+          "Surah Al-Kahf (Full) With English Translation | Sheikh Wadee Hammadi Al Yamani"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Kahf (سُورَةُ الكَهۡفِ), recited by world-renowned Sheikh Wadee Hammadi Al Yamani. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-KAHF (سُورَةُ الكَهۡفِ):\n► Chapter: 18\n► Core Message: Divine Wisdom, Spiritual Healing, and Guidance\n► Virtues & Hadith: Recitation of this holy Surah brings serenity to the heart, eliminates distress, and invites divine blessings into your home.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Bismillah Ar-Rahman Ar-Rahim (بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ)\n0:03 Ayah 1 (سورة Al-Kahf)\n2:13 Ayah 10 (سورة Al-Kahf)\n4:40 Ayah 20 (سورة Al-Kahf)\n7:05 Ayah 30 (سورة Al-Kahf)\n9:25 Ayah 40 (سورة Al-Kahf)\n12:06 Ayah 50 (سورة Al-Kahf)\n15:11 Ayah 60 (سورة Al-Kahf)\n17:14 Ayah 70 (سورة Al-Kahf)\n20:40 Ayah 80 (سورة Al-Kahf)\n23:03 Ayah 90 (سورة Al-Kahf)\n28:06 Ayah 100 (سورة Al-Kahf)\n33:05 Ayah 110 (سورة Al-Kahf)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Wadee Hammadi Al Yamani\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Kahf #lofiquran #quranforsleep #quranforanxiety #TilawahTV #WadeeHammadiAlYamani #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-kahf",
+          "surah al-kahf full",
+          "surah al-kahf sheikh wadee hammadi al yamani",
+          "surah al-kahf english translation",
+          "surah al-kahf for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ الكَهۡفِ",
+          "sheikh wadee hammadi al yamani",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-kahf",
+          "sura al-kahf"
+        ],
+        "tagsString": "surah al-kahf, surah al-kahf full, surah al-kahf sheikh wadee hammadi al yamani, surah al-kahf english translation, surah al-kahf for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ الكَهۡفِ, sheikh wadee hammadi al yamani, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-kahf, sura al-kahf"
+      }
     },
     {
       "slotIndex": 20,
@@ -502,9 +1004,42 @@
       "preset": "rain_sleep",
       "qari": "archive.qa_11",
       "qariName": "AbdulMuhsin al-Qasim",
-      "status": "pending",
-      "progress": 0,
-      "stage": "Queued (Local 25-Min MP4 + ZIP)"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s078_archive_qa_11_long/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s078_archive_qa_11_long/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah An-Naba (سُورَةُ النَّبَإِ) | Relaxing Quran Recitation | Sleep & Healing (11x)",
+        "titles": [
+          "Surah An-Naba (سُورَةُ النَّبَإِ) | Relaxing Quran Recitation | Sleep & Healing (11x)",
+          "Listen to Surah An-Naba (11x) | Listen For Deep Peace & Stress Relief | Ease Anxiety",
+          "Surah An-Naba Full (سُورَةُ النَّبَإِ) With English Translation | Sheikh AbdulMuhsin al-Qasim"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah An-Naba (سُورَةُ النَّبَإِ), recited by world-renowned Sheikh AbdulMuhsin al-Qasim. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AN-NABA (سُورَةُ النَّبَإِ):\n► Chapter: 78\n► Core Message: The Great News of Resurrection, The Majesty of Creation, and Eternity\n► Virtues & Hadith: Deeply shaking reminder of the Great Event (An-Naba al-Atheem), awakening the heart to repentance, righteousness, and the beauty of Jannah.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Recitation 1 (Surah An-Naba)\n3:17 Recitation 2 (Surah An-Naba)\n6:35 Recitation 3 (Surah An-Naba)\n9:52 Recitation 4 (Surah An-Naba)\n13:10 Recitation 5 (Surah An-Naba)\n16:27 Recitation 6 (Surah An-Naba)\n19:45 Recitation 7 (Surah An-Naba)\n23:02 Recitation 8 (Surah An-Naba)\n26:20 Recitation 9 (Surah An-Naba)\n29:37 Recitation 10 (Surah An-Naba)\n32:55 Recitation 11 (Surah An-Naba)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh AbdulMuhsin al-Qasim\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAn-Naba #lofiquran #quranforsleep #quranforanxiety #TilawahTV #AbdulmuhsinAlQasim #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah an-naba",
+          "surah an-naba full",
+          "surah an-naba sheikh abdulmuhsin al-qasim",
+          "surah an-naba english translation",
+          "surah an-naba for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ النَّبَإِ",
+          "sheikh abdulmuhsin al-qasim",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat an-naba",
+          "sura an-naba"
+        ],
+        "tagsString": "surah an-naba, surah an-naba full, surah an-naba sheikh abdulmuhsin al-qasim, surah an-naba english translation, surah an-naba for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ النَّبَإِ, sheikh abdulmuhsin al-qasim, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat an-naba, sura an-naba"
+      }
     }
   ]
 }
