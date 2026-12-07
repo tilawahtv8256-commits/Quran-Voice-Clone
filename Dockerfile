@@ -1,4 +1,4 @@
-FROM python:3.11-slim-bookworm
+FROM mcr.microsoft.com/playwright/python:v1.65.3-noble
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
@@ -10,6 +10,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     fonts-noto-core \
     fontconfig \
     ca-certificates \
+    && fc-cache -fv \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
@@ -17,8 +18,6 @@ WORKDIR /app
 COPY requirements.txt /app/requirements.txt
 RUN pip install --no-cache-dir --upgrade pip && \
     pip install --no-cache-dir -r /app/requirements.txt
-
-RUN python -m playwright install --with-deps chromium
 
 # Pre-cache faster-whisper 'base' model inside image for fast offline ASR sync
 RUN python -c "from faster_whisper import WhisperModel; WhisperModel('base', device='cpu', compute_type='int8')"
