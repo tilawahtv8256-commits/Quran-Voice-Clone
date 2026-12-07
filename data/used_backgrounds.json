@@ -25,7 +25,8 @@
     "bg_tulip_broadcast.png",
     "bg_deep_ocean.jpg",
     "bg_rain_01.jpg",
-    "bg_morning_04.jpg"
+    "bg_morning_04.jpg",
+    "bg_morning_01.jpg"
   ],
   "jobMap": {
     "job_sample_ar_rahmaan_1": "bg_morning_04.jpg",
@@ -53,6 +54,7 @@
     "job_slot_9_quraish": "bg_tulip_broadcast.png",
     "job_slot_10_al-fil": "bg_deep_ocean.jpg",
     "job_slot_12_al-asr": "bg_rain_01.jpg",
-    "job_slot_16_ar-rahmaan": "bg_morning_04.jpg"
+    "job_slot_16_ar-rahmaan": "bg_morning_04.jpg",
+    "job_2026-12-07_s114_archive_qa_168_short": "bg_morning_01.jpg"
   }
 }
