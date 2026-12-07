@@ -3,7 +3,7 @@
   "autoScheduleYouTube": true,
   "maxDailyUploads": 6,
   "totalDailySlots": 20,
-  "updatedAt": "2026-12-07T07:25:02.340555Z",
+  "updatedAt": "2026-12-07T22:21:02.007099Z",
   "slots": [
     {
       "slotIndex": 1,
@@ -26,7 +26,7 @@
       "qariName": "Raad Mohammad al-Kurdi",
       "status": "ready",
       "progress": 100,
-      "stage": "Scheduled & Live on YouTube",
+      "stage": "Skipped (Already Published)",
       "videoUrl": "/api/data/jobs/job_2026-12-07_s114_archive_qa_168_short/video.mp4",
       "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s114_archive_qa_168_short/thumbnail.png",
       "youtubePackage": {
@@ -90,7 +90,7 @@
       "qariName": "Raad Mohammad al-Kurdi",
       "status": "ready",
       "progress": 100,
-      "stage": "Scheduled & Live on YouTube",
+      "stage": "Skipped (Already Published)",
       "videoUrl": "/api/data/jobs/job_2026-12-07_s113_archive_qa_168_short/video.mp4",
       "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s113_archive_qa_168_short/thumbnail.png",
       "youtubePackage": {
@@ -154,7 +154,7 @@
       "qariName": "Wadee Hammadi Al Yamani",
       "status": "ready",
       "progress": 100,
-      "stage": "Scheduled & Live on YouTube",
+      "stage": "Skipped (Already Published)",
       "videoUrl": "/api/data/jobs/job_2026-12-07_s112_archive_qa_130_short/video.mp4",
       "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s112_archive_qa_130_short/thumbnail.png",
       "youtubePackage": {
@@ -218,7 +218,7 @@
       "qariName": "Wadee Hammadi Al Yamani",
       "status": "ready",
       "progress": 100,
-      "stage": "Scheduled & Live on YouTube",
+      "stage": "Skipped (Already Published)",
       "videoUrl": "/api/data/jobs/job_2026-12-07_s111_archive_qa_130_short/video.mp4",
       "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s111_archive_qa_130_short/thumbnail.png",
       "youtubePackage": {
@@ -282,7 +282,7 @@
       "qariName": "Adel Kalbani",
       "status": "ready",
       "progress": 100,
-      "stage": "Scheduled & Live on YouTube",
+      "stage": "Skipped (Already Published)",
       "videoUrl": "/api/data/jobs/job_2026-12-07_s110_archive_qa_81_short/video.mp4",
       "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s110_archive_qa_81_short/thumbnail.png",
       "youtubePackage": {
@@ -346,7 +346,7 @@
       "qariName": "Adel Kalbani",
       "status": "ready",
       "progress": 100,
-      "stage": "Scheduled & Live on YouTube",
+      "stage": "Skipped (Already Published)",
       "videoUrl": "/api/data/jobs/job_2026-12-07_s109_archive_qa_81_short/video.mp4",
       "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s109_archive_qa_81_short/thumbnail.png",
       "youtubePackage": {
@@ -925,9 +925,42 @@
       "preset": "morning_barakah",
       "qari": "archive.qa_53",
       "qariName": "Muhammad al-Luhaidan",
-      "status": "failed",
-      "progress": 0,
-      "stage": "Video rendering failed"
+      "status": "ready_local",
+      "progress": 100,
+      "stage": "Rendered & ZIP Ready (API Cap 6/6)",
+      "videoUrl": "/api/data/jobs/job_2026-12-07_s067_archive_qa_53_long/video.mp4",
+      "thumbnailUrl": "/api/data/jobs/job_2026-12-07_s067_archive_qa_53_long/thumbnail.png",
+      "youtubePackage": {
+        "recommendedTitle": "Surah Al-Mulk (سُورَةُ المُلۡكِ) | Relaxing Quran Recitation | Sleep & Healing (7x)",
+        "titles": [
+          "Surah Al-Mulk (سُورَةُ المُلۡكِ) | Relaxing Quran Recitation | Sleep & Healing (7x)",
+          "Listen to Surah Al-Mulk (7x) | Saviour From Punishment | Ease Anxiety",
+          "Surah Al-Mulk Full (سُورَةُ المُلۡكِ) With English Translation | Sheikh Muhammad al-Luhaidan"
+        ],
+        "description": "Experience the deeply peaceful, emotional, and heart-touching recitation of Surah Al-Mulk (سُورَةُ المُلۡكِ), recited by world-renowned Sheikh Muhammad al-Luhaidan. Produced in ultra-crisp 4K UHD with synchronised Arabic calligraphy and authentic Sahih International English translation.\n\n📖 ABOUT SURAH AL-MULK (سُورَةُ المُلۡكِ):\n► Chapter: 67\n► Core Message: The Kingdom of Allah, Creation of the Universe, Life and Death\n► Virtues & Hadith: The Prophet ﷺ said: A Surah of 30 verses will intercede for a person until he is forgiven: Tabarak alladhi bi-yadihi al-Mulk (Tirmidhi 2891). Protection from the punishment of the grave.\n\nListening to the Holy Quran with sincerity induces deep peace, dissolves anxiety and stress, cures negative thoughts, and brings divine tranquility (Sakinah) to your heart and home.\n\nTIMESTAMPS / CHAPTERS:\n0:00 Recitation 1 (Surah Al-Mulk)\n7:48 Recitation 2 (Surah Al-Mulk)\n15:37 Recitation 3 (Surah Al-Mulk)\n23:26 Recitation 4 (Surah Al-Mulk)\n31:15 Recitation 5 (Surah Al-Mulk)\n39:04 Recitation 6 (Surah Al-Mulk)\n46:53 Recitation 7 (Surah Al-Mulk)\n\n🎙️ RECITATION & PRODUCTION CREDITS:\n► Reciter: Sheikh Muhammad al-Luhaidan\n► Sound Design: Tilawah TV Sanctuary Studio Mastering (Binaural Reverb & 432Hz Harmonic Resonance)\n► Video Visuals: Cinematic Nature 4K UHD\n► Translation: Sahih International (Clear Sentence-Case)\n\n🌿 SUPPORT TILAWAH TV & SHARE THE LIGHT:\nIf this recitation brought peace to your heart, please Like, Share, and Subscribe to help the message of the Holy Quran reach thousands of seekers across the globe.\n► Subscribe to Tilawah TV: https://www.youtube.com/@TilawahTV\n\n#Quran #SurahAl-Mulk #lofiquran #quranforsleep #quranforanxiety #TilawahTV #MuhammadAlLuhaidan #HeartTouchingQuran #PeacefulQuran #QuranRecitation #Islam",
+        "tags": [
+          "surah al-mulk",
+          "surah al-mulk full",
+          "surah al-mulk sheikh muhammad al-luhaidan",
+          "surah al-mulk english translation",
+          "surah al-mulk for sleep",
+          "lofi quran",
+          "quran for sleep",
+          "quran for anxiety",
+          "deep sleep quran",
+          "soul touching quran recitation",
+          "سُورَةُ المُلۡكِ",
+          "sheikh muhammad al-luhaidan",
+          "tilawah tv",
+          "heart touching quran recitation",
+          "relaxing quran tilawat",
+          "peaceful quran for stress relief",
+          "holy quran",
+          "surat al-mulk",
+          "sura al-mulk"
+        ],
+        "tagsString": "surah al-mulk, surah al-mulk full, surah al-mulk sheikh muhammad al-luhaidan, surah al-mulk english translation, surah al-mulk for sleep, lofi quran, quran for sleep, quran for anxiety, deep sleep quran, soul touching quran recitation, سُورَةُ المُلۡكِ, sheikh muhammad al-luhaidan, tilawah tv, heart touching quran recitation, relaxing quran tilawat, peaceful quran for stress relief, holy quran, surat al-mulk, sura al-mulk"
+      }
     },
     {
       "slotIndex": 19,
