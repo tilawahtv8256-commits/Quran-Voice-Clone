@@ -79,7 +79,7 @@ def login_youtube_studio():
             "args": ["--disable-blink-features=AutomationControlled"],
         }
         ctx = None
-        for ch in ("chrome", "msedge", None):
+        for ch in ("msedge", "chrome", None):
             try:
                 kw = dict(launch_kw)
                 if ch:
@@ -263,8 +263,34 @@ def upload_via_studio(video_path, title, description="", thumb_path=None, headle
                 browser.close()
 
 
+def export_edge_state():
+    """Export storage_state JSON from the user's already-logged-in Windows Microsoft Edge profile."""
+    edge_user_data = os.path.join(os.environ.get("LOCALAPPDATA", ""), "Microsoft", "Edge", "User Data")
+    if not os.path.exists(edge_user_data):
+        print(f"Edge User Data not found: {edge_user_data}")
+        return False
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        ctx = p.chromium.launch_persistent_context(
+            edge_user_data,
+            channel="msedge",
+            headless=False,
+            ignore_default_args=["--enable-automation"],
+            args=["--disable-blink-features=AutomationControlled"],
+        )
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.goto("https://studio.youtube.com", wait_until="domcontentloaded", timeout=30_000)
+            page.wait_for_timeout(4000)
+            ctx.storage_state(path=STATE_PATH)
+        finally:
+            ctx.close()
+    print(f"Exported Edge YouTube Studio storage state -> {STATE_PATH}")
+    return True
+
+
 def export_cdp_state(cdp_url="http://127.0.0.1:9222"):
-    """Connect to an already-logged-in Chrome (--remote-debugging-port=9222) and export yt_studio_state.json."""
+    """Connect to an already-logged-in Chrome/Edge (--remote-debugging-port=9222) and export yt_studio_state.json."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.connect_over_cdp(cdp_url)
@@ -277,8 +303,9 @@ def export_cdp_state(cdp_url="http://127.0.0.1:9222"):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="YouTube Studio Playwright Uploader (Bypasses API Quota)")
     parser.add_argument("--login", action="store_true", help="Open browser to sign in once to YouTube Studio")
+    parser.add_argument("--from-edge", action="store_true", help="Export state from already-logged-in Windows Edge")
     parser.add_argument("--export-state", action="store_true", help="Export data/yt_studio_state.json for Docker")
-    parser.add_argument("--cdp", action="store_true", help="Export state from running Chrome on port 9222")
+    parser.add_argument("--cdp", action="store_true", help="Export state from running Chrome/Edge on port 9222")
     parser.add_argument("--flush", action="store_true", help="Upload pending items from studio_upload_queue.json")
     args = parser.parse_args()
 
@@ -287,6 +314,9 @@ if __name__ == "__main__":
         if ok:
             export_studio_state()
         sys.exit(0 if ok else 1)
+
+    if args.from_edge:
+        sys.exit(0 if export_edge_state() else 1)
 
     if args.export_state:
         sys.exit(0 if export_studio_state() else 1)
