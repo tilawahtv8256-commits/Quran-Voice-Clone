@@ -281,7 +281,14 @@ def export_edge_state():
         try:
             page = ctx.pages[0] if ctx.pages else ctx.new_page()
             page.goto("https://studio.youtube.com", wait_until="domcontentloaded", timeout=30_000)
-            page.wait_for_timeout(4000)
+            import time as _t
+            dl = _t.time() + 180
+            while _t.time() < dl:
+                cur_url = page.url or ""
+                if "studio.youtube.com/channel/" in cur_url:
+                    page.wait_for_timeout(3000)
+                    break
+                page.wait_for_timeout(2000)
             ctx.storage_state(path=STATE_PATH)
         finally:
             ctx.close()
