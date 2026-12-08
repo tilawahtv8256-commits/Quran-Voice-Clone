@@ -18,6 +18,7 @@ CLAIMED_QARIS_BLACKLIST = {
     "archive.qa_53",    # Muhammad al-Luhaidan (claimed)
     "archive.qa_18",    # Salah Bukhatir (claimed)
     "archive.qa_81",    # Adel Kalbani (2/4 claimed)
+    "archive.hafiz_114", # 114-Sure-114-Hafiz (claimed on Surah At-Takaathur Kk7m0wQZWOU)
     "archive.mishary",
     "archive.maher_muaiqly",
     "archive.shaatree",
@@ -31,10 +32,6 @@ PROVEN_ZERO_CLAIM_QARIS = [
     ("archive.abdullah_khalaf", "Sheikh Abdullah Al-Khalaf"),
     ("archive.abdurrahman_benmoussa", "Sheikh Abdurrahman Benmoussa"),
     ("archive.hassan_wagdy", "Sheikh Hassan Al-Wagdy"),
-    ("archive.qa_85", "Hatem Farid"),
-    ("archive.qa_11", "AbdulMuhsin al-Qasim"),
-    ("archive.qa_35", "Saleh al Taleb"),
-    ("archive.qa_163", "Abdulaziz bin Saleh al-Zahrani"),
 ]
 
 PRESETS = ["nature_particles", "morning_barakah", "night_moon", "rain_sleep"]
@@ -114,17 +111,19 @@ def build_daily_20_queue(active_date: str, dry_run: bool = False, force: bool = 
     short_order = base_short[short_rot:] + base_short[:short_rot]
 
     def _pick_qari(s_num, key_prefix, start_idx):
-        for offset in range(len(qari_pool)):
-            cand_id, cand_name = qari_pool[(start_idx + offset) % len(qari_pool)]
-            if cand_id in CLAIMED_QARIS_BLACKLIST:
-                continue
-            ck_cand = f"{key_prefix}:{s_num}:{cand_id}:ar_en"
-            if ck_cand in used_keys:
-                continue
-            lookup = "archive.asad_attari" if cand_id == "qari_asad_attari" else cand_id
-            test_url = verified_map.get(lookup, {}).get(str(s_num))
-            if not test_url or _url_exists(test_url):
-                return cand_id, cand_name, ck_cand
+        # Strictly try our 7 empirically proven Zero-Claim Qaris FIRST
+        for pool in (PROVEN_ZERO_CLAIM_QARIS, qari_pool):
+            for offset in range(len(pool)):
+                cand_id, cand_name = pool[(start_idx + offset) % len(pool)]
+                if cand_id in CLAIMED_QARIS_BLACKLIST:
+                    continue
+                ck_cand = f"{key_prefix}:{s_num}:{cand_id}:ar_en"
+                if ck_cand in used_keys:
+                    continue
+                lookup = "archive.asad_attari" if cand_id == "qari_asad_attari" else cand_id
+                test_url = verified_map.get(lookup, {}).get(str(s_num))
+                if not test_url or _url_exists(test_url):
+                    return cand_id, cand_name, ck_cand
         return None
 
     short_items = []

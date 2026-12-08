@@ -9,6 +9,7 @@ DATA_DIR = os.path.join(ROOT_DIR, "data")
 PROFILE_DIR = os.path.join(DATA_DIR, "yt_studio_profile")
 STATE_PATH = os.path.join(DATA_DIR, "yt_studio_state.json")
 STUDIO_QUEUE_PATH = os.path.join(DATA_DIR, "studio_upload_queue.json")
+DESKTOP_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0"
 
 
 def has_studio_session():
@@ -172,16 +173,25 @@ def upload_via_studio(video_path, title, description="", thumb_path=None, headle
                 headless=headless,
                 args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
             )
-            ctx = browser.new_context(storage_state=STATE_PATH, viewport={"width": 1280, "height": 800})
+            ctx = browser.new_context(
+                storage_state=STATE_PATH,
+                user_agent=DESKTOP_UA,
+                viewport={"width": 1280, "height": 900},
+            )
         else:
             try:
-                ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=headless)
+                ctx = p.chromium.launch_persistent_context(PROFILE_DIR, channel="msedge", headless=headless, user_agent=DESKTOP_UA)
             except Exception:
-                ctx = p.chromium.launch_persistent_context(PROFILE_DIR, headless=headless)
+                ctx = p.chromium.launch_persistent_context(PROFILE_DIR, headless=headless, user_agent=DESKTOP_UA)
         try:
             page = ctx.pages[0] if ctx.pages else ctx.new_page()
             page.goto("https://studio.youtube.com", wait_until="domcontentloaded", timeout=45_000)
-            page.wait_for_timeout(3000)
+            page.wait_for_timeout(4000)
+
+            skip_btn = page.locator("text=SKIP TO YOUTUBE STUDIO").first
+            if skip_btn.count() > 0 and skip_btn.is_visible():
+                skip_btn.click()
+                page.wait_for_timeout(3000)
 
             if "accounts.google.com" in page.url:
                 return {"success": False, "error": "YouTube Studio session expired. Re-run --login."}
