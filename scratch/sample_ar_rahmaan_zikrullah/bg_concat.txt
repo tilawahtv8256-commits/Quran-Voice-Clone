@@ -1,2 +1,0 @@
-file 'c:/Huzeif Data/Quran-Voice-Clone/Quran-Voice-Clone/assets/video_bgs/bg_morning_04_loop.mp4'
-file 'c:/Huzeif Data/Quran-Voice-Clone/Quran-Voice-Clone/assets/video_bgs/bg_night_01_loop.mp4'
