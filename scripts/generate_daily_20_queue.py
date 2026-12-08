@@ -2,7 +2,9 @@ import os
 import json
 import argparse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
+
+IST_TZ = timezone(timedelta(hours=5, minutes=30))
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT_DIR, "data")
@@ -242,7 +244,7 @@ def build_daily_20_queue(active_date: str, dry_run: bool = False, force: bool = 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--date", default=datetime.now().strftime("%Y-%m-%d"))
+    parser.add_argument("--date", default=datetime.now(IST_TZ).strftime("%Y-%m-%d"))
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--force", action="store_true", help="Overwrite existing queue for the same date")
     args = parser.parse_args()
