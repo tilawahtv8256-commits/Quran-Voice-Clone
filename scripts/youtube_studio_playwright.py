@@ -196,15 +196,18 @@ def upload_via_studio(video_path, title, description="", thumb_path=None, headle
             file_input.set_input_files(video_path)
             page.wait_for_timeout(4000)
 
-            # Fill Title
+            # Fill Title (clear default filename first)
             title_box = page.locator("#textbox[aria-label*='title' i], ytcp-social-suggestions-textbox #textbox").first
-            title_box.wait_for(state="visible", timeout=25_000)
+            title_box.wait_for(state="visible", timeout=30_000)
+            title_box.click()
+            title_box.press("Control+a")
             title_box.fill(title[:100])
 
             # Fill Description
             if description:
                 desc_box = page.locator("#textbox[aria-label*='description' i], ytcp-social-suggestions-textbox #textbox").nth(1)
                 if desc_box.is_visible():
+                    desc_box.click()
                     desc_box.fill(description[:4900])
 
             # Upload thumbnail if present
@@ -227,12 +230,27 @@ def upload_via_studio(video_path, title, description="", thumb_path=None, headle
 
             # Save as PUBLIC / PRIVATE / UNLISTED
             vis_radio = page.locator(f"tp-yt-paper-radio-button[name='{privacy.upper()}']").first
-            if vis_radio.is_visible():
-                vis_radio.click()
+            vis_radio.wait_for(state="visible", timeout=15_000)
+            vis_radio.click()
 
+            # Wait for video upload to finish before clicking Done (up to 300s for large Long videos)
             done_btn = page.locator("#done-button").first
+            done_btn.wait_for(state="visible", timeout=15_000)
+            import time as _t
+            dl = _t.time() + 300
+            while _t.time() < dl:
+                disabled = done_btn.get_attribute("disabled") is not None or done_btn.get_attribute("aria-disabled") == "true"
+                prog_txt = ""
+                try:
+                    prog_txt = page.locator("ytcp-video-upload-progress").inner_text(timeout=500).lower()
+                except Exception:
+                    pass
+                if not disabled and ("uploading" not in prog_txt or "100%" in prog_txt or "complete" in prog_txt or "checks" in prog_txt):
+                    break
+                page.wait_for_timeout(3000)
+
             done_btn.click(timeout=15_000)
-            page.wait_for_timeout(4000)
+            page.wait_for_timeout(5000)
 
             # Extract video link if displayed
             link_el = page.locator("a[href*='youtu.be/'], a[href*='youtube.com/watch']").first
@@ -245,10 +263,22 @@ def upload_via_studio(video_path, title, description="", thumb_path=None, headle
                 browser.close()
 
 
+def export_cdp_state(cdp_url="http://127.0.0.1:9222"):
+    """Connect to an already-logged-in Chrome (--remote-debugging-port=9222) and export yt_studio_state.json."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.connect_over_cdp(cdp_url)
+        ctx = browser.contexts[0]
+        ctx.storage_state(path=STATE_PATH)
+        print(f"Exported YouTube Studio storage state via CDP -> {STATE_PATH}")
+    return True
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="YouTube Studio Playwright Uploader (Bypasses API Quota)")
     parser.add_argument("--login", action="store_true", help="Open browser to sign in once to YouTube Studio")
     parser.add_argument("--export-state", action="store_true", help="Export data/yt_studio_state.json for Docker")
+    parser.add_argument("--cdp", action="store_true", help="Export state from running Chrome on port 9222")
     parser.add_argument("--flush", action="store_true", help="Upload pending items from studio_upload_queue.json")
     args = parser.parse_args()
 
@@ -260,6 +290,9 @@ if __name__ == "__main__":
 
     if args.export_state:
         sys.exit(0 if export_studio_state() else 1)
+
+    if args.cdp:
+        sys.exit(0 if export_cdp_state() else 1)
 
     if args.flush:
         if not os.path.exists(STUDIO_QUEUE_PATH):
