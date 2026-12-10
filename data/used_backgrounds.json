@@ -1,18 +1,5 @@
 {
   "recent": [
-    "islamic_commons_186736634.jpg",
-    "islamic_commons_10708109.jpg",
-    "islamic_commons_151333658.jpg",
-    "islamic_commons_59920639.jpg",
-    "islamic_commons_151333675.jpg",
-    "islamic_commons_151333668.jpg",
-    "islamic_commons_151333672.jpg",
-    "islamic_commons_81916171.jpg",
-    "islamic_commons_31948583.jpg",
-    "islamic_commons_31948615.jpg",
-    "islamic_commons_31948580.jpg",
-    "islamic_commons_185562704.jpg",
-    "islamic_commons_37312734.jpg",
     "islamic_commons_37312746.jpg",
     "islamic_commons_37312743.jpg",
     "islamic_commons_37312745.jpg",
@@ -59,7 +46,20 @@
     "islamic_commons_151333680.jpg",
     "islamic_commons_17293347.jpg",
     "islamic_commons_17293348.jpg",
-    "islamic_commons_176863263.jpg"
+    "islamic_commons_176863263.jpg",
+    "zikrullah_fatiha_sanctuary.png",
+    "bg_tulip_broadcast.png",
+    "zikrullah_fatiha_sanctuary.png",
+    "bg_tulip_broadcast.png",
+    "zikrullah_fatiha_sanctuary.png",
+    "bg_tulip_broadcast.png",
+    "zikrullah_fatiha_sanctuary.png",
+    "bg_tulip_broadcast.png",
+    "zikrullah_fatiha_sanctuary.png",
+    "bg_tulip_broadcast.png",
+    "zikrullah_fatiha_sanctuary.png",
+    "bg_tulip_broadcast.png",
+    "islamic_commons_25697057.jpg"
   ],
   "jobMap": {
     "job_sample_ar_rahmaan_1": "bg_morning_04.jpg",
@@ -139,7 +139,20 @@
     "job_2026-12-09_s086_archive_ayman_swaid_short": "islamic_commons_151333680.jpg",
     "job_2026-12-09_s084_archive_qa_103_short": "islamic_commons_17293347.jpg",
     "job_2026-12-09_s052_archive_hassan_wagdy_long": "islamic_commons_17293348.jpg",
-    "job_2026-12-09_s053_archive_ayman_swaid_long": "islamic_commons_176863263.jpg"
+    "job_2026-12-09_s053_archive_ayman_swaid_long": "islamic_commons_176863263.jpg",
+    "job_2026-12-10_s092_archive_abdullah_khalaf_short": "zikrullah_fatiha_sanctuary.png",
+    "job_2026-12-10_s052_archive_abdullah_khalaf_long": "bg_tulip_broadcast.png",
+    "job_2026-12-10_s053_archive_abdurrahman_benmoussa_long": "zikrullah_fatiha_sanctuary.png",
+    "job_2026-12-10_s090_archive_hassan_wagdy_short": "bg_tulip_broadcast.png",
+    "job_2026-12-10_s054_archive_hassan_wagdy_long": "zikrullah_fatiha_sanctuary.png",
+    "job_2026-12-10_s089_archive_ayman_swaid_short": "bg_tulip_broadcast.png",
+    "job_2026-12-10_s087_archive_qa_103_short": "zikrullah_fatiha_sanctuary.png",
+    "job_2026-12-10_s086_archive_qa_23_short": "bg_tulip_broadcast.png",
+    "job_2026-12-10_s082_archive_ayman_swaid_short": "zikrullah_fatiha_sanctuary.png",
+    "job_2026-12-10_s079_archive_qa_23_short": "bg_tulip_broadcast.png",
+    "job_2026-12-10_s057_archive_ayman_swaid_long": "zikrullah_fatiha_sanctuary.png",
+    "job_2026-12-10_s058_qari_asad_attari_long": "bg_tulip_broadcast.png",
+    "job_2026-12-10_s059_archive_qa_103_long": "islamic_commons_25697057.jpg"
   },
   "usedUrls": [
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Blue_Mosque_%28176275135%29.jpeg/1920px-Blue_Mosque_%28176275135%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -211,6 +224,7 @@
     "https://upload.wikimedia.org/wikipedia/commons/d/de/Sheikh_Hasina_Sheikh_Rehana_Tawaf_Kaaba_Masjid_al-Haram_Mecca_Saudi_Arabia_2023-11-06_%28PID-0012602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "https://upload.wikimedia.org/wikipedia/commons/d/db/Sheikh_Hasina_and_Sheikh_Rehana_performing_Tawaf_al-Kaaba_at_Masjid_al-Haram_Mecca_2023-11-06_%28PID-0012600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "https://upload.wikimedia.org/wikipedia/commons/1/17/Supplicating_Pilgrim_at_Masjid_Al_Haram._Mecca%2C_Saudi_Arabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Kaaba_during_Hajj_-_edited.jpg/1920px-The_Kaaba_during_Hajj_-_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Kaaba_during_Hajj_-_edited.jpg/1920px-The_Kaaba_during_Hajj_-_edited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Mosqu%C3%A9e_Masjid_el_Haram_%C3%A0_la_Mecque.jpg/1920px-Mosqu%C3%A9e_Masjid_el_Haram_%C3%A0_la_Mecque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   ]
 }

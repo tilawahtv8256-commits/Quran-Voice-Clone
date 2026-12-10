@@ -40,9 +40,15 @@
     "short:96:archive.abdullah_khalaf:ar_en",
     "full:50:archive.abdullah_khalaf:ar_en",
     "short:95:archive.abdurrahman_benmoussa:ar_en",
-    "full:51:archive.abdurrahman_benmoussa:ar_en"
+    "full:51:archive.abdurrahman_benmoussa:ar_en",
+    "short:92:archive.abdullah_khalaf:ar_en",
+    "full:52:archive.abdullah_khalaf:ar_en",
+    "full:53:archive.abdurrahman_benmoussa:ar_en",
+    "short:90:archive.hassan_wagdy:ar_en",
+    "full:54:archive.hassan_wagdy:ar_en",
+    "short:89:archive.ayman_swaid:ar_en"
   ],
-  "updatedAt": "2026-12-09T18:21:33.039424Z",
+  "updatedAt": "2026-12-10T18:57:19.576340Z",
   "records": {
     "full:1:1-7:ar.abdullahjuhany:ar_en": {
       "videoId": "ndiG6E3ZRhU",
@@ -207,6 +213,30 @@
     "full:51:archive.abdurrahman_benmoussa:ar_en": {
       "videoId": "Mn2_zAtflPc",
       "publishedAt": "2026-12-09T17:56:23.413706Z"
+    },
+    "short:92:archive.abdullah_khalaf:ar_en": {
+      "videoId": "MIV3UL00Yoo",
+      "publishedAt": "2026-12-10T17:30:48.641118Z"
+    },
+    "full:52:archive.abdullah_khalaf:ar_en": {
+      "videoId": "O8A2qPVkiJA",
+      "publishedAt": "2026-12-10T17:39:06.317783Z"
+    },
+    "full:53:archive.abdurrahman_benmoussa:ar_en": {
+      "videoId": "C97ejqAMNgY",
+      "publishedAt": "2026-12-10T17:50:46.883819Z"
+    },
+    "short:90:archive.hassan_wagdy:ar_en": {
+      "videoId": "m_Qf4uO6ZA4",
+      "publishedAt": "2026-12-10T17:53:11.967858Z"
+    },
+    "full:54:archive.hassan_wagdy:ar_en": {
+      "videoId": "l6mpPzPt-UQ",
+      "publishedAt": "2026-12-10T18:02:43.359948Z"
+    },
+    "short:89:archive.ayman_swaid:ar_en": {
+      "videoId": "z-_4V9OI4nA",
+      "publishedAt": "2026-12-10T18:07:42.826212Z"
     }
   },
   "renderedKeys": [
@@ -255,6 +285,19 @@
     "short:86:archive.ayman_swaid:ar_en",
     "short:84:archive.qa_103:ar_en",
     "full:52:archive.hassan_wagdy:ar_en",
-    "full:53:archive.ayman_swaid:ar_en"
+    "full:53:archive.ayman_swaid:ar_en",
+    "short:92:archive.abdullah_khalaf:ar_en",
+    "full:52:archive.abdullah_khalaf:ar_en",
+    "full:53:archive.abdurrahman_benmoussa:ar_en",
+    "short:90:archive.hassan_wagdy:ar_en",
+    "full:54:archive.hassan_wagdy:ar_en",
+    "short:89:archive.ayman_swaid:ar_en",
+    "short:87:archive.qa_103:ar_en",
+    "short:86:archive.qa_23:ar_en",
+    "short:82:archive.ayman_swaid:ar_en",
+    "short:79:archive.qa_23:ar_en",
+    "full:57:archive.ayman_swaid:ar_en",
+    "full:58:qari_asad_attari:ar_en",
+    "full:59:archive.qa_103:ar_en"
   ]
 }
